@@ -21,7 +21,7 @@
       "faqs": [
         {
           "q": "Should I start with Fate/Zero?",
-          "a": "You can. Zero is the prequel and it was produced before the 2014 series. Essential here starts with Unlimited Blade Works so Zero's reveals come after the stay-night routes. Complete lists Zero in the year it aired."
+          "a": "You can, and many people do, because Zero aired in 2011–2012 and it is the earlier war. This site's Essential list does not. It starts with the 2014 Unlimited Blade Works series, both cours, then the three Heaven's Feel films, and only then Zero, so the prequel's reveals come after the stay-night routes. The Complete list keeps Zero in the year it aired."
         },
         {
           "q": "Is the 2006 Fate/stay night series required?",
@@ -2127,11 +2127,11 @@
         },
         {
           "q": "Do I need Boruto?",
-          "a": "Not for Naruto's story. Boruto is the sequel series, 293 episodes on AniList, and it is on Complete only."
+          "a": "No. Naruto's story ends with Shippuden. Boruto is the sequel, 293 episodes on AniList, from 2017 to 2023, and it is on the Complete list only. The Boruto film covers ground the television series also covers, so you do not need both."
         },
         {
           "q": "When do I watch The Last?",
-          "a": "After Shippuden if you are on the Complete list. It is the epilogue film. It is also on the film list. It is not required on Essential."
+          "a": "After the 500 Shippuden episodes, and before Boruto, if you are using the Complete list. It is the epilogue film, dated 6 December 2014 on AniList. It is not required on Essential. Anime Filler List does not give it a Shippuden episode number to pause at."
         },
         {
           "q": "Is there a Two Blue Vortex anime?",
@@ -2738,8 +2738,12 @@
           "a": "AniList lists THE ONE PIECE as not yet released, with a 2027 start date. It is not the Essential path and it does not replace the 1999 series."
         },
         {
+          "q": "How many One Piece episodes are filler?",
+          "a": "94, according to Anime Filler List updated 28 June 2026, which classifies the series through episode 1168. The television checkbox on this site is 1,180 episodes, from AniList's next episode on 1 December 2026. The twelve episodes after 1168 are unclassified here."
+        },
+        {
           "q": "Where is the filler guide?",
-          "a": "On the filler page. Anime Filler List, updated 28 June 2026, marks 94 pure filler episodes through episode 1168. Episodes 1169–1180 are not classified there. Mixed episodes stay in the run."
+          "a": "On the One Piece filler page. Anime Filler List, updated 28 June 2026, marks 94 episodes as filler through episode 1168. Episodes 1169–1180 are not classified there. Mixed episodes stay in the run."
         }
       ],
       "sources": [
@@ -3135,8 +3139,12 @@
       },
       "faqs": [
         {
+          "q": "Do I watch Dragon Ball before Z?",
+          "a": "Yes. Start with the 1986 Dragon Ball series, 153 episodes. Z and Kai both continue from it. Pick Z or Kai next, not both."
+        },
+        {
           "q": "Do I watch Z or Kai?",
-          "a": "One of them. Essential is Kai, including The Final Chapters. Complete is the original Z broadcast of 291 episodes. They are alternate cuts, not sequels of each other."
+          "a": "One of them, after the 1986 Dragon Ball series. Essential is Kai: 97 episodes, then The Final Chapters, 69 episodes on AniList. Complete is the original broadcast, 291 episodes. They are two cuts of the same manga story. Watching both counts that story twice."
         },
         {
           "q": "Where is Daima?",
@@ -3642,6 +3650,10 @@
         {
           "q": "Can I skip Bleach filler?",
           "a": "The community list marks 163 episodes of the 2004 series as filler, about 65 hours at 24 minutes. The long stretches are 64–108, 168–189, 228–266, and 311–341. Mixed episodes stay. Thousand-Year Blood War is separate."
+        },
+        {
+          "q": "What should I watch after Bleach episode 366?",
+          "a": "Thousand-Year Blood War. AniList splits it into four seasons: 13 episodes from 2022, 13 from 2023, 14 from 2024, and 10 from 2026. The four films are not that next step."
         },
         {
           "q": "Is Thousand-Year Blood War a remake of the whole show?",

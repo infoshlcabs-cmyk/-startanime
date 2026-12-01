@@ -110,26 +110,38 @@ async function fetchIds(ids) {
   const found = new Map();
   for (let i = 0; i < ids.length; i += 50) {
     const slice = ids.slice(i, i + 50);
-    const response = await fetch("https://graphql.anilist.co", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-        "User-Agent": "StartAnimeCatalog/1.0 (watch-order tracker; contact: infoshlcabs@gmail.com)"
-      },
-      body: JSON.stringify({ query: QUERY, variables: { ids: slice } })
-    });
-    if (response.status === 429) {
-      const wait = Number(response.headers.get("retry-after") || 5);
-      await new Promise((resolve) => setTimeout(resolve, wait * 1000));
-      i -= 50;
-      continue;
+    let attempt = 0;
+    while (true) {
+      attempt += 1;
+      let response;
+      try {
+        response = await fetch("https://graphql.anilist.co", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+            "User-Agent": "StartAnimeCatalog/1.0 (watch-order tracker; contact: infoshlcabs@gmail.com)"
+          },
+          body: JSON.stringify({ query: QUERY, variables: { ids: slice } })
+        });
+      } catch (error) {
+        if (attempt >= 3) throw error;
+        await new Promise((resolve) => setTimeout(resolve, attempt * 2000));
+        continue;
+      }
+      if (response.status === 429 || response.status >= 500) {
+        if (attempt >= 3) throw new Error(`AniList ${response.status}`);
+        const wait = Number(response.headers.get("retry-after") || attempt * 2);
+        await new Promise((resolve) => setTimeout(resolve, wait * 1000));
+        continue;
+      }
+      if (!response.ok) throw new Error(`AniList ${response.status}`);
+      const json = await response.json();
+      if (json.errors) throw new Error(JSON.stringify(json.errors).slice(0, 400));
+      for (const media of json.data.Page.media) found.set(media.id, media);
+      await new Promise((resolve) => setTimeout(resolve, 700));
+      break;
     }
-    if (!response.ok) throw new Error(`AniList ${response.status}`);
-    const json = await response.json();
-    if (json.errors) throw new Error(JSON.stringify(json.errors).slice(0, 400));
-    for (const media of json.data.Page.media) found.set(media.id, media);
-    await new Promise((resolve) => setTimeout(resolve, 700));
   }
   return found;
 }

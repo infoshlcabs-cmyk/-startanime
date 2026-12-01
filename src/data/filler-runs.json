@@ -1,0 +1,2084 @@
+{
+  "series": [
+    {
+      "key": "naruto-tv",
+      "franchise": "naruto",
+      "name": "Naruto",
+      "listedEpisodes": 220,
+      "minutesEach": 23,
+      "sourceName": "Anime Filler List",
+      "sourceUrl": "https://www.animefillerlist.com/shows/naruto",
+      "sourceUpdated": "14 April 2024",
+      "note": null,
+      "runs": [
+        {
+          "start": 1,
+          "end": 6,
+          "type": "Manga Canon",
+          "firstTitle": "Enter: Naruto Uzumaki!"
+        },
+        {
+          "start": 7,
+          "end": 7,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Assassin of the Mist!"
+        },
+        {
+          "start": 8,
+          "end": 8,
+          "type": "Manga Canon",
+          "firstTitle": "The Oath of Pain"
+        },
+        {
+          "start": 9,
+          "end": 9,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Kakashi: Sharingan Warrior"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "type": "Manga Canon",
+          "firstTitle": "The Forest of Chakra"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Number One Hyperactive, Knucklehead Ninja Joins the Fight!!"
+        },
+        {
+          "start": 17,
+          "end": 17,
+          "type": "Manga Canon",
+          "firstTitle": "White Past: Hidden Ambition"
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Weapons Known as Shinobi"
+        },
+        {
+          "start": 22,
+          "end": 22,
+          "type": "Manga Canon",
+          "firstTitle": "Chunin Challenge: Rock Lee vs. Sasuke!"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Genin Takedown! All Nine Rookies Face Off!"
+        },
+        {
+          "start": 25,
+          "end": 25,
+          "type": "Manga Canon",
+          "firstTitle": "The Tenth Question: All or Nothing!"
+        },
+        {
+          "start": 26,
+          "end": 26,
+          "type": "Filler",
+          "firstTitle": "Special Report: Live from the Forest of Death!"
+        },
+        {
+          "start": 27,
+          "end": 30,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Chunin Exam Stage 2: The Forest of Death"
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "type": "Manga Canon",
+          "firstTitle": "Bushy Brow's Pledge: Undying Love and Protection!"
+        },
+        {
+          "start": 37,
+          "end": 41,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Surviving the Cut! The Rookie Nine Together Again!"
+        },
+        {
+          "start": 42,
+          "end": 42,
+          "type": "Manga Canon",
+          "firstTitle": "The Ultimate Battle: Cha!"
+        },
+        {
+          "start": 43,
+          "end": 47,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Killer Kunoichi and a Shaky Shikamaru"
+        },
+        {
+          "start": 48,
+          "end": 48,
+          "type": "Manga Canon",
+          "firstTitle": "Gaara vs. Rock Lee: The Power of Youth Explodes!"
+        },
+        {
+          "start": 49,
+          "end": 49,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Lee's Hidden Strength: Forbidden Secret Jutsu!"
+        },
+        {
+          "start": 50,
+          "end": 51,
+          "type": "Manga Canon",
+          "firstTitle": "The Fifth Gate: A Splendid Ninja is Born"
+        },
+        {
+          "start": 52,
+          "end": 60,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Ebisu Returns: Naruto's Toughest Training Yet!"
+        },
+        {
+          "start": 61,
+          "end": 62,
+          "type": "Manga Canon",
+          "firstTitle": "Ultimate Defense: Zero Blind Spot!"
+        },
+        {
+          "start": 63,
+          "end": 63,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Hit it or Quit it: The Final Rounds Get Complicated!"
+        },
+        {
+          "start": 64,
+          "end": 65,
+          "type": "Manga Canon",
+          "firstTitle": "Zero Motivation: The Guy with Cloud Envy!"
+        },
+        {
+          "start": 66,
+          "end": 66,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Bushy Brow's Jutsu: Sasuke Style!"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "type": "Manga Canon",
+          "firstTitle": "Late for the Show, But Ready to Go! The Ultimate Secret Technique is Born!"
+        },
+        {
+          "start": 69,
+          "end": 72,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Village in Distress: A New A-Ranked Mission!"
+        },
+        {
+          "start": 73,
+          "end": 73,
+          "type": "Manga Canon",
+          "firstTitle": "Forbidden Secret Technique: Reaper Death Seal!"
+        },
+        {
+          "start": 74,
+          "end": 74,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Astonishing Truth! Gaara's Identity Emerges!"
+        },
+        {
+          "start": 75,
+          "end": 82,
+          "type": "Manga Canon",
+          "firstTitle": "Sasuke's Decision: Pushed to the Edge!"
+        },
+        {
+          "start": 83,
+          "end": 83,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Jiraiya: Naruto's Potential Disaster!"
+        },
+        {
+          "start": 84,
+          "end": 96,
+          "type": "Manga Canon",
+          "firstTitle": "Roar, Chidori! Brother vs. Brother!"
+        },
+        {
+          "start": 97,
+          "end": 97,
+          "type": "Filler",
+          "firstTitle": "Kidnapped! Naruto's Hot Spring Adventure!"
+        },
+        {
+          "start": 98,
+          "end": 100,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Tsunade's Warning: Ninja No More!"
+        },
+        {
+          "start": 101,
+          "end": 106,
+          "type": "Filler",
+          "firstTitle": "Gotta See! Gotta Know! Kakashi-Sensei's True Face!"
+        },
+        {
+          "start": 107,
+          "end": 111,
+          "type": "Manga Canon",
+          "firstTitle": "The Battle Begins: Naruto vs. Sasuke"
+        },
+        {
+          "start": 112,
+          "end": 114,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Squad Mutiny: Everything Falls Apart!"
+        },
+        {
+          "start": 115,
+          "end": 125,
+          "type": "Manga Canon",
+          "firstTitle": "Your Opponent Is Me!"
+        },
+        {
+          "start": 126,
+          "end": 127,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Showdown: Gaara vs. Kimimaro!"
+        },
+        {
+          "start": 128,
+          "end": 129,
+          "type": "Manga Canon",
+          "firstTitle": "A Cry on Deaf Ears"
+        },
+        {
+          "start": 130,
+          "end": 131,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Father and Son, the Broken Crest"
+        },
+        {
+          "start": 132,
+          "end": 135,
+          "type": "Manga Canon",
+          "firstTitle": "For a Friend"
+        },
+        {
+          "start": 136,
+          "end": 140,
+          "type": "Filler",
+          "firstTitle": "Deep Cover!? A Super S-Ranked Mission!"
+        },
+        {
+          "start": 141,
+          "end": 142,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Sakura's Determination"
+        },
+        {
+          "start": 143,
+          "end": 219,
+          "type": "Filler",
+          "firstTitle": "Tonton! I'm Counting on You!"
+        },
+        {
+          "start": 220,
+          "end": 220,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Departure"
+        }
+      ]
+    },
+    {
+      "key": "shippuden",
+      "franchise": "naruto",
+      "name": "Naruto Shippuden",
+      "listedEpisodes": 500,
+      "minutesEach": 23,
+      "sourceName": "Anime Filler List",
+      "sourceUrl": "https://www.animefillerlist.com/shows/naruto-shippuden",
+      "sourceUpdated": "3 September 2024",
+      "note": null,
+      "runs": [
+        {
+          "start": 1,
+          "end": 19,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Homecoming"
+        },
+        {
+          "start": 20,
+          "end": 23,
+          "type": "Manga Canon",
+          "firstTitle": "Hiruko vs. Two Kunoichi!"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Third Kazekage"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "type": "Manga Canon",
+          "firstTitle": "Puppet Fight: 10 vs. 100!"
+        },
+        {
+          "start": 28,
+          "end": 28,
+          "type": "Anime Canon",
+          "firstTitle": "Beasts! Alive Again!"
+        },
+        {
+          "start": 29,
+          "end": 44,
+          "type": "Manga Canon",
+          "firstTitle": "Kakashi Enlightened!"
+        },
+        {
+          "start": 45,
+          "end": 45,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Consequences of Betrayal"
+        },
+        {
+          "start": 46,
+          "end": 48,
+          "type": "Manga Canon",
+          "firstTitle": "The Unfinished Page"
+        },
+        {
+          "start": 49,
+          "end": 50,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Something Important..."
+        },
+        {
+          "start": 51,
+          "end": 53,
+          "type": "Manga Canon",
+          "firstTitle": "Reunion"
+        },
+        {
+          "start": 54,
+          "end": 54,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Nightmare"
+        },
+        {
+          "start": 55,
+          "end": 55,
+          "type": "Manga Canon",
+          "firstTitle": "Wind"
+        },
+        {
+          "start": 56,
+          "end": 56,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Squirming"
+        },
+        {
+          "start": 57,
+          "end": 71,
+          "type": "Filler",
+          "firstTitle": "Robbed of Sleep"
+        },
+        {
+          "start": 72,
+          "end": 88,
+          "type": "Manga Canon",
+          "firstTitle": "The Quietly Approaching Threat"
+        },
+        {
+          "start": 89,
+          "end": 90,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Price of Power"
+        },
+        {
+          "start": 91,
+          "end": 112,
+          "type": "Filler",
+          "firstTitle": "Orochimaru's Hideout Discovered"
+        },
+        {
+          "start": 113,
+          "end": 113,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Serpent's Pupil"
+        },
+        {
+          "start": 114,
+          "end": 114,
+          "type": "Manga Canon",
+          "firstTitle": "Eye of a Hawk"
+        },
+        {
+          "start": 115,
+          "end": 115,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Zabuza's Blade"
+        },
+        {
+          "start": 116,
+          "end": 126,
+          "type": "Manga Canon",
+          "firstTitle": "Guardian of the Iron Wall"
+        },
+        {
+          "start": 127,
+          "end": 128,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Tales of a Gutsy Ninja ~Jiraiya Ninja Scroll~ Part 1"
+        },
+        {
+          "start": 129,
+          "end": 143,
+          "type": "Manga Canon",
+          "firstTitle": "Infiltrate! The Village Hidden in the Rain"
+        },
+        {
+          "start": 144,
+          "end": 151,
+          "type": "Filler",
+          "firstTitle": "Wanderer"
+        },
+        {
+          "start": 152,
+          "end": 169,
+          "type": "Manga Canon",
+          "firstTitle": "Somber News"
+        },
+        {
+          "start": 170,
+          "end": 171,
+          "type": "Filler",
+          "firstTitle": "Big Adventure! The Quest for the Fourth Hokage's Legacy, Part 1"
+        },
+        {
+          "start": 172,
+          "end": 175,
+          "type": "Manga Canon",
+          "firstTitle": "Meeting"
+        },
+        {
+          "start": 176,
+          "end": 196,
+          "type": "Filler",
+          "firstTitle": "Rookie Instructor Iruka"
+        },
+        {
+          "start": 197,
+          "end": 212,
+          "type": "Manga Canon",
+          "firstTitle": "The Sixth Hokage Danzo"
+        },
+        {
+          "start": 213,
+          "end": 213,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Lost Bonds"
+        },
+        {
+          "start": 214,
+          "end": 222,
+          "type": "Manga Canon",
+          "firstTitle": "The Burden"
+        },
+        {
+          "start": 223,
+          "end": 242,
+          "type": "Filler",
+          "firstTitle": "The Young Man and the Sea"
+        },
+        {
+          "start": 243,
+          "end": 253,
+          "type": "Manga Canon",
+          "firstTitle": "Land Ahoy! Is This the Island of Paradise?"
+        },
+        {
+          "start": 254,
+          "end": 254,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Super Secret S-Rank Mission"
+        },
+        {
+          "start": 255,
+          "end": 256,
+          "type": "Manga Canon",
+          "firstTitle": "The Artist Returns"
+        },
+        {
+          "start": 257,
+          "end": 260,
+          "type": "Filler",
+          "firstTitle": "Meeting"
+        },
+        {
+          "start": 261,
+          "end": 270,
+          "type": "Manga Canon",
+          "firstTitle": "For My Friend"
+        },
+        {
+          "start": 271,
+          "end": 271,
+          "type": "Filler",
+          "firstTitle": "Road to Sakura"
+        },
+        {
+          "start": 272,
+          "end": 278,
+          "type": "Manga Canon",
+          "firstTitle": "Mifune vs. Hanzo"
+        },
+        {
+          "start": 279,
+          "end": 281,
+          "type": "Filler",
+          "firstTitle": "White Zetsu's Trap"
+        },
+        {
+          "start": 282,
+          "end": 283,
+          "type": "Manga Canon",
+          "firstTitle": "The Secret Origin of the Ultimate Tag Team!"
+        },
+        {
+          "start": 284,
+          "end": 295,
+          "type": "Filler",
+          "firstTitle": "Helmet Splitter: Jinin Akebino!"
+        },
+        {
+          "start": 296,
+          "end": 296,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Naruto Enters the Battle"
+        },
+        {
+          "start": 297,
+          "end": 302,
+          "type": "Manga Canon",
+          "firstTitle": "A Father's Hope, a Mother's Love"
+        },
+        {
+          "start": 303,
+          "end": 320,
+          "type": "Filler",
+          "firstTitle": "Ghosts from the Past"
+        },
+        {
+          "start": 321,
+          "end": 323,
+          "type": "Manga Canon",
+          "firstTitle": "Reinforcements Arrive"
+        },
+        {
+          "start": 324,
+          "end": 324,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Unbreakable Mask and the Shattered Bubble"
+        },
+        {
+          "start": 325,
+          "end": 326,
+          "type": "Manga Canon",
+          "firstTitle": "Jinchuriki vs. Jinchuriki!"
+        },
+        {
+          "start": 327,
+          "end": 328,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Nine Tails"
+        },
+        {
+          "start": 329,
+          "end": 329,
+          "type": "Manga Canon",
+          "firstTitle": "Two-Man Team"
+        },
+        {
+          "start": 330,
+          "end": 331,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Promise of Victory"
+        },
+        {
+          "start": 332,
+          "end": 337,
+          "type": "Manga Canon",
+          "firstTitle": "The Will of Stone"
+        },
+        {
+          "start": 338,
+          "end": 338,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Izanagi and Izanami"
+        },
+        {
+          "start": 339,
+          "end": 345,
+          "type": "Manga Canon",
+          "firstTitle": "I Will Love You Always"
+        },
+        {
+          "start": 346,
+          "end": 346,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "World of Dreams"
+        },
+        {
+          "start": 347,
+          "end": 361,
+          "type": "Filler",
+          "firstTitle": "Creeping Shadow"
+        },
+        {
+          "start": 362,
+          "end": 362,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Kakashi's Resolve"
+        },
+        {
+          "start": 363,
+          "end": 375,
+          "type": "Manga Canon",
+          "firstTitle": "The Allied Shinobi Forces Jutsu"
+        },
+        {
+          "start": 376,
+          "end": 377,
+          "type": "Filler",
+          "firstTitle": "The Directive to Take the Nine Tails"
+        },
+        {
+          "start": 378,
+          "end": 384,
+          "type": "Manga Canon",
+          "firstTitle": "The Ten Tails' Jinchuriki"
+        },
+        {
+          "start": 385,
+          "end": 386,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Obito Uchiha"
+        },
+        {
+          "start": 387,
+          "end": 387,
+          "type": "Manga Canon",
+          "firstTitle": "The Promise That Was Kept"
+        },
+        {
+          "start": 388,
+          "end": 390,
+          "type": "Filler",
+          "firstTitle": "My First Friend"
+        },
+        {
+          "start": 391,
+          "end": 393,
+          "type": "Manga Canon",
+          "firstTitle": "Madara Uchiha Arises"
+        },
+        {
+          "start": 394,
+          "end": 413,
+          "type": "Filler",
+          "firstTitle": "The New Chunin Exams"
+        },
+        {
+          "start": 414,
+          "end": 414,
+          "type": "Manga Canon",
+          "firstTitle": "On the Brink of Death"
+        },
+        {
+          "start": 415,
+          "end": 415,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Two Mangekyo"
+        },
+        {
+          "start": 416,
+          "end": 417,
+          "type": "Filler",
+          "firstTitle": "The Formation of Team Minato"
+        },
+        {
+          "start": 418,
+          "end": 418,
+          "type": "Manga Canon",
+          "firstTitle": "The Blue Beast vs Six Paths Madara"
+        },
+        {
+          "start": 419,
+          "end": 419,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Papa's Youth"
+        },
+        {
+          "start": 420,
+          "end": 421,
+          "type": "Manga Canon",
+          "firstTitle": "The Eight Inner Gates Formation"
+        },
+        {
+          "start": 422,
+          "end": 423,
+          "type": "Filler",
+          "firstTitle": "The One Who Will Inherit"
+        },
+        {
+          "start": 424,
+          "end": 425,
+          "type": "Manga Canon",
+          "firstTitle": "To Rise Up"
+        },
+        {
+          "start": 426,
+          "end": 426,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Infinite Tsukuyomi"
+        },
+        {
+          "start": 427,
+          "end": 450,
+          "type": "Filler",
+          "firstTitle": "To the Dream World"
+        },
+        {
+          "start": 451,
+          "end": 458,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Itachi's Story - Light and Darkness: Birth and Death"
+        },
+        {
+          "start": 459,
+          "end": 459,
+          "type": "Manga Canon",
+          "firstTitle": "She of the Beginning"
+        },
+        {
+          "start": 460,
+          "end": 462,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Kaguya Otsutsuki"
+        },
+        {
+          "start": 463,
+          "end": 463,
+          "type": "Manga Canon",
+          "firstTitle": "The No. 1 Most Unpredictable Ninja"
+        },
+        {
+          "start": 464,
+          "end": 468,
+          "type": "Filler",
+          "firstTitle": "Ninshū: The Ninja Creed"
+        },
+        {
+          "start": 469,
+          "end": 469,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "A Special Mission"
+        },
+        {
+          "start": 470,
+          "end": 470,
+          "type": "Manga Canon",
+          "firstTitle": "Connecting Thoughts"
+        },
+        {
+          "start": 471,
+          "end": 472,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Two of Them...Always"
+        },
+        {
+          "start": 473,
+          "end": 477,
+          "type": "Manga Canon",
+          "firstTitle": "The Sharingan Revived"
+        },
+        {
+          "start": 478,
+          "end": 479,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Unison Sign"
+        },
+        {
+          "start": 480,
+          "end": 483,
+          "type": "Filler",
+          "firstTitle": "Naruto and Hinata"
+        },
+        {
+          "start": 484,
+          "end": 500,
+          "type": "Manga Canon",
+          "firstTitle": "Sasuke’s Story: Sunrise, Part 1: The Exploding Human"
+        }
+      ]
+    },
+    {
+      "key": "one-piece",
+      "franchise": "one-piece",
+      "name": "One Piece",
+      "listedEpisodes": 1168,
+      "minutesEach": 24,
+      "sourceName": "Anime Filler List",
+      "sourceUrl": "https://www.animefillerlist.com/shows/one-piece",
+      "sourceUpdated": "28 June 2026",
+      "note": "Episodes 1169–1180 are not on this 28 June 2026 list. AniList's schedule on 1 December 2026 had already reached a next episode of 1181, so those twelve episodes are unclassified here.",
+      "runs": [
+        {
+          "start": 1,
+          "end": 44,
+          "type": "Manga Canon",
+          "firstTitle": "I'm Luffy! The Man Who's Gonna Be King of the Pirates!"
+        },
+        {
+          "start": 45,
+          "end": 47,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Bounty! Straw Hat Luffy Becomes Known to the World!"
+        },
+        {
+          "start": 48,
+          "end": 49,
+          "type": "Manga Canon",
+          "firstTitle": "The Town of the Beginning and the End! Landfall at Loguetown!"
+        },
+        {
+          "start": 50,
+          "end": 51,
+          "type": "Anime Canon",
+          "firstTitle": "Usopp vs. Daddy the Parent! Showdown at High!"
+        },
+        {
+          "start": 52,
+          "end": 53,
+          "type": "Manga Canon",
+          "firstTitle": "Buggy’s Revenge! The Man Who Smiles on the Execution Platform!"
+        },
+        {
+          "start": 54,
+          "end": 60,
+          "type": "Filler",
+          "firstTitle": "Precursor to a New Adventure! Apis, a Mysterious Girl!"
+        },
+        {
+          "start": 61,
+          "end": 61,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "An Angry Showdown! Cross the Red Line!"
+        },
+        {
+          "start": 62,
+          "end": 67,
+          "type": "Manga Canon",
+          "firstTitle": "The First Line of Defense? The Giant Whale Laboon Appears!"
+        },
+        {
+          "start": 68,
+          "end": 69,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Try Hard, Coby! Coby and Helmeppo’s Struggles in the Marines!"
+        },
+        {
+          "start": 70,
+          "end": 92,
+          "type": "Manga Canon",
+          "firstTitle": "An Ancient Island! The Shadow Hiding in Little Garden!"
+        },
+        {
+          "start": 93,
+          "end": 93,
+          "type": "Anime Canon",
+          "firstTitle": "Off to the Desert Kingdom! The Rain-Summoning Powder and the Rebel Army!"
+        },
+        {
+          "start": 94,
+          "end": 97,
+          "type": "Manga Canon",
+          "firstTitle": "The Heroes' Reunion! His Name Is Fire Fist Ace!"
+        },
+        {
+          "start": 98,
+          "end": 99,
+          "type": "Filler",
+          "firstTitle": "Enter the Desert Pirates! The Men Who Live Freely!"
+        },
+        {
+          "start": 100,
+          "end": 100,
+          "type": "Manga Canon",
+          "firstTitle": "Rebel Warrior Koza! The Dream Vowed to Vivi!"
+        },
+        {
+          "start": 101,
+          "end": 101,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Showdown in a Heat Haze! Ace vs. the Gallant Scorpion!"
+        },
+        {
+          "start": 102,
+          "end": 102,
+          "type": "Filler",
+          "firstTitle": "Ruins and Lost Ways! Vivi, Her Friends and the Country's Form!"
+        },
+        {
+          "start": 103,
+          "end": 130,
+          "type": "Manga Canon",
+          "firstTitle": "Spiders Café at 8 O’Clock! The Enemy Leaders Gather!"
+        },
+        {
+          "start": 131,
+          "end": 143,
+          "type": "Filler",
+          "firstTitle": "The First Patient! The Untold Story of the Rumble Ball!"
+        },
+        {
+          "start": 144,
+          "end": 195,
+          "type": "Manga Canon",
+          "firstTitle": "Caught Log! The King of Salvagers, Masira!"
+        },
+        {
+          "start": 196,
+          "end": 206,
+          "type": "Filler",
+          "firstTitle": "A State of Emergency Is Issued! A Notorious Pirate Ship Has Infiltrated!"
+        },
+        {
+          "start": 207,
+          "end": 212,
+          "type": "Manga Canon",
+          "firstTitle": "Great Adventure in Long Ring Long Land!"
+        },
+        {
+          "start": 213,
+          "end": 216,
+          "type": "Anime Canon",
+          "firstTitle": "Round 3! The Round-and-Round Roller Race!"
+        },
+        {
+          "start": 217,
+          "end": 219,
+          "type": "Manga Canon",
+          "firstTitle": "The Captains Square Off! The Final Combat Round!"
+        },
+        {
+          "start": 220,
+          "end": 225,
+          "type": "Filler",
+          "firstTitle": "Was It Lost? Stolen? Who Are You?"
+        },
+        {
+          "start": 226,
+          "end": 226,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Guy Who’s the Closest To Invincible? And the Most Dangerous Man!"
+        },
+        {
+          "start": 227,
+          "end": 278,
+          "type": "Manga Canon",
+          "firstTitle": "Navy Headquarters Admiral Aokiji! The Ferocity of an Ultimate Powerhouse!"
+        },
+        {
+          "start": 279,
+          "end": 283,
+          "type": "Filler",
+          "firstTitle": "Jump Towards the Falls! Luffy’s Feelings!"
+        },
+        {
+          "start": 284,
+          "end": 290,
+          "type": "Manga Canon",
+          "firstTitle": "I'm Not Gonna Hand Over the Blueprints! Franky's Decision!"
+        },
+        {
+          "start": 291,
+          "end": 292,
+          "type": "Filler",
+          "firstTitle": "Boss Luffy Returns! Is It a Dream or Reality? Lottery Ruckus!"
+        },
+        {
+          "start": 293,
+          "end": 302,
+          "type": "Manga Canon",
+          "firstTitle": "Bubble Master Kalifa! The Soap Trap Closes in on Nami!"
+        },
+        {
+          "start": 303,
+          "end": 303,
+          "type": "Filler",
+          "firstTitle": "Boss Luffy Is the Culprit? Track Down the Missing Great Cherry Tree!"
+        },
+        {
+          "start": 304,
+          "end": 316,
+          "type": "Manga Canon",
+          "firstTitle": "I Can't Protect Anyone Unless I Win! Third Gear Activated!"
+        },
+        {
+          "start": 317,
+          "end": 319,
+          "type": "Filler",
+          "firstTitle": "The Girl in Search of Her Yagara! Great Search in the City of Water!"
+        },
+        {
+          "start": 320,
+          "end": 325,
+          "type": "Manga Canon",
+          "firstTitle": "Everyone Finally Has a Bounty! A Pirate Group Worth Over 600 Million!"
+        },
+        {
+          "start": 326,
+          "end": 336,
+          "type": "Filler",
+          "firstTitle": "The Mysterious Band of Pirates! Sunny and the Dangerous Trap!"
+        },
+        {
+          "start": 337,
+          "end": 353,
+          "type": "Manga Canon",
+          "firstTitle": "Plunging Into the Devil’s Sea! The Mysterious Skeleton Floating in the Fog!"
+        },
+        {
+          "start": 354,
+          "end": 354,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "I Swear To Go See Him!! Brook and the Cape of Promise!"
+        },
+        {
+          "start": 355,
+          "end": 381,
+          "type": "Manga Canon",
+          "firstTitle": "Food, Nami and Shadows!! Luffy’s Enraged Counterattack!"
+        },
+        {
+          "start": 382,
+          "end": 384,
+          "type": "Filler",
+          "firstTitle": "The Slow-Slow Menace! \"Silver Fox\" Foxy Returns!"
+        },
+        {
+          "start": 385,
+          "end": 405,
+          "type": "Manga Canon",
+          "firstTitle": "Arriving at Halfway Through the Grand Line! The Red Line"
+        },
+        {
+          "start": 406,
+          "end": 407,
+          "type": "Filler",
+          "firstTitle": "Feudal Era Side Story! Boss Luffy Appears Again"
+        },
+        {
+          "start": 408,
+          "end": 417,
+          "type": "Manga Canon",
+          "firstTitle": "Landing! The All-Female Island, Amazon Lily"
+        },
+        {
+          "start": 418,
+          "end": 420,
+          "type": "Anime Canon",
+          "firstTitle": "The Friends' Whereabouts! The Science of Weather and the Mechanical Island!"
+        },
+        {
+          "start": 421,
+          "end": 421,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Friends' Whereabouts! A Negative Princess and the King of Demons!"
+        },
+        {
+          "start": 422,
+          "end": 425,
+          "type": "Manga Canon",
+          "firstTitle": "A Deadly Infiltration! The Underwater Prison Impel Down!"
+        },
+        {
+          "start": 426,
+          "end": 429,
+          "type": "Filler",
+          "firstTitle": "A Special Presentation Related to the Movie! A Gold Lion's Ambition on the Move!"
+        },
+        {
+          "start": 430,
+          "end": 452,
+          "type": "Manga Canon",
+          "firstTitle": "A Warlord in Prison! Jimbei the First Son of the Sea!"
+        },
+        {
+          "start": 453,
+          "end": 456,
+          "type": "Anime Canon",
+          "firstTitle": "The Friends' Whereabouts! The Weatheria Report and the Cyborg Animals!"
+        },
+        {
+          "start": 457,
+          "end": 458,
+          "type": "Filler",
+          "firstTitle": "A Special Retrospective Before Marineford! The Vow of the Brotherhood!"
+        },
+        {
+          "start": 459,
+          "end": 488,
+          "type": "Manga Canon",
+          "firstTitle": "Ticking Down to the Time of Battle! The Navy's Strongest Lineup in Position!"
+        },
+        {
+          "start": 489,
+          "end": 489,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Here Comes Shanks! The War of the Best Is Finally Over!"
+        },
+        {
+          "start": 490,
+          "end": 491,
+          "type": "Manga Canon",
+          "firstTitle": "Mighty Leaders Face Each Other Down! Heralding the \"New Era!\""
+        },
+        {
+          "start": 492,
+          "end": 492,
+          "type": "Filler",
+          "firstTitle": "The Strongest Tag-Team! Luffy and Toriko's Hard Struggle!"
+        },
+        {
+          "start": 493,
+          "end": 496,
+          "type": "Manga Canon",
+          "firstTitle": "Luffy and Ace! The Story of How the Brothers Met!"
+        },
+        {
+          "start": 497,
+          "end": 499,
+          "type": "Anime Canon",
+          "firstTitle": "Leaving the Dadan Family for Good? The Kids' Hideout Has Been Built!"
+        },
+        {
+          "start": 500,
+          "end": 505,
+          "type": "Manga Canon",
+          "firstTitle": "Freedom Taken Away! The Nobles' Plot Closing in on the Brothers!"
+        },
+        {
+          "start": 506,
+          "end": 506,
+          "type": "Anime Canon",
+          "firstTitle": "Straw Hats in Shock! The Bad News Has Reached Them!"
+        },
+        {
+          "start": 507,
+          "end": 519,
+          "type": "Manga Canon",
+          "firstTitle": "Reunited With Dark King Rayleigh! Decision Time for Luffy!"
+        },
+        {
+          "start": 520,
+          "end": 520,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Big Guns Assembled! The Danger of the Fake Straw Hats!"
+        },
+        {
+          "start": 521,
+          "end": 541,
+          "type": "Manga Canon",
+          "firstTitle": "The Battle Is On! Show Them What You Got From Training!"
+        },
+        {
+          "start": 542,
+          "end": 542,
+          "type": "Filler",
+          "firstTitle": "A Team Is Formed! Save Chopper"
+        },
+        {
+          "start": 543,
+          "end": 573,
+          "type": "Manga Canon",
+          "firstTitle": "The Death of the Hero! A Shocking Truth of Tiger!"
+        },
+        {
+          "start": 574,
+          "end": 574,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "To the New World! Heading for the Ultimate Sea!"
+        },
+        {
+          "start": 575,
+          "end": 578,
+          "type": "Filler",
+          "firstTitle": "Z's Ambition! Lily the Little Giant!"
+        },
+        {
+          "start": 579,
+          "end": 589,
+          "type": "Manga Canon",
+          "firstTitle": "Arriving! A Burning Island - Punk Hazard!"
+        },
+        {
+          "start": 590,
+          "end": 590,
+          "type": "Filler",
+          "firstTitle": "History's Strongest Collaboration vs. Glutton of the Sea"
+        },
+        {
+          "start": 591,
+          "end": 624,
+          "type": "Manga Canon",
+          "firstTitle": "Chopper's Fury! The Master's Inhumane Experiment!"
+        },
+        {
+          "start": 625,
+          "end": 625,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Intense! Aokiji vs. Doflamingo!"
+        },
+        {
+          "start": 626,
+          "end": 627,
+          "type": "Filler",
+          "firstTitle": "Caesar Goes Missing! The Pirate Alliance Makes a Sortie!"
+        },
+        {
+          "start": 628,
+          "end": 628,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "A Major Turnaround! Luffy's Angry Iron Fist Strikes!"
+        },
+        {
+          "start": 629,
+          "end": 632,
+          "type": "Manga Canon",
+          "firstTitle": "Startling! The Big News Shakes up the New World!"
+        },
+        {
+          "start": 633,
+          "end": 633,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "A Formidable, Unknown Warrior! Here Comes Lucy!"
+        },
+        {
+          "start": 634,
+          "end": 652,
+          "type": "Manga Canon",
+          "firstTitle": "A Pirate Noble! Cavendish!"
+        },
+        {
+          "start": 653,
+          "end": 653,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "A Decisive Battle! Giolla vs. the Straw Hats!"
+        },
+        {
+          "start": 654,
+          "end": 656,
+          "type": "Manga Canon",
+          "firstTitle": "Beautiful Sword! Cavendish of the White Horse!"
+        },
+        {
+          "start": 657,
+          "end": 657,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Most Violent Fighter! Logan vs. Rebecca!"
+        },
+        {
+          "start": 658,
+          "end": 678,
+          "type": "Manga Canon",
+          "firstTitle": "A Big Surprise! The True Identity of the Toy Soldier!"
+        },
+        {
+          "start": 679,
+          "end": 679,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Dashing Onto the Scene! The Chief of Staff of the Revolutionary Army, Sabo!"
+        },
+        {
+          "start": 680,
+          "end": 689,
+          "type": "Manga Canon",
+          "firstTitle": "The Devil's Trap! A Dressrosa Extermination Plan!"
+        },
+        {
+          "start": 690,
+          "end": 690,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "A United Front! Luffy's Breakthrough to the Victory!"
+        },
+        {
+          "start": 691,
+          "end": 730,
+          "type": "Manga Canon",
+          "firstTitle": "The Second Samurai! Evening Shower Kanjuro Appears"
+        },
+        {
+          "start": 731,
+          "end": 731,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "As Long as We Breathe! Stop the Deadly Birdcage!"
+        },
+        {
+          "start": 732,
+          "end": 736,
+          "type": "Manga Canon",
+          "firstTitle": "Dead or Alive! A Fateful Countdown!"
+        },
+        {
+          "start": 737,
+          "end": 737,
+          "type": "Anime Canon",
+          "firstTitle": "The Birth of the Legend! The Adventures of the Revolutionary Warrior Sabo!"
+        },
+        {
+          "start": 738,
+          "end": 738,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Brothers' Bond! The Untold Story Behind Luffy and Sabo's Reunion!"
+        },
+        {
+          "start": 739,
+          "end": 746,
+          "type": "Manga Canon",
+          "firstTitle": "The Strongest Creature! One of the Four Emperors - Kaido, King of the Beasts!"
+        },
+        {
+          "start": 747,
+          "end": 750,
+          "type": "Filler",
+          "firstTitle": "The Silver Fortress! Luffy and Barto's Great Adventure!"
+        },
+        {
+          "start": 751,
+          "end": 751,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Curtain-up on a New Adventure! Arriving at the Phantom Island, Zou!"
+        },
+        {
+          "start": 752,
+          "end": 774,
+          "type": "Manga Canon",
+          "firstTitle": "The New Warlord! The Legendary Whitebeard's Son Appears!"
+        },
+        {
+          "start": 775,
+          "end": 775,
+          "type": "Anime Canon",
+          "firstTitle": "Save Zunesha! The Straw Hat's Rescue Operation!"
+        },
+        {
+          "start": 776,
+          "end": 776,
+          "type": "Manga Canon",
+          "firstTitle": "Saying Goodbye and Descending From the Elephant! Setting Out to Take Back Sanji!"
+        },
+        {
+          "start": 777,
+          "end": 778,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "To the Reverie! Princess Vivi and Princess Shirahoshi!"
+        },
+        {
+          "start": 779,
+          "end": 779,
+          "type": "Manga Canon",
+          "firstTitle": "Kaido Returns! An Imminent Threat to the Worst Generation!"
+        },
+        {
+          "start": 780,
+          "end": 782,
+          "type": "Filler",
+          "firstTitle": "A Hungry Front! Luffy and the Navy Rookies!"
+        },
+        {
+          "start": 783,
+          "end": 788,
+          "type": "Manga Canon",
+          "firstTitle": "Sanji's Homecoming! Into Big Mom's Territory!"
+        },
+        {
+          "start": 789,
+          "end": 789,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Capital City Falls?! Big Mom and Jimbei"
+        },
+        {
+          "start": 790,
+          "end": 802,
+          "type": "Manga Canon",
+          "firstTitle": "The Emperor's Castle! Arriving at the Whole Cake Island!"
+        },
+        {
+          "start": 803,
+          "end": 803,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Past That He Let Go Of! Vinsmoke Sanji!"
+        },
+        {
+          "start": 804,
+          "end": 806,
+          "type": "Manga Canon",
+          "firstTitle": "To the East Blue! Sanji's Resolute Departure!"
+        },
+        {
+          "start": 807,
+          "end": 807,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "A Heartbreaking Duel! Luffy vs. Sanji! - Part 1"
+        },
+        {
+          "start": 808,
+          "end": 877,
+          "type": "Manga Canon",
+          "firstTitle": "A Heartbreaking Duel! Luffy vs. Sanji! - Part 2"
+        },
+        {
+          "start": 878,
+          "end": 879,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The World in Shock! The Fifth Emperor of the Sea Arrives!"
+        },
+        {
+          "start": 880,
+          "end": 880,
+          "type": "Manga Canon",
+          "firstTitle": "Sabo Goes Into Action! All the Captains of the Revolutionary Army Appear!"
+        },
+        {
+          "start": 881,
+          "end": 885,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Going Into Action! The Implacable New Admiral of the Fleet - Sakazuki!"
+        },
+        {
+          "start": 886,
+          "end": 886,
+          "type": "Manga Canon",
+          "firstTitle": "The Holyland in Tumult! The Targeted Princess Shirahoshi!"
+        },
+        {
+          "start": 887,
+          "end": 890,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "An Explosive Situation! Two Emperors of the Sea Going After Luffy!"
+        },
+        {
+          "start": 891,
+          "end": 894,
+          "type": "Manga Canon",
+          "firstTitle": "Climbing up a Waterfall! A Great Journey Through the Land of Wano's Sea Zone!"
+        },
+        {
+          "start": 895,
+          "end": 896,
+          "type": "Filler",
+          "firstTitle": "Side Story! The World's Greatest Bounty Hunter, Cidre!"
+        },
+        {
+          "start": 897,
+          "end": 906,
+          "type": "Manga Canon",
+          "firstTitle": "Save Otama! Straw Hat, Bounding Through the Wasteland!"
+        },
+        {
+          "start": 907,
+          "end": 907,
+          "type": "Filler",
+          "firstTitle": "20th Anniversary Special! Romance Dawn"
+        },
+        {
+          "start": 908,
+          "end": 923,
+          "type": "Manga Canon",
+          "firstTitle": "The Coming of the Treasure Ship! Luffytaro Returns the Favor!"
+        },
+        {
+          "start": 924,
+          "end": 924,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Capital in an Uproar! Another Assassin Targets Sanji!"
+        },
+        {
+          "start": 925,
+          "end": 987,
+          "type": "Manga Canon",
+          "firstTitle": "Dashing! The Righteous Soba Mask!"
+        },
+        {
+          "start": 988,
+          "end": 989,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Reinforcements Arrive! The Commander of the Whitebeard Pirates!"
+        },
+        {
+          "start": 990,
+          "end": 990,
+          "type": "Manga Canon",
+          "firstTitle": "Thunder Bagua! Here Comes Kaido's Son!"
+        },
+        {
+          "start": 991,
+          "end": 991,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Enemy or Ally? Luffy and Yamato!"
+        },
+        {
+          "start": 992,
+          "end": 1028,
+          "type": "Manga Canon",
+          "firstTitle": "Desire To Be Oden! Yamato’s Dream!"
+        },
+        {
+          "start": 1029,
+          "end": 1030,
+          "type": "Filler",
+          "firstTitle": "A Faint Memory! Luffy and Red-Haired's Daughter Uta!"
+        },
+        {
+          "start": 1031,
+          "end": 1083,
+          "type": "Manga Canon",
+          "firstTitle": "Nami Screams! A Deadly Death Race!"
+        },
+        {
+          "start": 1084,
+          "end": 1084,
+          "type": "Anime Canon",
+          "firstTitle": "Time to Depart - The Land of Wano and the Straw Hats"
+        },
+        {
+          "start": 1085,
+          "end": 1168,
+          "type": "Manga Canon",
+          "firstTitle": "The Last Curtain! Luffy and Momonosuke's Vow"
+        }
+      ]
+    },
+    {
+      "key": "bleach",
+      "franchise": "bleach",
+      "name": "Bleach (2004)",
+      "listedEpisodes": 366,
+      "minutesEach": 24,
+      "sourceName": "Anime Filler List",
+      "sourceUrl": "https://www.animefillerlist.com/shows/bleach",
+      "sourceUpdated": "26 October 2026",
+      "note": "Thousand-Year Blood War is a later series and is not in this list.",
+      "runs": [
+        {
+          "start": 1,
+          "end": 7,
+          "type": "Manga Canon",
+          "firstTitle": "The Day I Became a Shinigami"
+        },
+        {
+          "start": 8,
+          "end": 8,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "June 17, Memories in the Rain"
+        },
+        {
+          "start": 9,
+          "end": 26,
+          "type": "Manga Canon",
+          "firstTitle": "Unbeatable Enemy"
+        },
+        {
+          "start": 27,
+          "end": 27,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Release the Death Blow!"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "type": "Manga Canon",
+          "firstTitle": "Orihime Targeted"
+        },
+        {
+          "start": 32,
+          "end": 32,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Stars and the Stray"
+        },
+        {
+          "start": 33,
+          "end": 33,
+          "type": "Filler",
+          "firstTitle": "Miracle! The Mysterious New Hero"
+        },
+        {
+          "start": 34,
+          "end": 45,
+          "type": "Manga Canon",
+          "firstTitle": "Tragedy of Dawn"
+        },
+        {
+          "start": 46,
+          "end": 46,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Authentic Records! School of Shinigami"
+        },
+        {
+          "start": 47,
+          "end": 49,
+          "type": "Manga Canon",
+          "firstTitle": "The Avengers"
+        },
+        {
+          "start": 50,
+          "end": 50,
+          "type": "Filler",
+          "firstTitle": "The Reviving Lion"
+        },
+        {
+          "start": 51,
+          "end": 63,
+          "type": "Manga Canon",
+          "firstTitle": "Morning of the Sentence"
+        },
+        {
+          "start": 64,
+          "end": 108,
+          "type": "Filler",
+          "firstTitle": "New School Term, Renji Has Come to the Material World?!"
+        },
+        {
+          "start": 109,
+          "end": 109,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Ichigo and Rukia, Thoughts in the Revolving Around Heaven"
+        },
+        {
+          "start": 110,
+          "end": 110,
+          "type": "Manga Canon",
+          "firstTitle": "Reopening of the Substitute Business! The Terrifying Transfer Student"
+        },
+        {
+          "start": 111,
+          "end": 111,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Shock! The Father's True Identity"
+        },
+        {
+          "start": 112,
+          "end": 115,
+          "type": "Manga Canon",
+          "firstTitle": "The Commencement of War, Visoreds and the Arrancars"
+        },
+        {
+          "start": 116,
+          "end": 116,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Evil Eye, Aizen Returns"
+        },
+        {
+          "start": 117,
+          "end": 118,
+          "type": "Manga Canon",
+          "firstTitle": "Rukia's Battle Commences! The Freezing White Blade"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Zaraki Division's Secret Story! The Lucky Men"
+        },
+        {
+          "start": 121,
+          "end": 123,
+          "type": "Manga Canon",
+          "firstTitle": "Clash! The Protector vs. The Bearer"
+        },
+        {
+          "start": 124,
+          "end": 124,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Collision! Black Bankai and the White Bankai"
+        },
+        {
+          "start": 125,
+          "end": 127,
+          "type": "Manga Canon",
+          "firstTitle": "Urgent Report! Aizen's Terrifying Plan!"
+        },
+        {
+          "start": 128,
+          "end": 137,
+          "type": "Filler",
+          "firstTitle": "The Nightmare Arrancar! Team Hitsugaya moves out"
+        },
+        {
+          "start": 138,
+          "end": 140,
+          "type": "Manga Canon",
+          "firstTitle": "Hueco Mundo moves again! Hitsugaya vs. Yammy"
+        },
+        {
+          "start": 141,
+          "end": 141,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Goodbye..., Kurosaki!"
+        },
+        {
+          "start": 142,
+          "end": 142,
+          "type": "Manga Canon",
+          "firstTitle": "Strict Order! The Forbidden Rescue of Orihime Inoue"
+        },
+        {
+          "start": 143,
+          "end": 143,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Grimmjow Revived"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "type": "Manga Canon",
+          "firstTitle": "Ishida and Chad, The Quickening of a New Power"
+        },
+        {
+          "start": 146,
+          "end": 146,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Name's Nel! The Appearance of a Strange Arrancar"
+        },
+        {
+          "start": 147,
+          "end": 149,
+          "type": "Filler",
+          "firstTitle": "Forest of Menos! Search for the Missing Rukia"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "type": "Manga Canon",
+          "firstTitle": "Oath! Back Here Alive Again"
+        },
+        {
+          "start": 156,
+          "end": 156,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Ishida & Pesche, the United Attack of Friendship"
+        },
+        {
+          "start": 157,
+          "end": 159,
+          "type": "Manga Canon",
+          "firstTitle": "Ishida's Trump Card, Seele Schneider"
+        },
+        {
+          "start": 160,
+          "end": 161,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Testament, Your Heart is Right Here..."
+        },
+        {
+          "start": 162,
+          "end": 167,
+          "type": "Manga Canon",
+          "firstTitle": "Szayel Aporro Laughs, The Net Trapping Renji is Complete"
+        },
+        {
+          "start": 168,
+          "end": 189,
+          "type": "Filler",
+          "firstTitle": "The New Captain Appears! His Name Is Shūsuke Amagai"
+        },
+        {
+          "start": 190,
+          "end": 190,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Hueco Mundo Chapter Restart!"
+        },
+        {
+          "start": 191,
+          "end": 192,
+          "type": "Manga Canon",
+          "firstTitle": "The Frightening Banquet, Szayel Aporro Theater"
+        },
+        {
+          "start": 193,
+          "end": 193,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Irresistible, Puppet Show of Terror"
+        },
+        {
+          "start": 194,
+          "end": 203,
+          "type": "Manga Canon",
+          "firstTitle": "Neliel's Past"
+        },
+        {
+          "start": 204,
+          "end": 205,
+          "type": "Filler",
+          "firstTitle": "Ichigo's Seppuku Persuasion Strategy ☆"
+        },
+        {
+          "start": 206,
+          "end": 207,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Past Chapter Begins! The Truth from 110 Years Ago"
+        },
+        {
+          "start": 208,
+          "end": 208,
+          "type": "Manga Canon",
+          "firstTitle": "Aizen and the Genius Boy"
+        },
+        {
+          "start": 209,
+          "end": 209,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Muguruma 9th Division, Moves Out"
+        },
+        {
+          "start": 210,
+          "end": 212,
+          "type": "Manga Canon",
+          "firstTitle": "Hiyori Dies? The Beginning of Tragedy"
+        },
+        {
+          "start": 213,
+          "end": 214,
+          "type": "Filler",
+          "firstTitle": "The Konso Cop Karakuraiser is Born"
+        },
+        {
+          "start": 215,
+          "end": 221,
+          "type": "Manga Canon",
+          "firstTitle": "Defend Karakura Town! Entire Appearance of the Shinigami"
+        },
+        {
+          "start": 222,
+          "end": 223,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Most Evil Tag!? Suì-Fēng & Ōmaeda"
+        },
+        {
+          "start": 224,
+          "end": 227,
+          "type": "Manga Canon",
+          "firstTitle": "3 vs. 1 Battle! Rangiku's Crisis"
+        },
+        {
+          "start": 228,
+          "end": 266,
+          "type": "Filler",
+          "firstTitle": "Summer! Sea! Swimsuit Festival!!"
+        },
+        {
+          "start": 267,
+          "end": 268,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Connected Hearts! The Left Fist of Certain Death"
+        },
+        {
+          "start": 269,
+          "end": 273,
+          "type": "Manga Canon",
+          "firstTitle": "Ichigo and Uryū, Bonded Back to Back"
+        },
+        {
+          "start": 274,
+          "end": 274,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Hitsugaya, the Desperate Hyōten Hyakkasō!"
+        },
+        {
+          "start": 275,
+          "end": 275,
+          "type": "Manga Canon",
+          "firstTitle": "The Approaching Breath of Death, the King Who Rules Over Death!"
+        },
+        {
+          "start": 276,
+          "end": 276,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "One Hit Kill, Suì-Fēng, Bankai!"
+        },
+        {
+          "start": 277,
+          "end": 283,
+          "type": "Manga Canon",
+          "firstTitle": "Climax! Kyōraku vs. Starrk!"
+        },
+        {
+          "start": 284,
+          "end": 285,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Chain of Sacrifice, Harribel's Past"
+        },
+        {
+          "start": 286,
+          "end": 286,
+          "type": "Manga Canon",
+          "firstTitle": "Ichigo's Return! Protect Karakura Town"
+        },
+        {
+          "start": 287,
+          "end": 287,
+          "type": "Filler",
+          "firstTitle": "Side Story! Ichigo and the Magic Lamp"
+        },
+        {
+          "start": 288,
+          "end": 288,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "The Final trump card! Ichigo, Towards the Decisive Battle"
+        },
+        {
+          "start": 289,
+          "end": 289,
+          "type": "Manga Canon",
+          "firstTitle": "Byakuya vs. Kenpachi?! The Melee Commences"
+        },
+        {
+          "start": 290,
+          "end": 291,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "For the Sake of Justice?! The Man Who Deserted the Shinigami"
+        },
+        {
+          "start": 292,
+          "end": 294,
+          "type": "Manga Canon",
+          "firstTitle": "All Out War! Aizen vs. Shinigami"
+        },
+        {
+          "start": 295,
+          "end": 296,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "It's All a Trap... Engineered Bonds!"
+        },
+        {
+          "start": 297,
+          "end": 297,
+          "type": "Manga Canon",
+          "firstTitle": "The Extending Blade?! Ichigo vs. Gin!"
+        },
+        {
+          "start": 298,
+          "end": 299,
+          "type": "Filler",
+          "firstTitle": "Film! Festival! Shinigami Film Festival!"
+        },
+        {
+          "start": 300,
+          "end": 302,
+          "type": "Manga Canon",
+          "firstTitle": "Urahara Appears! Stop Aizen!"
+        },
+        {
+          "start": 303,
+          "end": 305,
+          "type": "Filler",
+          "firstTitle": "Real World and Shinigami! The New Year Special!"
+        },
+        {
+          "start": 306,
+          "end": 309,
+          "type": "Manga Canon",
+          "firstTitle": "For the Sake of Protecting! Ichigo vs. Tensa Zangetsu!"
+        },
+        {
+          "start": 310,
+          "end": 310,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Ichigo's Resolution! The Price of the Fierce Battle"
+        },
+        {
+          "start": 311,
+          "end": 341,
+          "type": "Filler",
+          "firstTitle": "The Soul Detective: Karakuraiser Takes Off Again!"
+        },
+        {
+          "start": 342,
+          "end": 343,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Thank You"
+        },
+        {
+          "start": 344,
+          "end": 344,
+          "type": "Manga Canon",
+          "firstTitle": "A Dispute in School?! Ichigo and Uryū, Fight Together!"
+        },
+        {
+          "start": 345,
+          "end": 345,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Uryū is Attacked, A Threat Draws Near the Friends!"
+        },
+        {
+          "start": 346,
+          "end": 346,
+          "type": "Manga Canon",
+          "firstTitle": "The Man with the Fullbring Ability: Kugo Ginjō"
+        },
+        {
+          "start": 347,
+          "end": 347,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "A Crisis Sneaking up on the Kurosaki Family?! Ichigo's Confusion!"
+        },
+        {
+          "start": 348,
+          "end": 350,
+          "type": "Manga Canon",
+          "firstTitle": "Power of the Substitute Badge, Ichigo's 'Pride'!"
+        },
+        {
+          "start": 351,
+          "end": 351,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Fullbring, The Detested Power!"
+        },
+        {
+          "start": 352,
+          "end": 354,
+          "type": "Manga Canon",
+          "firstTitle": "Tsukishima Attacks! The Training Has Been Thwarted"
+        },
+        {
+          "start": 355,
+          "end": 355,
+          "type": "Filler",
+          "firstTitle": "Shinigami at War! New Year in Seireitei Special!"
+        },
+        {
+          "start": 356,
+          "end": 356,
+          "type": "Manga Canon",
+          "firstTitle": "Friend or Foe?! Ginjō's True Intentions!"
+        },
+        {
+          "start": 357,
+          "end": 357,
+          "type": "Mixed Canon/Filler",
+          "firstTitle": "Tsukishima's Ability, the Danger is Drawing Near!"
+        },
+        {
+          "start": 358,
+          "end": 366,
+          "type": "Manga Canon",
+          "firstTitle": "Clash!? Xcution attacks Ginjō"
+        }
+      ]
+    }
+  ]
+}

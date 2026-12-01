@@ -1,6 +1,7 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import EntryList from "../../../components/EntryList.astro";
+import WatchContext from "../../../components/WatchContext.astro";
 import catalog from "../../../data/franchises.json";
 import { siteConfig } from "../../../../site.config";
 import { updatedLabel } from "../../../lib/format";
@@ -71,6 +72,7 @@ const faq = {
   <p class="eyebrow">Watch order</p>
   <h1>{franchise.seoTitle}</h1>
   <p class="dek">{franchise.dek}</p>
+  <WatchContext franchise={franchise} />
   <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
   {orderGuides.some((guide) => guide.franchise === franchise.slug) && (
     <p><a href={`/chronological-order/${franchise.slug}/`}>{franchise.name} chronological order for 2026</a></p>

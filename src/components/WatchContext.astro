@@ -1,0 +1,85 @@
+---
+import type { Franchise } from "../lib/types";
+import { formatDate, formatRuntime } from "../lib/format";
+
+interface Props {
+  franchise: Franchise;
+}
+
+const { franchise } = Astro.props;
+const leads: Record<string, string> = {
+  naruto:
+    "Watch Naruto, 220 episodes, then Naruto Shippuden, 500. Anime Filler List marks 90 and 203 of those as filler. Mixed episodes stay in. The films are not dropped into the middle of either series. On the Complete list, The Last comes after episode 500 and before Boruto. Boruto is 293 episodes and is not required.",
+  "one-piece":
+    "Watch the television series from episode 1. The checkbox is 1,180 episodes because AniList's next scheduled episode on 1 December 2026 was 1,181. Anime Filler List, updated 28 June 2026, marks 94 filler episodes through episode 1,168. Episodes 1,169–1,180 are not classified on that page. The films below stay off to the side.",
+  "dragon-ball":
+    "Watch the 1986 Dragon Ball series first, 153 episodes. Then pick one cut of the next story: Kai, 97 episodes plus 69 in The Final Chapters, or the original Z broadcast, 291 episodes. Do not watch both. Daima comes after that choice and before Super. There is no cited filler list for Z or Kai on this site.",
+  bleach:
+    "Watch the 2004 Bleach series, 366 episodes, then Thousand-Year Blood War: 13 episodes, 13, 14, and 10. Anime Filler List marks 163 of the 366 as filler. After episode 366, start the 2022 season. The four films are not the bridge."
+};
+const lead = leads[franchise.slug];
+const movies = franchise.entries.filter((entry) => entry.format === "MOVIE" && !entry.unreviewed);
+function place(views: string[]) {
+  if (views.includes("essential")) return "On the Essential list";
+  if (views.includes("complete")) return "After the television run, on Complete only";
+  return "Extras only";
+}
+---
+
+{
+  lead && (
+    <>
+      <p class="lede">{lead}</p>
+      {movies.length > 0 && (
+        <section>
+          <h2>Films</h2>
+          <p>
+            AniList dates these films. Neither AniList nor Anime Filler List publishes a television episode number to pause at, so this table does not invent one.
+          </p>
+          <div class="table-wrap">
+            <table class="guide">
+              <thead>
+                <tr>
+                  <th>Film</th>
+                  <th>AniList date</th>
+                  <th>Runtime</th>
+                  <th>Where it sits here</th>
+                </tr>
+              </thead>
+              <tbody>
+                {movies.map((movie) => (
+                  <tr>
+                    <td>{movie.title}</td>
+                    <td>{formatDate(movie.start) ?? "Date not listed"}</td>
+                    <td>{formatRuntime(movie.runtimeMin) ?? "Not listed"}</td>
+                    <td>{place(movie.views)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {franchise.slug === "one-piece" && (
+            <p>
+              Anime Filler List does mark television episodes 426–429 as filler, and their titles call them special presentations related to a movie. That is still not a sourced instruction to watch a particular film after a numbered episode.
+            </p>
+          )}
+          {franchise.slug === "naruto" && (
+            <p>
+              <a href="/filler/naruto/">Naruto filler list</a>. Skipping means skipping the filler label only. The 220 and 500 episode checkboxes still include those episodes.
+            </p>
+          )}
+          {franchise.slug === "one-piece" && (
+            <p>
+              <a href="/filler/one-piece/">One Piece filler list</a>. The skip figure is 94 episodes through 1,168, not a cut of the whole 1,180.
+            </p>
+          )}
+          {franchise.slug === "bleach" && (
+            <p>
+              <a href="/filler/bleach/">Bleach filler list</a>. After episode 366, continue with Thousand-Year Blood War.
+            </p>
+          )}
+        </section>
+      )}
+    </>
+  )
+}

@@ -1,69 +1,120 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { siteConfig } from "../../../site.config";
-import { fillerBlocks, rangeCount, rangeLabel } from "../../data/filler";
+import runsFile from "../../data/filler-runs.json";
+import { fillerFaqs, fillerPages } from "../../data/filler-pages";
 import { formatRuntime, updatedLabel } from "../../lib/format";
 import { franchiseBySlug } from "../../lib/catalog";
 
 export function getStaticPaths() {
-  const slugs = [...new Set(fillerBlocks.map((block) => block.franchise))];
-  return slugs.map((slug) => {
+  return (Object.keys(fillerPages) as (keyof typeof fillerPages)[]).map((slug) => {
     const franchise = franchiseBySlug(slug);
-    if (!franchise) throw new Error(`Missing franchise ${slug}`);
-    return { params: { franchise: slug }, props: { franchise, blocks: fillerBlocks.filter((block) => block.franchise === slug) } };
+    if (!franchise) throw new Error(slug);
+    const series = runsFile.series.filter((item) => item.franchise === slug);
+    return { params: { franchise: slug }, props: { franchise, series, guide: fillerPages[slug], faqs: fillerFaqs[slug] } };
   });
 }
 
-const { franchise, blocks } = Astro.props;
+const { franchise, series, guide, faqs } = Astro.props;
 const path = `/filler/${franchise.slug}/`;
-const intros: Record<string, { h1: string; description: string; lead: string }> = {
-  naruto: {
-    h1: "Naruto filler: which episodes the community list marks",
-    description: "Anime Filler List marks 90 Naruto episodes and 203 Shippuden episodes as filler. Mixed episodes are not included. The full series checkboxes still contain them.",
-    lead: "If you want the community skip list: 90 episodes of Naruto and 203 of Shippuden. At 23 minutes each, that is about 34 and a half hours, then about 78 hours. The Essential checkboxes are still 220 and 500, so this time sits inside those totals."
-  },
-  "one-piece": {
-    h1: "One Piece filler: 94 episodes, through 1168",
-    description: "Anime Filler List, updated 28 June 2026, marks 94 One Piece episodes as pure filler through episode 1168. Episodes 1169–1180 are not classified.",
-    lead: "Ninety-four episodes are marked pure filler, about 37 and a half hours at 24 minutes. The list was updated 28 June 2026 and stops at episode 1168. This site's television row counts 1180, from AniList's next episode on 1 December 2026, so episodes 1169–1180 are not called filler here."
-  },
-  bleach: {
-    h1: "Bleach filler: 163 episodes of the 2004 series",
-    description: "Anime Filler List, updated 26 October 2026, marks 163 of Bleach's 366 episodes as filler. Thousand-Year Blood War is not in that list.",
-    lead: "One hundred and sixty-three episodes of the 2004 series are marked filler, about 65 hours at 24 minutes. The longest blocks are 64–108, 228–266, and 311–341. Thousand-Year Blood War is a later series and is not part of this count."
-  }
+const title = `${guide.h1} — ${siteConfig.titleSuffix}`;
+
+function countType(runs, type) {
+  return runs.filter((run) => run.type === type).reduce((sum, run) => sum + run.end - run.start + 1, 0);
+}
+function rangeText(run) {
+  return run.start === run.end ? String(run.start) : `${run.start}–${run.end}`;
+}
+function noteFor(type) {
+  if (type === "Filler") return "In the skip count";
+  if (type === "Mixed Canon/Filler") return "Keep";
+  if (type === "Manga Canon") return "Watch";
+  return "Not in the filler total";
+}
+
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.url}/` },
+    { "@type": "ListItem", position: 2, name: `${franchise.name} watch order`, item: `${siteConfig.url}/watch-order/${franchise.slug}/` },
+    { "@type": "ListItem", position: 3, name: guide.h1, item: `${siteConfig.url}${path}` }
+  ]
 };
-const intro = intros[franchise.slug];
-const title = `${intro.h1} — ${siteConfig.titleSuffix}`;
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a }
+  }))
+};
 ---
 
-<Base title={title} description={intro.description} path={path} franchise={franchise.slug}>
+<Base title={title} description={guide.description} path={path} franchise={franchise.slug}>
   <p class="crumbs">
     <a href="/">Home</a> /
     <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /
-    Filler
+    Filler list
   </p>
-  <h1>{intro.h1}</h1>
-  <p class="lede">{intro.lead}</p>
-  <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
-  <h2>What the label means</h2>
+  <h1>{guide.h1}</h1>
+  <p class="lede">{guide.lead}</p>
+  <p class="updated">Checked against Anime Filler List. Page updated {updatedLabel(franchise.updated)}.</p>
+  <h2>How to read the table</h2>
   <p>
-    These ranges are the episodes Anime Filler List calls filler: anime-original material, not chapters of the manga. Episodes they call mixed are left out, because those still adapt manga scenes. This is not a ruling from the publisher, the studio, or the author. The date is the date on their page.
+    Each row is a contiguous run of the same label on Anime Filler List, not an official story arc. Manga canon is their label for episodes that adapt the manga. Mixed means they saw both manga scenes and anime-original scenes in the same episode, so those episodes are not in the skip count. Filler is the skip count. Anime canon is a fourth label they use on some shows. It is not inside the filler total printed on their page. None of this is a statement from the publisher.
   </p>
   {
-    blocks.map((block) => {
-      const count = rangeCount(block.ranges);
-      const minutes = count * block.minutesEach;
+    series.map((show) => {
+      const filler = countType(show.runs, "Filler");
+      const mixed = countType(show.runs, "Mixed Canon/Filler");
+      const canon = countType(show.runs, "Manga Canon");
+      const animeCanon = countType(show.runs, "Anime Canon");
       return (
         <section>
-          <h2>{block.title}</h2>
+          <h2>{show.name}</h2>
           <p>
-            {count} episodes, about {formatRuntime(minutes)}. Source: <a href={block.sourceUrl}>{block.sourceName}</a>, updated {block.sourceUpdated}. {block.sourceScope}
+            {show.listedEpisodes} episodes on <a href={show.sourceUrl}>{show.sourceName}</a>, updated {show.sourceUpdated}.
+            Filler {filler}. Mixed {mixed}. Manga canon {canon}.{animeCanon ? ` Anime canon ${animeCanon}.` : ""} About {formatRuntime(filler * show.minutesEach)} if you skip only the filler rows, using {show.minutesEach} minutes per episode from AniList.
+            {show.note ? ` ${show.note}` : ""}
           </p>
-          <p>{rangeLabel(block.ranges)}</p>
+          <div class="table-wrap">
+            <table class="guide">
+              <thead>
+                <tr>
+                  <th>Episodes</th>
+                  <th>Label</th>
+                  <th>Use</th>
+                  <th>First title on that list</th>
+                </tr>
+              </thead>
+              <tbody>
+                {show.runs.map((run) => (
+                  <tr>
+                    <td>{rangeText(run)}</td>
+                    <td>{run.type}</td>
+                    <td>{noteFor(run.type)}</td>
+                    <td>{run.firstTitle}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
       );
     })
   }
+  <h2>Questions</h2>
+  <section class="faq">
+    {faqs.map((item) => (
+      <details>
+        <summary>{item.q}</summary>
+        <p>{item.a}</p>
+      </details>
+    ))}
+  </section>
   <p><a href={`/watch-order/${franchise.slug}/`}>Back to the {franchise.name} watch order</a></p>
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>
 </Base>
