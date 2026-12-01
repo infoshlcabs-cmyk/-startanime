@@ -11,7 +11,8 @@ const continueData = franchises.map((franchise) => ({
   essential: franchise.entries
     .filter((entry) => entry.views.includes("essential"))
     .sort((a, b) => (a.order.essential || 0) - (b.order.essential || 0))
-    .map((entry) => ({ id: entry.id, title: entry.title }))
+    .map((entry) => ({ id: entry.id, title: entry.title })),
+  ids: franchise.entries.map((entry) => entry.id)
 }));
 const searchData = franchises.flatMap((franchise) =>
   franchise.entries.map((entry) => ({
@@ -50,6 +51,7 @@ const organization = {
     <input id="q" type="search" placeholder="Try Fate, Kai, or Film Red" autocomplete="off" />
   </form>
   <ul id="hits" class="hits"></ul>
+  <p id="search-empty" class="empty" hidden>No franchises or titles match that search.</p>
   <section aria-labelledby="continue-heading">
     <h2 id="continue-heading">Continue where you left off</h2>
     <p id="continue-empty" class="empty">Nothing checked yet. Open a franchise and tick what you have already seen. The ticks stay in this browser.</p>

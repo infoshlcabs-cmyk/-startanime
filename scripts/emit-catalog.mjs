@@ -59,7 +59,9 @@ function makeEntry(def) {
   let episodesListed = null;
   let airingNote = null;
   if (item.status === "NOT_YET_RELEASED") {
-    const announced = item.episodes ? `${item.episodes} episodes are listed as announced` : "No episode count is published yet";
+    const announced = item.episodes
+    ? `${item.episodes} ${item.episodes === 1 ? "episode is" : "episodes are"} listed as announced`
+    : "No episode count is published yet";
     airingNote = `${announced}. Nothing has aired, so this row is left out of the time estimate.`;
     episodes = null;
   } else if (air && air.airingAt * 1000 > now) {

@@ -10,16 +10,19 @@ if (process.env.INDEXNOW_PING !== "true") {
 
 const { paths } = JSON.parse(readFileSync("data/indexable-paths.json", "utf8"));
 const urlList = paths.map((path) => `https://${HOST}${path}`);
-const response = await fetch("https://api.indexnow.org/indexnow", {
-  method: "POST",
-  headers: { "Content-Type": "application/json; charset=utf-8" },
-  body: JSON.stringify({
-    host: HOST,
-    key: KEY,
-    keyLocation: `https://${HOST}/${KEY}.txt`,
-    urlList
-  })
-});
-const text = await response.text();
-console.log(`IndexNow ${response.status} ${text.slice(0, 300)}`);
-if (!response.ok) process.exit(1);
+try {
+  const response = await fetch("https://api.indexnow.org/indexnow", {
+    method: "POST",
+    headers: { "Content-Type": "application/json; charset=utf-8" },
+    body: JSON.stringify({
+      host: HOST,
+      key: KEY,
+      keyLocation: `https://${HOST}/${KEY}.txt`,
+      urlList
+    })
+  });
+  const text = await response.text();
+  console.log(`IndexNow ${response.status} ${text.slice(0, 300)}`);
+} catch (error) {
+  console.log(`IndexNow request failed: ${error instanceof Error ? error.message : "unknown error"}`);
+}

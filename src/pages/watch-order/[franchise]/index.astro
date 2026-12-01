@@ -72,7 +72,7 @@ const faq = {
   <p class="eyebrow">Watch order</p>
   <h1>{franchise.seoTitle}</h1>
   <p class="dek">{franchise.dek}</p>
-  <WatchContext franchise={franchise} />
+  <WatchContext franchise={franchise} part="lead" />
   <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
   {orderGuides.some((guide) => guide.franchise === franchise.slug) && (
     <p><a href={`/chronological-order/${franchise.slug}/`}>{franchise.name} chronological order for 2026</a></p>
@@ -146,7 +146,9 @@ const faq = {
       </section>
     </aside>
   </div>
-  
+
+  <WatchContext franchise={franchise} part="films" />
+
   {prerequisites.length > 0 && (
     <section aria-labelledby="before-heading">
       <h2 id="before-heading">Prerequisite guides</h2>

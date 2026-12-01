@@ -42,6 +42,18 @@ function dateOf(value) {
   return `${value.year}-${month}-${String(value.day).padStart(2, "0")}`;
 }
 
+function dateSpecificity(value) {
+  if (!value || typeof value !== "string") return 0;
+  return value.split("-").filter(Boolean).length;
+}
+
+function keepRicherDate(existing, incoming) {
+  if (incoming == null) return existing ?? null;
+  if (existing == null) return incoming;
+  if (dateSpecificity(incoming) < dateSpecificity(existing)) return existing;
+  return incoming;
+}
+
 function runtimeFor(format, episodes, duration) {
   if (episodes && duration) return episodes * duration;
   if (format === "MOVIE" && duration) return duration;
@@ -52,7 +64,7 @@ function catalogPatch(media) {
   const next = media.nextAiringEpisode;
   if (media.status === "NOT_YET_RELEASED") {
     const announced = media.episodes
-      ? `${media.episodes} episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate.`
+      ? `${media.episodes} ${media.episodes === 1 ? "episode is" : "episodes are"} listed as announced. Nothing has aired, so this row is left out of the time estimate.`
       : "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate.";
     return {
       episodes: null,
@@ -171,7 +183,13 @@ for (const franchise of catalog.franchises) {
     const fields = ["episodes", "episodesListed", "durationMin", "runtimeMin", "status", "start", "end", "romaji", "malId", "anilistUrl", "malUrl"];
     for (const field of fields) {
       const before = entry[field] ?? null;
-      const after = patch[field] ?? null;
+      let after = patch[field] ?? null;
+      if ((field === "start" || field === "end") && typeof before === "string") {
+        after = keepRicherDate(before, after);
+      }
+      if ((field === "episodes" || field === "episodesListed" || field === "runtimeMin") && after == null && before != null && (entry.status === "RELEASING" || patch.status === "RELEASING")) {
+        continue;
+      }
       if (before !== after) {
         changes.push(`${franchise.name}: ${entry.title} ${field} ${before ?? "none"} → ${after ?? "none"}`);
         entry[field] = patch[field];
@@ -212,14 +230,8 @@ for (const franchise of catalog.franchises) {
       const duration = full.duration ?? null;
       const episodes = full.episodes ?? null;
       const start = dateOf(full.startDate);
-      if (!episodes && !duration && !start) {
-        changes.push(`${franchise.name}: skipped thin relation ${full.title?.romaji || item.edge.node.id}`);
-        continue;
-      }
-      if ((full.format === "SPECIAL" || full.format === "TV_SHORT") && duration != null && duration < 15) {
-        changes.push(`${franchise.name}: skipped short promo ${full.title?.romaji || full.id}`);
-        continue;
-      }
+      if (!episodes && !duration && !start) continue;
+      if ((full.format === "SPECIAL" || full.format === "TV_SHORT") && duration != null && duration < 15) continue;
       const patch = full.episodes || full.duration || full.status ? catalogPatch({ ...full, relations: { edges: [] }, startDate: full.startDate, endDate: full.endDate, nextAiringEpisode: full.nextAiringEpisode }) : null;
       extra += 1;
       const title = full.title?.english || full.title?.romaji || item.edge.node.title.romaji;

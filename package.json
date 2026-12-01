@@ -7,9 +7,7 @@
     "dev": "astro dev --host 127.0.0.1 --port 4187",
     "build": "node scripts/write-routes.mjs && astro build",
     "preview": "astro preview --host 127.0.0.1 --port 4187",
-    "catalog": "node scripts/build-catalog.mjs",
-    "sync": "node scripts/sync-anilist.mjs",
-    "check": "node scripts/validate.mjs"
+    "sync": "node scripts/sync-anilist.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.6.0",

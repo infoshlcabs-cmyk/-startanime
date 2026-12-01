@@ -1,5 +1,8 @@
 import catalog from "../data/franchises.json";
+import kept from "../../data/kept-pages.json";
 import type { Entry, Franchise } from "./types";
+
+const keptIds = new Set(kept.pages);
 
 export const franchises = catalog.franchises as Franchise[];
 export const generatedAt = catalog.generatedAt;
@@ -31,5 +34,6 @@ export function neighbors(list: Entry[], entry: Entry): { index: number; prev?: 
 }
 
 export function entryPath(franchise: Franchise, entry: Entry): string {
-  return `/watch-order/${franchise.slug}/${entry.id}/`;
+  if (keptIds.has(entry.id)) return `/watch-order/${franchise.slug}/${entry.id}/`;
+  return `/watch-order/${franchise.slug}/#${entry.id}`;
 }

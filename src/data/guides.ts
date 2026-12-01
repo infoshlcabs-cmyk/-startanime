@@ -259,7 +259,7 @@ export const orderGuides: OrderGuide[] = [
       "Naruto story order in 2026 matches the two television series. Films are not spliced in, and filler is not cut.",
     paragraphs: [
       "The television chronology is simple: Naruto, then Naruto Shippuden. AniList lists 220 and 500 episodes. The shows aired in that order, and the story is in that order. There is no Kai-style recut to choose instead.",
-      "What people mean by a chronological rewatch is usually a filler cut, or a plan that drops films between arcs. This site does not publish filler ranges. None are sourced on the rows. The films stay on the extras list instead of being inserted after specific episodes.",
+      "A community filler list for Naruto and Shippuden is on the Naruto filler page at /filler/naruto/. Those ranges sit inside the 220 and 500 episode totals. The films stay off to the side instead of being inserted after a numbered episode, because neither AniList nor Anime Filler List gives The Last or the other films a pause point.",
       "After the war, story order continues with The Last, then Boruto. Essential does not require either. Boruto's 293 episodes are finished. Part 2 and the Naruto × Ninku crossover are not yet released and are not given a year in this order.",
       "So the chronology this page will defend is the two television series, in full, and then an optional epilogue. It is not a hidden canon list."
     ],

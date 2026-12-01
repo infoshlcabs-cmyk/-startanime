@@ -9,6 +9,7 @@ type ContinueFranchise = {
   slug: string;
   name: string;
   essential: ContinueEntry[];
+  ids?: string[];
   entries: { id: string; title: string; franchise: string; slug: string }[];
 };
 
@@ -48,8 +49,13 @@ function decodeBackup(code: string): Store {
   if (!trimmed.startsWith("SA1.")) throw new Error("That code does not start with SA1.");
   const b64 = trimmed.slice(4).replaceAll("-", "+").replaceAll("_", "/");
   const pad = b64.length % 4 === 0 ? "" : "=".repeat(4 - (b64.length % 4));
-  const json = decodeURIComponent(escape(atob(b64 + pad)));
-  const data = JSON.parse(json) as { v?: number; checked?: Record<string, true> };
+  let data: { v?: number; checked?: Record<string, true> };
+  try {
+    const json = decodeURIComponent(escape(atob(b64 + pad)));
+    data = JSON.parse(json) as { v?: number; checked?: Record<string, true> };
+  } catch {
+    throw new Error("That code could not be read.");
+  }
   if (data.v !== 1 || !data.checked || typeof data.checked !== "object") {
     throw new Error("That code could not be read.");
   }
@@ -140,16 +146,16 @@ function updateCalc(store: Store) {
       `${unknown} ${unknown === 1 ? "entry has" : "entries have"} no published runtime and ${unknown === 1 ? "is" : "are"} left out of the estimate.`
     );
   }
-  const fillerMinutes = [...document.querySelectorAll<HTMLElement>("[data-tags]")].reduce((sum, row) => {
-    if (!(row.dataset.tags || "").split(/\s+/).includes("filler")) return sum;
+  const fillerRows = rowsFor(view).filter(
+    (row) => (row.dataset.tags || "").split(/\s+/).includes("filler") && !store.checked[row.dataset.id || ""]
+  );
+  const fillerMinutes = fillerRows.reduce((sum, row) => {
     const runtime = num(row, "minutes");
     return runtime == null ? sum : sum + runtime;
   }, 0);
   if (fillerMinutes > 0) {
     const fillerHours = Math.round((fillerMinutes / 60) * 10) / 10;
-    const unverified = [...document.querySelectorAll<HTMLElement>("[data-tags]")].some(
-      (row) => (row.dataset.tags || "").split(/\s+/).includes("filler") && row.dataset.fillerVerified !== "yes"
-    );
+    const unverified = fillerRows.some((row) => row.dataset.fillerVerified !== "yes");
     parts.push(
       unverified
         ? `Filler-tagged rows add up to about ${fillerHours} hours. Those tags are not fully verified.`
@@ -188,10 +194,11 @@ function renderContinue(store: Store) {
   const franchises = JSON.parse(dataEl.textContent || "[]") as ContinueFranchise[];
   const items = franchises
     .map((franchise) => {
+      const mine = new Set(franchise.ids?.length ? franchise.ids : franchise.essential.map((entry) => entry.id));
       const touched = Object.entries(store.touchedAt)
-        .filter(([id]) => franchise.essential.some((entry) => entry.id === id) || store.checked[id])
+        .filter(([id]) => mine.has(id))
         .map(([, at]) => at);
-      const anyChecked = franchise.essential.some((entry) => store.checked[entry.id]);
+      const anyChecked = [...mine].some((id) => store.checked[id]);
       if (!anyChecked && touched.length === 0) return null;
       const next = franchise.essential.find((entry) => !store.checked[entry.id]);
       return {
@@ -230,9 +237,15 @@ function renderHits(query: string) {
   if (!box || !dataEl) return;
   const q = query.trim().toLowerCase();
   box.innerHTML = "";
-  if (q.length < 2) return;
+  const empty = document.querySelector<HTMLElement>("#search-empty");
+  if (q.length < 2) {
+    if (empty) empty.hidden = true;
+    return;
+  }
   const entries = JSON.parse(dataEl.textContent || "[]") as ContinueFranchise["entries"];
   const matches = entries.filter((entry) => entry.title.toLowerCase().includes(q)).slice(0, 8);
+  const anyCard = [...document.querySelectorAll<HTMLElement>("[data-franchise-card]")].some((card) => !card.hidden);
+  if (empty) empty.hidden = !(q.length >= 2 && matches.length === 0 && !anyCard);
   for (const entry of matches) {
     const li = document.createElement("li");
     const a = document.createElement("a");
