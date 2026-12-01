@@ -1,0 +1,4288 @@
+{
+  "generatedAt": "2026-12-01",
+  "source": "AniList GraphQL, fetched 1 December 2026. Essential order is editorial and is not rewritten by the catalog sync.",
+  "franchises": [
+    {
+      "slug": "fate",
+      "name": "Fate",
+      "seoTitle": "Fate Watch Order: Where to Start + Full Path",
+      "description": "Fate watch order for a first viewing: Unlimited Blade Works, the Heaven's Feel films, then Fate/Zero, plus the wider release run and the films.",
+      "dek": "Route-first for the stay-night story. Zero is the prequel, not the only legal start.",
+      "explainer": [
+        "Fate/stay night was a visual novel with three routes. The anime does not adapt them as one television season. The 2006 series mixes routes. The 2014 Unlimited Blade Works series adapts one route across two cours. The Heaven's Feel story is three films. Fate/Zero is a prequel that was animated earlier than those versions and gives away things the stay-night routes treat as discoveries.",
+        "Essential on this page is route-first: Unlimited Blade Works season 1, season 2, the three Heaven's Feel films, then both cours of Fate/Zero. If you would rather see the war in story order, start with Fate/Zero and then come back to Unlimited Blade Works. Both starts are coherent. This page picks one and keeps the other visible as release order on Complete.",
+        "Spin-offs do not continue the stay-night ending. Apocrypha, Extra, Lord El-Melloi II, Grand Order, Prisma Illya, and strange Fake are separate stories. They are on Complete or on the film list, not on Essential."
+      ],
+      "viewNotes": {
+        "essential": "Unlimited Blade Works, then Heaven's Feel, then Fate/Zero. The 2006 series is not on this path.",
+        "complete": "Release order for the stay-night adaptations, then the larger Fate anime that is not a clip or a commercial.",
+        "extras": "Films and longer specials. Heaven's Feel is also on Essential, because those films are the route, not a side story."
+      },
+      "faqs": [
+        {
+          "q": "Should I start with Fate/Zero?",
+          "a": "You can. Zero is the prequel and it was produced before the 2014 series. Essential here starts with Unlimited Blade Works so Zero's reveals come after the stay-night routes. Complete lists Zero in the year it aired."
+        },
+        {
+          "q": "Is the 2006 Fate/stay night series required?",
+          "a": "No. It is a real adaptation, and it is on the Complete list, but it combines routes instead of telling one of them cleanly."
+        },
+        {
+          "q": "Do I watch the Unlimited Blade Works film or the series?",
+          "a": "Essential uses the 2014 television series, split by AniList into a 13-episode season and a 13-episode second season. The 2010 film is on the film list as an earlier version of that route."
+        },
+        {
+          "q": "Where does Fate/strange Fake go?",
+          "a": "After you care about Fate at all. It is not a sequel to Heaven's Feel. Whispers of Dawn is the special that comes before the 13-episode series. A follow-up is listed on AniList as not yet released and is not on Essential."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AniList",
+          "url": "https://anilist.co",
+          "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        }
+      ],
+      "entries": [
+        {
+          "id": "fate-ubw-1",
+          "title": "Fate/stay night: Unlimited Blade Works",
+          "romaji": "Fate/stay night: Unlimited Blade Works",
+          "format": "TV",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 312,
+          "status": "FINISHED",
+          "start": "2014-10-05",
+          "end": "2014-12-28",
+          "anilistId": 19603,
+          "malId": 22297,
+          "anilistUrl": "https://anilist.co/anime/19603",
+          "malUrl": "https://myanimelist.net/anime/22297",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 10,
+            "complete": 50,
+            "extras": null
+          },
+          "note": "First cour of the 2014 television route. AniList lists it as 13 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-ubw-2",
+          "title": "Fate/stay night: Unlimited Blade Works Season 2",
+          "romaji": "Fate/stay night: Unlimited Blade Works 2nd Season",
+          "format": "TV",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 312,
+          "status": "FINISHED",
+          "start": "2015-04-05",
+          "end": "2015-06-28",
+          "anilistId": 20792,
+          "malId": 28701,
+          "anilistUrl": "https://anilist.co/anime/20792",
+          "malUrl": "https://myanimelist.net/anime/28701",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 20,
+            "complete": 60,
+            "extras": null
+          },
+          "note": "Second cour. Watch it right after season 1.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-hf-1",
+          "title": "Fate/stay night: Heaven's Feel I. presage flower",
+          "romaji": "Fate/stay night [Heaven's Feel] I. presage flower",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 120,
+          "runtimeMin": 120,
+          "status": "FINISHED",
+          "start": "2017-10-14",
+          "end": "2017-10-14",
+          "anilistId": 20791,
+          "malId": 25537,
+          "anilistUrl": "https://anilist.co/anime/20791",
+          "malUrl": "https://myanimelist.net/anime/25537",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 30,
+            "complete": 70,
+            "extras": 30
+          },
+          "note": "First of the three Heaven's Feel films.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-hf-2",
+          "title": "Fate/stay night: Heaven's Feel II. lost butterfly",
+          "romaji": "Fate/stay night [Heaven's Feel] II. lost butterfly",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 117,
+          "runtimeMin": 117,
+          "status": "FINISHED",
+          "start": "2019-01-12",
+          "end": "2019-01-12",
+          "anilistId": 21718,
+          "malId": 33049,
+          "anilistUrl": "https://anilist.co/anime/21718",
+          "malUrl": "https://myanimelist.net/anime/33049",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 40,
+            "complete": 110,
+            "extras": 40
+          },
+          "note": "Second Heaven's Feel film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-hf-3",
+          "title": "Fate/stay night: Heaven's Feel III. spring song",
+          "romaji": "Fate/stay night [Heaven's Feel] III. spring song",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 122,
+          "runtimeMin": 122,
+          "status": "FINISHED",
+          "start": "2020-08-15",
+          "end": "2020-08-15",
+          "anilistId": 21719,
+          "malId": 33050,
+          "anilistUrl": "https://anilist.co/anime/21719",
+          "malUrl": "https://myanimelist.net/anime/33050",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 50,
+            "complete": 140,
+            "extras": 50
+          },
+          "note": "Third Heaven's Feel film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-zero-1",
+          "title": "Fate/Zero",
+          "romaji": "Fate/Zero",
+          "format": "TV",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 312,
+          "status": "FINISHED",
+          "start": "2011-10-02",
+          "end": "2011-12-25",
+          "anilistId": 10087,
+          "malId": 10087,
+          "anilistUrl": "https://anilist.co/anime/10087",
+          "malUrl": "https://myanimelist.net/anime/10087",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 60,
+            "complete": 30,
+            "extras": null
+          },
+          "note": "Prequel. Essential places both Zero cours after Heaven's Feel. Complete places them in 2011, when they aired.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-zero-2",
+          "title": "Fate/Zero Season 2",
+          "romaji": "Fate/Zero 2nd Season",
+          "format": "TV",
+          "episodes": 12,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 288,
+          "status": "FINISHED",
+          "start": "2012-04-08",
+          "end": "2012-06-24",
+          "anilistId": 11741,
+          "malId": 11741,
+          "anilistUrl": "https://anilist.co/anime/11741",
+          "malUrl": "https://myanimelist.net/anime/11741",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 70,
+            "complete": 40,
+            "extras": null
+          },
+          "note": "Second cour of Fate/Zero.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-2006",
+          "title": "Fate/stay night (2006)",
+          "romaji": "Fate/stay night",
+          "format": "TV",
+          "episodes": 24,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 576,
+          "status": "FINISHED",
+          "start": "2006-01-07",
+          "end": "2006-06-17",
+          "anilistId": 356,
+          "malId": 356,
+          "anilistUrl": "https://anilist.co/anime/356",
+          "malUrl": "https://myanimelist.net/anime/356",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 10,
+            "extras": null
+          },
+          "note": "The 2006 television series mixes more than one route. It is not the default start.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-ubw-movie",
+          "title": "Fate/stay night: Unlimited Blade Works (2010 film)",
+          "romaji": "Fate/stay night Movie: UNLIMITED BLADE WORKS",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 105,
+          "runtimeMin": 105,
+          "status": "FINISHED",
+          "start": "2010-01-23",
+          "end": "2010-01-23",
+          "anilistId": 6922,
+          "malId": 6922,
+          "anilistUrl": "https://anilist.co/anime/6922",
+          "malUrl": "https://myanimelist.net/anime/6922",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 20,
+            "extras": 10
+          },
+          "note": "Earlier film of the Unlimited Blade Works route. Essential uses the television series instead.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-sunny-day",
+          "title": "Unlimited Blade Works: sunny day",
+          "romaji": "Fate/stay night: Unlimited Blade Works 2nd Season - sunny day",
+          "format": "SPECIAL",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 10,
+          "runtimeMin": 10,
+          "status": "FINISHED",
+          "start": "2015-10-07",
+          "end": "2015-10-07",
+          "anilistId": 21318,
+          "malId": 31389,
+          "anilistUrl": "https://anilist.co/anime/21318",
+          "malUrl": "https://myanimelist.net/anime/31389",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 20
+          },
+          "note": "A short alternate-ending special, 10 minutes on AniList. Not required.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-apo",
+          "title": "Fate/Apocrypha",
+          "romaji": "Fate/Apocrypha",
+          "format": "TV",
+          "episodes": 25,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 600,
+          "status": "FINISHED",
+          "start": "2017-07-02",
+          "end": "2017-12-31",
+          "anilistId": 98035,
+          "malId": 34662,
+          "anilistUrl": "https://anilist.co/anime/98035",
+          "malUrl": "https://myanimelist.net/anime/34662",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 80,
+            "extras": null
+          },
+          "note": "A separate war, not a sequel to stay night.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-extra",
+          "title": "Fate/EXTRA Last Encore",
+          "romaji": "Fate/EXTRA Last Encore",
+          "format": "TV",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 312,
+          "status": "FINISHED",
+          "start": "2018-01-28",
+          "end": "2018-07-29",
+          "anilistId": 21717,
+          "malId": 33047,
+          "anilistUrl": "https://anilist.co/anime/21717",
+          "malUrl": "https://myanimelist.net/anime/33047",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 90,
+            "extras": null
+          },
+          "note": "Adapts the Fate/Extra setting, not the stay-night routes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-melloi-pre",
+          "title": "Lord El-Melloi II's Case Files: a grave keeper, a cat, and a mage",
+          "romaji": "Lord El-Melloi II-sei no Jikenbo: \"Rail Zeppelin\" Grace note - Hakamori to Neko to Majutsu-shi",
+          "format": "SPECIAL",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 25,
+          "runtimeMin": 25,
+          "status": "FINISHED",
+          "start": "2018-12-31",
+          "end": "2018-12-31",
+          "anilistId": 106862,
+          "malId": 38936,
+          "anilistUrl": "https://anilist.co/anime/106862",
+          "malUrl": "https://myanimelist.net/anime/38936",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 100,
+            "extras": 60
+          },
+          "note": "Special that sits with the Case Files series.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-melloi",
+          "title": "Lord El-Melloi II's Case Files",
+          "romaji": "Lord El-Melloi II-sei no Jikenbo: \"Rail Zeppelin\" Grace note",
+          "format": "TV",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 312,
+          "status": "FINISHED",
+          "start": "2019-07-07",
+          "end": "2019-09-29",
+          "anilistId": 106918,
+          "malId": 38959,
+          "anilistUrl": "https://anilist.co/anime/106918",
+          "malUrl": "https://myanimelist.net/anime/38959",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 120,
+            "extras": null
+          },
+          "note": "Thirteen television episodes. A mage-craft mystery, not a Holy Grail War retread.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-melloi-special",
+          "title": "Lord El-Melloi II's Case Files special episode",
+          "romaji": "Lord El-Melloi II-sei no Jikenbo: \"Rail Zeppelin\" Grace note Tokubetsu-hen",
+          "format": "SPECIAL",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 53,
+          "runtimeMin": 53,
+          "status": "FINISHED",
+          "start": "2021-12-31",
+          "end": "2021-12-31",
+          "anilistId": 136344,
+          "malId": 49361,
+          "anilistUrl": "https://anilist.co/anime/136344",
+          "malUrl": "https://myanimelist.net/anime/49361",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 150,
+            "extras": 70
+          },
+          "note": "Later Case Files special, listed by AniList at 53 minutes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-fgo-first",
+          "title": "Fate/Grand Order: First Order",
+          "romaji": "Fate/Grand Order: First Order",
+          "format": "SPECIAL",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 74,
+          "runtimeMin": 74,
+          "status": "FINISHED",
+          "start": "2016-12-31",
+          "end": "2016-12-31",
+          "anilistId": 97815,
+          "malId": 34321,
+          "anilistUrl": "https://anilist.co/anime/97815",
+          "malUrl": "https://myanimelist.net/anime/34321",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 45,
+            "extras": 80
+          },
+          "note": "Opening special for the Grand Order anime. AniList lists it as 74 minutes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-camelot-1",
+          "title": "Fate/Grand Order: Camelot — Wandering; Agateram",
+          "romaji": "Fate/Grand Order: Shinsei Entaku Ryouiki Camelot - Wandering; Agateram",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 89,
+          "runtimeMin": 89,
+          "status": "FINISHED",
+          "start": "2020",
+          "end": "2020",
+          "anilistId": 103276,
+          "malId": null,
+          "anilistUrl": "https://anilist.co/anime/103276",
+          "malUrl": null,
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 125,
+            "extras": 90
+          },
+          "note": "First Camelot film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-camelot-2",
+          "title": "Fate/Grand Order: Camelot — Paladin; Agateram",
+          "romaji": "Fate/Grand Order: Shinsei Entaku Ryouiki Camelot - Paladin; Agateram",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 96,
+          "runtimeMin": 96,
+          "status": "FINISHED",
+          "start": "2021",
+          "end": "2021",
+          "anilistId": 103277,
+          "malId": null,
+          "anilistUrl": "https://anilist.co/anime/103277",
+          "malUrl": null,
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 130,
+            "extras": 100
+          },
+          "note": "Second Camelot film. Watch it after the first.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-babylonia",
+          "title": "Fate/Grand Order: Absolute Demonic Front Babylonia",
+          "romaji": "Fate/Grand Order: Zettai Majuu Sensen Babylonia",
+          "format": "TV",
+          "episodes": 21,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 504,
+          "status": "FINISHED",
+          "start": "2019-10-05",
+          "end": "2020-03-21",
+          "anilistId": 103275,
+          "malId": 38084,
+          "anilistUrl": "https://anilist.co/anime/103275",
+          "malUrl": "https://myanimelist.net/anime/38084",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 135,
+            "extras": null
+          },
+          "note": "Television series. You do not need it to finish Heaven's Feel.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-solomon",
+          "title": "Fate/Grand Order: Grand Temple of Time Solomon",
+          "romaji": "Fate/Grand Order: Shuukyoku Tokuiten - Kani Jikan Shinden Solomon",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 94,
+          "runtimeMin": 94,
+          "status": "FINISHED",
+          "start": "2021-07-30",
+          "end": "2021-07-30",
+          "anilistId": 116756,
+          "malId": 41497,
+          "anilistUrl": "https://anilist.co/anime/116756",
+          "malUrl": "https://myanimelist.net/anime/41497",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 160,
+            "extras": 110
+          },
+          "note": "Film that follows the Grand Order television story. Not part of stay night.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-whispers",
+          "title": "Fate/strange Fake: Whispers of Dawn",
+          "romaji": "Fate/strange Fake: Whispers of Dawn",
+          "format": "SPECIAL",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 55,
+          "runtimeMin": 55,
+          "status": "FINISHED",
+          "start": "2023-07-02",
+          "end": "2023-07-02",
+          "anilistId": 154966,
+          "malId": 53127,
+          "anilistUrl": "https://anilist.co/anime/154966",
+          "malUrl": "https://myanimelist.net/anime/53127",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 165,
+            "extras": 120
+          },
+          "note": "Special that comes before the strange Fake series.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-fake",
+          "title": "Fate/strange Fake",
+          "romaji": "Fate/strange Fake",
+          "format": "TV",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 25,
+          "runtimeMin": 325,
+          "status": "FINISHED",
+          "start": "2026-01-03",
+          "end": "2026-03-28",
+          "anilistId": 166617,
+          "malId": 55830,
+          "anilistUrl": "https://anilist.co/anime/166617",
+          "malUrl": "https://myanimelist.net/anime/55830",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 170,
+            "extras": null
+          },
+          "note": "Thirteen television episodes, finished in 2026 on the AniList dates. A different story from stay night.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-illya",
+          "title": "Fate/kaleid liner Prisma Illya",
+          "romaji": "Fate/kaleid liner Prisma☆Illya",
+          "format": "ONA",
+          "episodes": 10,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 240,
+          "status": "FINISHED",
+          "start": "2013-07-06",
+          "end": "2013-09-07",
+          "anilistId": 14829,
+          "malId": 14829,
+          "anilistUrl": "https://anilist.co/anime/14829",
+          "malUrl": "https://myanimelist.net/anime/14829",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 175,
+            "extras": null
+          },
+          "note": "Magical-girl spin-off. Seasons are in air order on this list.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-illya-2",
+          "title": "Prisma Illya 2wei!",
+          "romaji": "Fate/kaleid liner Prisma☆Illya 2wei!",
+          "format": "TV",
+          "episodes": 10,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 240,
+          "status": "FINISHED",
+          "start": "2014-07-10",
+          "end": "2014-09-11",
+          "anilistId": 20467,
+          "malId": 20509,
+          "anilistUrl": "https://anilist.co/anime/20467",
+          "malUrl": "https://myanimelist.net/anime/20509",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 180,
+            "extras": null
+          },
+          "note": "Second Prisma Illya television season.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-illya-herz",
+          "title": "Prisma Illya 2wei Herz!",
+          "romaji": "Fate/kaleid liner Prisma☆Illya 2wei Herz!",
+          "format": "TV",
+          "episodes": 10,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 240,
+          "status": "FINISHED",
+          "start": "2015-07-25",
+          "end": "2015-09-26",
+          "anilistId": 20845,
+          "malId": 27525,
+          "anilistUrl": "https://anilist.co/anime/20845",
+          "malUrl": "https://myanimelist.net/anime/27525",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 185,
+            "extras": null
+          },
+          "note": "Continuation of 2wei.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-illya-3",
+          "title": "Prisma Illya 3rei!!",
+          "romaji": "Fate/kaleid liner Prisma☆Illya 3rei!!",
+          "format": "TV",
+          "episodes": 12,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 288,
+          "status": "FINISHED",
+          "start": "2016-07-06",
+          "end": "2016-09-21",
+          "anilistId": 21379,
+          "malId": 31706,
+          "anilistUrl": "https://anilist.co/anime/21379",
+          "malUrl": "https://myanimelist.net/anime/31706",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 190,
+            "extras": null
+          },
+          "note": "Later Prisma Illya television season.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-illya-vow",
+          "title": "Prisma Illya: Vow in the Snow",
+          "romaji": "Fate/kaleid liner Prisma☆Illya: Sekka no Chikai",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 89,
+          "runtimeMin": 89,
+          "status": "FINISHED",
+          "start": "2017-08-26",
+          "end": "2017-08-26",
+          "anilistId": 97757,
+          "malId": 34100,
+          "anilistUrl": "https://anilist.co/anime/97757",
+          "malUrl": "https://myanimelist.net/anime/34100",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 195,
+            "extras": 130
+          },
+          "note": "Film in the Prisma Illya line.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-illya-licht",
+          "title": "Prisma Illya: Licht Nameless Girl",
+          "romaji": "Fate/kaleid liner Prisma☆Illya: Licht - Namae no Nai Shoujo",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 94,
+          "runtimeMin": 94,
+          "status": "FINISHED",
+          "start": "2021-08-27",
+          "end": "2021-08-27",
+          "anilistId": 118743,
+          "malId": 42030,
+          "anilistUrl": "https://anilist.co/anime/118743",
+          "malUrl": "https://myanimelist.net/anime/42030",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 200,
+            "extras": 140
+          },
+          "note": "Later Prisma Illya film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-emiya",
+          "title": "Today's Menu for the Emiya Family",
+          "romaji": "Emiya-san Chi no Kyou no Gohan",
+          "format": "ONA",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 14,
+          "runtimeMin": 182,
+          "status": "FINISHED",
+          "start": "2018-01-25",
+          "end": "2019-01-01",
+          "anilistId": 100855,
+          "malId": 37033,
+          "anilistUrl": "https://anilist.co/anime/100855",
+          "malUrl": "https://myanimelist.net/anime/37033",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 150
+          },
+          "note": "A cooking series. It is not plot for the wars.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-carnival",
+          "title": "Carnival Phantasm",
+          "romaji": "Carnival Phantasm",
+          "format": "OVA",
+          "episodes": 12,
+          "episodesListed": null,
+          "durationMin": 14,
+          "runtimeMin": 168,
+          "status": "FINISHED",
+          "start": "2011-08-14",
+          "end": "2011-12-31",
+          "anilistId": 10012,
+          "malId": 10012,
+          "anilistUrl": "https://anilist.co/anime/10012",
+          "malUrl": "https://myanimelist.net/anime/10012",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 160
+          },
+          "note": "A comedy crossover. Not a route.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "fate-fake-2",
+          "title": "Fate/strange Fake continuation",
+          "romaji": "Fate/strange Fake (Zoku-hen)",
+          "format": "TV",
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": null,
+          "end": null,
+          "anilistId": 209984,
+          "malId": null,
+          "anilistUrl": "https://anilist.co/anime/209984",
+          "malUrl": null,
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 900,
+            "extras": null
+          },
+          "note": "AniList lists a follow-up as not yet released. It is not placed on Essential.",
+          "unreviewed": true,
+          "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
+        },
+        {
+          "id": "fate-illya-finale",
+          "title": "Prisma Illya FINALE",
+          "romaji": "Fate/kaleid liner Prisma☆Illya: FINALE",
+          "format": "TV",
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": "2027-01-01",
+          "end": null,
+          "anilistId": 138511,
+          "malId": 49703,
+          "anilistUrl": "https://anilist.co/anime/138511",
+          "malUrl": "https://myanimelist.net/anime/49703",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 910,
+            "extras": null
+          },
+          "note": "Listed as not yet released. Not placed on Essential.",
+          "unreviewed": true,
+          "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "slug": "monogatari",
+      "name": "Monogatari",
+      "seoTitle": "Monogatari Watch Order: Where to Start + Full Path",
+      "description": "Monogatari watch order with the Kizumonogatari films after Bakemonogatari, plus the broadcast order and the films on their own.",
+      "dek": "Essential follows the novels' reveal order. Complete follows the order the anime actually came out.",
+      "explainer": [
+        "Monogatari's argument is about order. Bakemonogatari is the start either way. Kizumonogatari is a prequel that explains how the first meeting happened, and the films came out in 2016 and 2017, long after the episodes that assume you have not seen them yet. Hanamonogatari aired in the middle of the Second Season broadcast and is set later.",
+        "Essential here puts the three Kizumonogatari films right after Bakemonogatari, then moves forward: Nisemonogatari, Nekomonogatari Black, Second Season, Hanamonogatari, Tsukimonogatari, Owarimonogatari, Koyomimonogatari, Owarimonogatari's second season, Zoku Owarimonogatari, then Off & Monster Season. That is the light-novel shape, not the broadcast shape.",
+        "Complete uses release order, so the Kizumonogatari films sit after Koyomimonogatari. Koyomi Vamp, the later single-film recut of those three movies, is only on the extras list. A December 2026 Karen Ogre episode is scheduled and not reviewed onto Essential."
+      ],
+      "viewNotes": {
+        "essential": "Bakemonogatari, then the three Kizumonogatari films, then the rest in novel-adjacent order.",
+        "complete": "The same shows in the order they were released. The films move later.",
+        "extras": "The three Kizumonogatari films, the Koyomi Vamp recut, and the short fairy-tale episode is not repeated here."
+      },
+      "faqs": [
+        {
+          "q": "Do I watch Kizumonogatari first?",
+          "a": "Not before Bakemonogatari. Essential places the three films immediately after Bakemonogatari. Broadcast order waits until 2016. Either is a known way to watch. This page's default is the earlier placement."
+        },
+        {
+          "q": "What is Koyomi Vamp?",
+          "a": "A later film that recuts the Kizumonogatari trilogy. It is tagged as a recap and left off Essential."
+        },
+        {
+          "q": "Where is Hanamonogatari?",
+          "a": "After Monogatari Series Second Season on both lists here. It aired during that season's broadcast and is set after it."
+        },
+        {
+          "q": "Is Off & Monster Season the ending?",
+          "a": "It is the latest finished season on this page, after Zoku Owarimonogatari. One more episode, Karen Ogre, is dated 31 December 2026 on AniList and is in the not-reviewed group."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AniList",
+          "url": "https://anilist.co",
+          "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        }
+      ],
+      "entries": [
+        {
+          "id": "mono-bake",
+          "title": "Bakemonogatari",
+          "romaji": "Bakemonogatari",
+          "format": "TV",
+          "episodes": 15,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 360,
+          "status": "FINISHED",
+          "start": "2009-07-03",
+          "end": "2010-06-25",
+          "anilistId": 5081,
+          "malId": 5081,
+          "anilistUrl": "https://anilist.co/anime/5081",
+          "malUrl": "https://myanimelist.net/anime/5081",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 10,
+            "complete": 10,
+            "extras": null
+          },
+          "note": "Start here in both orders. AniList lists 15 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-kizu-1",
+          "title": "Kizumonogatari Part 1: Tekketsu",
+          "romaji": "Kizumonogatari I: Tekketsu-hen",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 64,
+          "runtimeMin": 64,
+          "status": "FINISHED",
+          "start": "2016-01-08",
+          "end": "2016-01-08",
+          "anilistId": 9260,
+          "malId": 9260,
+          "anilistUrl": "https://anilist.co/anime/9260",
+          "malUrl": "https://myanimelist.net/anime/9260",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 20,
+            "complete": 90,
+            "extras": 10
+          },
+          "note": "First Kizumonogatari film. Essential plays it after Bakemonogatari. It was released in 2016.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-kizu-2",
+          "title": "Kizumonogatari Part 2: Nekketsu",
+          "romaji": "Kizumonogatari II: Nekketsu-hen",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 68,
+          "runtimeMin": 68,
+          "status": "FINISHED",
+          "start": "2016-08-19",
+          "end": "2016-08-19",
+          "anilistId": 21399,
+          "malId": 31757,
+          "anilistUrl": "https://anilist.co/anime/21399",
+          "malUrl": "https://myanimelist.net/anime/31757",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 30,
+            "complete": 100,
+            "extras": 20
+          },
+          "note": "Second Kizumonogatari film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-kizu-3",
+          "title": "Kizumonogatari Part 3: Reiketsu",
+          "romaji": "Kizumonogatari III: Reiketsu-hen",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 82,
+          "runtimeMin": 82,
+          "status": "FINISHED",
+          "start": "2017-01-06",
+          "end": "2017-01-06",
+          "anilistId": 21400,
+          "malId": 31758,
+          "anilistUrl": "https://anilist.co/anime/21400",
+          "malUrl": "https://myanimelist.net/anime/31758",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 40,
+            "complete": 110,
+            "extras": 30
+          },
+          "note": "Third Kizumonogatari film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-nise",
+          "title": "Nisemonogatari",
+          "romaji": "Nisemonogatari",
+          "format": "TV",
+          "episodes": 11,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 264,
+          "status": "FINISHED",
+          "start": "2012-01-08",
+          "end": "2012-03-18",
+          "anilistId": 11597,
+          "malId": 11597,
+          "anilistUrl": "https://anilist.co/anime/11597",
+          "malUrl": "https://myanimelist.net/anime/11597",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 50,
+            "complete": 20,
+            "extras": null
+          },
+          "note": "Eleven episodes. Watch after the films on Essential, or directly after Bakemonogatari if you are using Complete.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-neko",
+          "title": "Nekomonogatari Black",
+          "romaji": "Nekomonogatari (Kuro)",
+          "format": "TV",
+          "episodes": 4,
+          "episodesListed": null,
+          "durationMin": 27,
+          "runtimeMin": 108,
+          "status": "FINISHED",
+          "start": "2012-12-31",
+          "end": "2012-12-31",
+          "anilistId": 15689,
+          "malId": 15689,
+          "anilistUrl": "https://anilist.co/anime/15689",
+          "malUrl": "https://myanimelist.net/anime/15689",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 60,
+            "complete": 30,
+            "extras": null
+          },
+          "note": "Four episodes on AniList.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-second",
+          "title": "Monogatari Series Second Season",
+          "romaji": "Monogatari Series: Second Season",
+          "format": "TV",
+          "episodes": 26,
+          "episodesListed": null,
+          "durationMin": 26,
+          "runtimeMin": 676,
+          "status": "FINISHED",
+          "start": "2013-07-07",
+          "end": "2013-12-29",
+          "anilistId": 17074,
+          "malId": 17074,
+          "anilistUrl": "https://anilist.co/anime/17074",
+          "malUrl": "https://myanimelist.net/anime/17074",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 70,
+            "complete": 40,
+            "extras": null
+          },
+          "note": "AniList lists this block as 26 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-hana",
+          "title": "Hanamonogatari",
+          "romaji": "Hanamonogatari",
+          "format": "TV",
+          "episodes": 5,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 120,
+          "status": "FINISHED",
+          "start": "2014-08-16",
+          "end": "2014-08-16",
+          "anilistId": 20593,
+          "malId": 21855,
+          "anilistUrl": "https://anilist.co/anime/20593",
+          "malUrl": "https://myanimelist.net/anime/21855",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 80,
+            "complete": 50,
+            "extras": null
+          },
+          "note": "Five episodes. Aired during the Second Season broadcast and set later, so both lists here put it after that season.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-tsuki",
+          "title": "Tsukimonogatari",
+          "romaji": "Tsukimonogatari",
+          "format": "TV",
+          "episodes": 4,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 92,
+          "status": "FINISHED",
+          "start": "2014-12-31",
+          "end": "2014-12-31",
+          "anilistId": 20918,
+          "malId": 28025,
+          "anilistUrl": "https://anilist.co/anime/20918",
+          "malUrl": "https://myanimelist.net/anime/28025",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 90,
+            "complete": 60,
+            "extras": null
+          },
+          "note": "Four episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-owari",
+          "title": "Owarimonogatari",
+          "romaji": "Owarimonogatari",
+          "format": "TV",
+          "episodes": 12,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 288,
+          "status": "FINISHED",
+          "start": "2015-10-04",
+          "end": "2015-12-20",
+          "anilistId": 21262,
+          "malId": 31181,
+          "anilistUrl": "https://anilist.co/anime/21262",
+          "malUrl": "https://myanimelist.net/anime/31181",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 100,
+            "complete": 70,
+            "extras": null
+          },
+          "note": "First Owarimonogatari season, 12 episodes on AniList.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-koyomi",
+          "title": "Koyomimonogatari",
+          "romaji": "Koyomimonogatari",
+          "format": "ONA",
+          "episodes": 12,
+          "episodesListed": null,
+          "durationMin": 14,
+          "runtimeMin": 168,
+          "status": "FINISHED",
+          "start": "2016-01-09",
+          "end": "2016-03-27",
+          "anilistId": 21520,
+          "malId": 32268,
+          "anilistUrl": "https://anilist.co/anime/21520",
+          "malUrl": "https://myanimelist.net/anime/32268",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 110,
+            "complete": 80,
+            "extras": null
+          },
+          "note": "Twelve shorter episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-owari-2",
+          "title": "Owarimonogatari Season 2",
+          "romaji": "Owarimonogatari (Ge)",
+          "format": "TV",
+          "episodes": 7,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 168,
+          "status": "FINISHED",
+          "start": "2017-08-12",
+          "end": "2017-08-13",
+          "anilistId": 21745,
+          "malId": 35247,
+          "anilistUrl": "https://anilist.co/anime/21745",
+          "malUrl": "https://myanimelist.net/anime/35247",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 120,
+            "complete": 120,
+            "extras": null
+          },
+          "note": "AniList title Owarimonogatari (Ge), 7 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-zoku",
+          "title": "Zoku Owarimonogatari",
+          "romaji": "Zoku Owarimonogatari",
+          "format": "OVA",
+          "episodes": 6,
+          "episodesListed": null,
+          "durationMin": 26,
+          "runtimeMin": 156,
+          "status": "FINISHED",
+          "start": "2019-02-27",
+          "end": "2019-03-27",
+          "anilistId": 100815,
+          "malId": 36999,
+          "anilistUrl": "https://anilist.co/anime/100815",
+          "malUrl": "https://myanimelist.net/anime/36999",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 130,
+            "complete": 130,
+            "extras": null
+          },
+          "note": "Six episodes, listed as an OVA on AniList.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-off",
+          "title": "Monogatari Series: Off & Monster Season",
+          "romaji": "Monogatari Series: Off & Monster Season",
+          "format": "ONA",
+          "episodes": 14,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 322,
+          "status": "FINISHED",
+          "start": "2024-07-06",
+          "end": "2024-10-19",
+          "anilistId": 173533,
+          "malId": 57864,
+          "anilistUrl": "https://anilist.co/anime/173533",
+          "malUrl": "https://myanimelist.net/anime/57864",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 140,
+            "complete": 140,
+            "extras": null
+          },
+          "note": "Fourteen episodes. Watch this after Zoku Owarimonogatari.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-fairy",
+          "title": "Off & Monster Season: A Cruel Fairy Tale",
+          "romaji": "Monogatari Series: Off & Monster Season - Zankoku Douwa: Utsukushi-hime",
+          "format": "SPECIAL",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 13,
+          "runtimeMin": 13,
+          "status": "FINISHED",
+          "start": "2024-08-17",
+          "end": "2024-08-17",
+          "anilistId": 180332,
+          "malId": 59612,
+          "anilistUrl": "https://anilist.co/anime/180332",
+          "malUrl": "https://myanimelist.net/anime/59612",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 150,
+            "complete": 150,
+            "extras": null
+          },
+          "note": "A 13-minute story AniList lists separately, dated 17 August 2024, during Off & Monster Season. This page does not split that season. Watch the short with the season, not as a sequel to the finale.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-vamp",
+          "title": "Kizumonogatari: Koyomi Vamp",
+          "romaji": "Kizumonogatari: Koyomi Vamp",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 144,
+          "runtimeMin": 144,
+          "status": "FINISHED",
+          "start": "2024-01-12",
+          "end": "2024-01-12",
+          "anilistId": 181970,
+          "malId": 56609,
+          "anilistUrl": "https://anilist.co/anime/181970",
+          "malUrl": "https://myanimelist.net/anime/56609",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "recap"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 40
+          },
+          "note": "One film that recuts the Kizumonogatari trilogy. Essential uses the three films instead.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "mono-karen",
+          "title": "Off & Monster Season: Karen Ogre",
+          "romaji": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+          "format": null,
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "anilistId": 195448,
+          "malId": 61968,
+          "anilistUrl": "https://anilist.co/anime/195448",
+          "malUrl": "https://myanimelist.net/anime/61968",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 900,
+            "extras": null
+          },
+          "note": "Scheduled on AniList for 31 December 2026. Not placed inside the finished season, and not on Essential.",
+          "unreviewed": true,
+          "airingNote": "1 episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate."
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "slug": "toaru",
+      "name": "Toaru",
+      "seoTitle": "Toaru Watch Order: Where to Start + Full Path",
+      "description": "A Certain Magical Index and Railgun watch order: a simple newcomer path, release order, and the film, with new seasons kept off Essential until reviewed.",
+      "dek": "Index first on the default path. A strict timeline would move Railgun earlier and split the Sisters arc.",
+      "explainer": [
+        "A Certain Magical Index and A Certain Scientific Railgun share Academy City and overlap in time. They were not broadcast as one interleaved show. Railgun's early seasons sit alongside the first Index season, and Railgun S covers the Sisters story that Index also tells.",
+        "Essential here is a newcomer path, not a scene-by-scene timeline: Index, Index II, Railgun, Railgun S, the Endymion film, Index III, Accelerator, then Railgun T. A chronological cut would put Railgun before Index and would break Railgun S around the Sisters episodes. This page describes that disagreement and does not publish an episode-level interleave, because that cut is not sourced episode by episode here.",
+        "Complete is release order. Toaru Anbu no Item is airing and Railgun's fourth season is not yet released. Both stay in the not-reviewed group instead of being inserted into Essential."
+      ],
+      "viewNotes": {
+        "essential": "Index, then Index II, then the Railgun seasons around the film, then Accelerator and Railgun T.",
+        "complete": "The same reviewed shows in broadcast order. Index and Railgun alternate the way they aired.",
+        "extras": "The Endymion film and the longer Railgun OVA. Short promotional specials are not listed."
+      },
+      "faqs": [
+        {
+          "q": "Do I have to start with Railgun?",
+          "a": "No. Railgun is approachable, and a timeline-first watch often starts there. Essential starts with Index so the main novels' anime is the spine. Complete shows the year-by-year broadcast instead."
+        },
+        {
+          "q": "Where is the Sisters arc?",
+          "a": "Index tells it, and Railgun S tells it again from Misaka's side. Essential does not split Railgun S into halves. Watch Index and Index II before Railgun S on this path if you want the Index version first."
+        },
+        {
+          "q": "Is Accelerator its own show?",
+          "a": "Yes. It is on Essential after Index III and before Railgun T. It is not a replacement for either."
+        },
+        {
+          "q": "What about Item and Railgun season 4?",
+          "a": "Item has started airing. Railgun season 4 has no release date on AniList. Neither is on Essential. They are listed as not reviewed."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AniList",
+          "url": "https://anilist.co",
+          "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        }
+      ],
+      "entries": [
+        {
+          "id": "toaru-index",
+          "title": "A Certain Magical Index",
+          "romaji": "Toaru Majutsu no Index",
+          "format": "TV",
+          "episodes": 24,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 552,
+          "status": "FINISHED",
+          "start": "2008-10-05",
+          "end": "2009-03-19",
+          "anilistId": 4654,
+          "malId": 4654,
+          "anilistUrl": "https://anilist.co/anime/4654",
+          "malUrl": "https://myanimelist.net/anime/4654",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 10,
+            "complete": 10,
+            "extras": null
+          },
+          "note": "24 episodes. Default start on Essential.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-index-2",
+          "title": "A Certain Magical Index II",
+          "romaji": "Toaru Majutsu no Index II",
+          "format": "TV",
+          "episodes": 24,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 552,
+          "status": "FINISHED",
+          "start": "2010-10-08",
+          "end": "2011-04-01",
+          "anilistId": 8937,
+          "malId": 8937,
+          "anilistUrl": "https://anilist.co/anime/8937",
+          "malUrl": "https://myanimelist.net/anime/8937",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 20,
+            "complete": 30,
+            "extras": null
+          },
+          "note": "24 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-railgun",
+          "title": "A Certain Scientific Railgun",
+          "romaji": "Toaru Kagaku no Railgun",
+          "format": "TV",
+          "episodes": 24,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 576,
+          "status": "FINISHED",
+          "start": "2009-10-03",
+          "end": "2010-03-20",
+          "anilistId": 6213,
+          "malId": 6213,
+          "anilistUrl": "https://anilist.co/anime/6213",
+          "malUrl": "https://myanimelist.net/anime/6213",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 30,
+            "complete": 20,
+            "extras": null
+          },
+          "note": "24 episodes. On a strict timeline this season overlaps early Index. Essential keeps it in one block.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-railgun-s",
+          "title": "A Certain Scientific Railgun S",
+          "romaji": "Toaru Kagaku no Railgun S",
+          "format": "TV",
+          "episodes": 24,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 576,
+          "status": "FINISHED",
+          "start": "2013-04-12",
+          "end": "2013-09-27",
+          "anilistId": 16049,
+          "malId": 16049,
+          "anilistUrl": "https://anilist.co/anime/16049",
+          "malUrl": "https://myanimelist.net/anime/16049",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 40,
+            "complete": 50,
+            "extras": null
+          },
+          "note": "24 episodes, including Railgun's telling of the Sisters story.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-endymion",
+          "title": "A Certain Magical Index: The Miracle of Endymion",
+          "romaji": "Toaru Majutsu no Index: Endymion no Kiseki",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 90,
+          "runtimeMin": 90,
+          "status": "FINISHED",
+          "start": "2013-02-23",
+          "end": "2013-02-23",
+          "anilistId": 11743,
+          "malId": 11743,
+          "anilistUrl": "https://anilist.co/anime/11743",
+          "malUrl": "https://myanimelist.net/anime/11743",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 50,
+            "complete": 40,
+            "extras": 10
+          },
+          "note": "The Index film, 90 minutes on AniList. Placed after Railgun S on Essential and in early 2013 on Complete.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-index-3",
+          "title": "A Certain Magical Index III",
+          "romaji": "Toaru Majutsu no Index III",
+          "format": "TV",
+          "episodes": 26,
+          "episodesListed": null,
+          "durationMin": 25,
+          "runtimeMin": 650,
+          "status": "FINISHED",
+          "start": "2018-10-05",
+          "end": "2019-04-05",
+          "anilistId": 100185,
+          "malId": 36432,
+          "anilistUrl": "https://anilist.co/anime/100185",
+          "malUrl": "https://myanimelist.net/anime/36432",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 60,
+            "complete": 60,
+            "extras": null
+          },
+          "note": "26 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-accel",
+          "title": "A Certain Scientific Accelerator",
+          "romaji": "Toaru Kagaku no Accelerator",
+          "format": "TV",
+          "episodes": 12,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 288,
+          "status": "FINISHED",
+          "start": "2019-07-12",
+          "end": "2019-09-27",
+          "anilistId": 104463,
+          "malId": 38480,
+          "anilistUrl": "https://anilist.co/anime/104463",
+          "malUrl": "https://myanimelist.net/anime/38480",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 70,
+            "complete": 70,
+            "extras": null
+          },
+          "note": "12 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-railgun-t",
+          "title": "A Certain Scientific Railgun T",
+          "romaji": "Toaru Kagaku no Railgun T",
+          "format": "TV",
+          "episodes": 25,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 600,
+          "status": "FINISHED",
+          "start": "2020-01-10",
+          "end": "2020-09-25",
+          "anilistId": 104462,
+          "malId": 38481,
+          "anilistUrl": "https://anilist.co/anime/104462",
+          "malUrl": "https://myanimelist.net/anime/38481",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 80,
+            "complete": 80,
+            "extras": null
+          },
+          "note": "25 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-railgun-ova",
+          "title": "Railgun OVA: Misaka is now the center of attention",
+          "romaji": "Toaru Kagaku no Railgun: Misaka-san wa Ima Chuumoku no Mato Desukara",
+          "format": "OVA",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 34,
+          "runtimeMin": 34,
+          "status": "FINISHED",
+          "start": "2010-09-26",
+          "end": "2010-09-26",
+          "anilistId": 9047,
+          "malId": 9047,
+          "anilistUrl": "https://anilist.co/anime/9047",
+          "malUrl": "https://myanimelist.net/anime/9047",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 20
+          },
+          "note": "A 34-minute OVA. Not part of the television path.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "toaru-item",
+          "title": "A Certain Dark Item",
+          "romaji": "Toaru Anbu no ITEM",
+          "format": "TV",
+          "episodes": 8,
+          "episodesListed": 11,
+          "durationMin": 23,
+          "runtimeMin": 184,
+          "status": "RELEASING",
+          "start": "2026-10-09",
+          "end": "2026-12-18",
+          "anilistId": 186742,
+          "malId": 61014,
+          "anilistUrl": "https://anilist.co/anime/186742",
+          "malUrl": "https://myanimelist.net/anime/61014",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 900,
+            "extras": null
+          },
+          "note": "AniList's English title for Toaru Anbu no Item. It started airing 9 October 2026 and is not inserted into the Index and Railgun path.",
+          "unreviewed": true,
+          "airingNote": "AniList schedule checked 1 December 2026: the next episode is 9 at 2026-12-04 13:30 UTC. This row counts 8 episodes already behind that slot at 23 minutes each."
+        },
+        {
+          "id": "toaru-railgun-4",
+          "title": "A Certain Scientific Railgun Season 4",
+          "romaji": "Toaru Kagaku no Railgun 4th Season",
+          "format": "TV",
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": null,
+          "end": null,
+          "anilistId": 186743,
+          "malId": 61012,
+          "anilistUrl": "https://anilist.co/anime/186743",
+          "malUrl": "https://myanimelist.net/anime/61012",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 910,
+            "extras": null
+          },
+          "note": "Announced on AniList with no air date and no episode count. Not on Essential.",
+          "unreviewed": true,
+          "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "slug": "naruto",
+      "name": "Naruto",
+      "seoTitle": "Naruto Watch Order: Where to Start + Full Path",
+      "description": "Naruto watch order: the original series, Shippuden, then Boruto only on the complete run. Filler ranges are not tagged until a cited list is checked.",
+      "dek": "Naruto, then Shippuden. Boruto is the sequel, not a requirement to finish Naruto's story.",
+      "explainer": [
+        "Essential is the two television series that adapt Naruto's own story: Naruto, then Naruto Shippuden. AniList lists them as 220 episodes and 500 episodes. This version does not cut filler. A filler cut would be a list of episode ranges, and those ranges are not tagged here until they are checked against a cited source. Skipping filler is a real time save in this franchise. Publishing an unchecked range would not be.",
+        "Boruto: Naruto Next Generations is the sequel about the next generation. It clearly belongs to the same franchise and it is not required to finish Shippuden. It is on Complete, tagged optional. The Last is the epilogue film and sits with Complete and with the films. A second part of Boruto is listed as not yet released and stays unreviewed.",
+        "The films are side stories except where the note says otherwise. The Boruto film's story is also where the Boruto television series begins, so Essential does not ask you to watch both."
+      ],
+      "viewNotes": {
+        "essential": "Naruto, then Shippuden. The full episode counts are included because filler is not split out.",
+        "complete": "Both series, then The Last, then Boruto. Unreviewed announcements sit at the bottom.",
+        "extras": "Theatrical films and The Last. Filler arcs are not listed as their own rows in this version."
+      },
+      "faqs": [
+        {
+          "q": "Can I skip Naruto filler?",
+          "a": "Yes, many people do. This page does not yet mark filler ranges, so Essential still includes all 220 and all 500 episodes. When a range is added from a cited list, the row will say whether that list was verified."
+        },
+        {
+          "q": "Do I need Boruto?",
+          "a": "Not for Naruto's story. Boruto is the sequel series, 293 episodes on AniList, and it is on Complete only."
+        },
+        {
+          "q": "When do I watch The Last?",
+          "a": "After Shippuden if you are on the Complete list. It is the epilogue film. It is also on the film list. It is not required on Essential."
+        },
+        {
+          "q": "Is there a Two Blue Vortex anime?",
+          "a": "AniList lists Boruto: Naruto Next Generations Part 2 as not yet released, with no episode count. It is in the not-reviewed group. Naruto × Ninku is listed the same way."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AniList",
+          "url": "https://anilist.co",
+          "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        }
+      ],
+      "entries": [
+        {
+          "id": "naruto-tv",
+          "title": "Naruto",
+          "romaji": "NARUTO",
+          "format": "TV",
+          "episodes": 220,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 5060,
+          "status": "FINISHED",
+          "start": "2002-10-03",
+          "end": "2007-02-08",
+          "anilistId": 20,
+          "malId": 20,
+          "anilistUrl": "https://anilist.co/anime/20",
+          "malUrl": "https://myanimelist.net/anime/20",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 10,
+            "complete": 10,
+            "extras": null
+          },
+          "note": "220 episodes. Filler is not tagged, so this checkbox is the whole series.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-shippuden",
+          "title": "Naruto Shippuden",
+          "romaji": "NARUTO: Shippuuden",
+          "format": "TV",
+          "episodes": 500,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 11500,
+          "status": "FINISHED",
+          "start": "2007-02-15",
+          "end": "2017-03-23",
+          "anilistId": 1735,
+          "malId": 1735,
+          "anilistUrl": "https://anilist.co/anime/1735",
+          "malUrl": "https://myanimelist.net/anime/1735",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 20,
+            "complete": 20,
+            "extras": null
+          },
+          "note": "500 episodes. Same rule: no unverified filler cut.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-last",
+          "title": "The Last: Naruto the Movie",
+          "romaji": "THE LAST: NARUTO THE MOVIE",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 112,
+          "runtimeMin": 112,
+          "status": "FINISHED",
+          "start": "2014-12-06",
+          "end": "2014-12-06",
+          "anilistId": 16870,
+          "malId": 16870,
+          "anilistUrl": "https://anilist.co/anime/16870",
+          "malUrl": "https://myanimelist.net/anime/16870",
+          "views": [
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 30,
+            "extras": 90
+          },
+          "note": "Epilogue film. Watch after Shippuden if you include it. Not required on Essential.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-boruto",
+          "title": "Boruto: Naruto Next Generations",
+          "romaji": "BORUTO: NARUTO NEXT GENERATIONS",
+          "format": "TV",
+          "episodes": 293,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 7032,
+          "status": "FINISHED",
+          "start": "2017-04-05",
+          "end": "2023-03-26",
+          "anilistId": 97938,
+          "malId": 34566,
+          "anilistUrl": "https://anilist.co/anime/97938",
+          "malUrl": "https://myanimelist.net/anime/34566",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 40,
+            "extras": null
+          },
+          "note": "Sequel series, 293 episodes. The television show retells the Boruto film's plot, so you do not need both for the story.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-movie-1",
+          "title": "Naruto the Movie: Legend of the Stone of Gelel",
+          "romaji": "NARUTO: Dai Gekitotsu! Maboroshi no Chitei Iseki Dattebayo",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 97,
+          "runtimeMin": 97,
+          "status": "FINISHED",
+          "start": "2005-08-06",
+          "end": "2005-08-06",
+          "anilistId": 936,
+          "malId": 936,
+          "anilistUrl": "https://anilist.co/anime/936",
+          "malUrl": "https://myanimelist.net/anime/936",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 10
+          },
+          "note": "Theatrical film. AniList dates this entry to 2005.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-movie-2",
+          "title": "Naruto the Movie: Guardians of the Crescent Moon Kingdom",
+          "romaji": "NARUTO: Dai Koufun! Mikazukijima no Animal Panic Dattebayo!",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 94,
+          "runtimeMin": 94,
+          "status": "FINISHED",
+          "start": "2006-08-05",
+          "end": "2006-08-05",
+          "anilistId": 2144,
+          "malId": 2144,
+          "anilistUrl": "https://anilist.co/anime/2144",
+          "malUrl": "https://myanimelist.net/anime/2144",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 20
+          },
+          "note": "Theatrical film. AniList dates this entry to 2006.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-ship-movie-1",
+          "title": "Naruto Shippuden: The Movie",
+          "romaji": "NARUTO: Shippuuden Movie",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 94,
+          "runtimeMin": 94,
+          "status": "FINISHED",
+          "start": "2007-08-04",
+          "end": "2007-08-04",
+          "anilistId": 2472,
+          "malId": 2472,
+          "anilistUrl": "https://anilist.co/anime/2472",
+          "malUrl": "https://myanimelist.net/anime/2472",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 30
+          },
+          "note": "First Shippuden film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-bonds",
+          "title": "Naruto Shippuden the Movie: Bonds",
+          "romaji": "NARUTO: Shippuuden - Kizuna",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 92,
+          "runtimeMin": 92,
+          "status": "FINISHED",
+          "start": "2008-08-02",
+          "end": "2008-08-02",
+          "anilistId": 4437,
+          "malId": 4437,
+          "anilistUrl": "https://anilist.co/anime/4437",
+          "malUrl": "https://myanimelist.net/anime/4437",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 40
+          },
+          "note": "Shippuden film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-will-of-fire",
+          "title": "Naruto Shippuden the Movie: The Will of Fire",
+          "romaji": "NARUTO: Shippuuden - Hi no Ishi wo Tsugu Mono",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 95,
+          "runtimeMin": 95,
+          "status": "FINISHED",
+          "start": "2009-08-01",
+          "end": "2009-08-01",
+          "anilistId": 6325,
+          "malId": 6325,
+          "anilistUrl": "https://anilist.co/anime/6325",
+          "malUrl": "https://myanimelist.net/anime/6325",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 50
+          },
+          "note": "Shippuden film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-lost-tower",
+          "title": "Naruto Shippuden the Movie: The Lost Tower",
+          "romaji": "NARUTO: Shippuuden - The Lost Tower",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 85,
+          "runtimeMin": 85,
+          "status": "FINISHED",
+          "start": "2010-07-31",
+          "end": "2010-07-31",
+          "anilistId": 8246,
+          "malId": 8246,
+          "anilistUrl": "https://anilist.co/anime/8246",
+          "malUrl": "https://myanimelist.net/anime/8246",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 60
+          },
+          "note": "Shippuden film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-blood",
+          "title": "Naruto Shippuden the Movie: Blood Prison",
+          "romaji": "NARUTO: Blood Prison",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 102,
+          "runtimeMin": 102,
+          "status": "FINISHED",
+          "start": "2011-07-30",
+          "end": "2011-07-30",
+          "anilistId": 10589,
+          "malId": 10589,
+          "anilistUrl": "https://anilist.co/anime/10589",
+          "malUrl": "https://myanimelist.net/anime/10589",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 70
+          },
+          "note": "Shippuden film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-road",
+          "title": "Road to Ninja: Naruto the Movie",
+          "romaji": "ROAD TO NINJA: NARUTO THE MOVIE",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 109,
+          "runtimeMin": 109,
+          "status": "FINISHED",
+          "start": "2012-07-28",
+          "end": "2012-07-28",
+          "anilistId": 13667,
+          "malId": 13667,
+          "anilistUrl": "https://anilist.co/anime/13667",
+          "malUrl": "https://myanimelist.net/anime/13667",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 80
+          },
+          "note": "Shippuden film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-boruto-movie",
+          "title": "Boruto: Naruto the Movie",
+          "romaji": "BORUTO: NARUTO THE MOVIE",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 95,
+          "runtimeMin": 95,
+          "status": "FINISHED",
+          "start": "2015-08-07",
+          "end": "2015-08-07",
+          "anilistId": 21220,
+          "malId": 28755,
+          "anilistUrl": "https://anilist.co/anime/21220",
+          "malUrl": "https://myanimelist.net/anime/28755",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 100
+          },
+          "note": "The Boruto television series retells this story. The film is optional if you watch the series.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-boruto-2",
+          "title": "Boruto: Naruto Next Generations Part 2",
+          "romaji": "BORUTO: NARUTO NEXT GENERATIONS Part 2",
+          "format": "TV",
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": null,
+          "end": null,
+          "anilistId": 165523,
+          "malId": 54687,
+          "anilistUrl": "https://anilist.co/anime/165523",
+          "malUrl": "https://myanimelist.net/anime/54687",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 900,
+            "extras": null
+          },
+          "note": "Not yet released on AniList. Not placed on Essential.",
+          "unreviewed": true,
+          "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
+        },
+        {
+          "id": "naruto-ninku",
+          "title": "Naruto × Ninku",
+          "romaji": "NARUTO×NINKU",
+          "format": "TV",
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": null,
+          "end": null,
+          "anilistId": 162561,
+          "malId": 54688,
+          "anilistUrl": "https://anilist.co/anime/162561",
+          "malUrl": "https://myanimelist.net/anime/54688",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 910,
+            "extras": null
+          },
+          "note": "A crossover listed as not yet released. Not part of the Naruto television path.",
+          "unreviewed": true,
+          "airingNote": "4 episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate."
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "slug": "one-piece",
+      "name": "One Piece",
+      "seoTitle": "One Piece Watch Order: Where to Start + Full Path",
+      "description": "One Piece watch order: the television series counted from AniList's next scheduled episode, plus the major films. Filler arcs are not tagged.",
+      "dek": "One long television series. The films are optional. The episode total moves, and the row says where the number came from.",
+      "explainer": [
+        "One Piece is one television series. Essential and Complete are that series. There is no second show you have to splice in. Filler arcs exist in the fandom's lists and they are not tagged on this page, because a range without a cited source would be a guess.",
+        "AniList still marks the series as releasing and does not publish a finished episode count. On 1 December 2026 its schedule listed episode 1181 as the next episode, so this row counts 1180 episodes at the 24 minutes AniList lists per episode. The official ONE PIECE.com page for episode 1180 gives the broadcast date 27 September 2026. When AniList later publishes a higher next-episode number, the update job can move this count. It should not invent a watch order for a new film.",
+        "The film list here is the later theatrical run people actually ask about: Strong World, Film Z, Film Gold, Stampede, and Film Red. Earlier films are not all copied onto the page. Two future films and a 2027 remake series are in the not-reviewed group."
+      ],
+      "viewNotes": {
+        "essential": "The television series only. One checkbox, because the show is one continuous run and filler is not split.",
+        "complete": "The same series. Unreviewed future projects are listed underneath and are not a recommended order.",
+        "extras": "Five later theatrical films. They are not required to follow the television story."
+      },
+      "faqs": [
+        {
+          "q": "How many episodes are checked off by the television row?",
+          "a": "1,180, from AniList listing episode 1,181 as the next scheduled episode on 1 December 2026, at 24 minutes each. It is not a finished total."
+        },
+        {
+          "q": "Should I watch the films between arcs?",
+          "a": "Not on Essential. The films on this page are optional side stories. They do not replace television episodes."
+        },
+        {
+          "q": "Is there a remake?",
+          "a": "AniList lists THE ONE PIECE as not yet released, with a 2027 start date. It is not the Essential path and it does not replace the 1999 series."
+        },
+        {
+          "q": "Where is the filler guide?",
+          "a": "Not on this version. Skipping filler would save time, and the calculator will say so only after filler-tagged rows exist with runtimes. None are tagged yet."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AniList",
+          "url": "https://anilist.co",
+          "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        },
+        {
+          "name": "ONE PIECE.com episode 1180",
+          "url": "https://one-piece.com/anime/82905/index.html",
+          "usedFor": "Official broadcast date for episode 1180, 27 September 2026. Used as a second check on the AniList next-episode number, not as a streaming guide."
+        }
+      ],
+      "entries": [
+        {
+          "id": "op-tv",
+          "title": "One Piece",
+          "romaji": "ONE PIECE",
+          "format": "TV",
+          "episodes": 1180,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 28320,
+          "status": "RELEASING",
+          "start": "1999-10-20",
+          "end": null,
+          "anilistId": 21,
+          "malId": 21,
+          "anilistUrl": "https://anilist.co/anime/21",
+          "malUrl": "https://myanimelist.net/anime/21",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 10,
+            "complete": 10,
+            "extras": null
+          },
+          "note": "AniList does not publish a finished episode count. The official episode 1180 page lists a broadcast on 27 September 2026.",
+          "unreviewed": false,
+          "airingNote": "AniList schedule checked 1 December 2026: the next episode is 1181 at 2027-01-03 14:16 UTC. This row counts 1180 episodes already behind that slot at 24 minutes each."
+        },
+        {
+          "id": "op-strong",
+          "title": "One Piece Film: Strong World",
+          "romaji": "ONE PIECE FILM: STRONG WORLD",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 113,
+          "runtimeMin": 113,
+          "status": "FINISHED",
+          "start": "2009-12-12",
+          "end": "2009-12-12",
+          "anilistId": 4155,
+          "malId": 4155,
+          "anilistUrl": "https://anilist.co/anime/4155",
+          "malUrl": "https://myanimelist.net/anime/4155",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 10
+          },
+          "note": "Theatrical film. Not required for the television run.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "op-z",
+          "title": "One Piece Film: Z",
+          "romaji": "ONE PIECE FILM: Z",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 107,
+          "runtimeMin": 107,
+          "status": "FINISHED",
+          "start": "2012-12-15",
+          "end": "2012-12-15",
+          "anilistId": 12859,
+          "malId": 12859,
+          "anilistUrl": "https://anilist.co/anime/12859",
+          "malUrl": "https://myanimelist.net/anime/12859",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 20
+          },
+          "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "op-gold",
+          "title": "One Piece Film: Gold",
+          "romaji": "ONE PIECE FILM: GOLD",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 120,
+          "runtimeMin": 120,
+          "status": "FINISHED",
+          "start": "2016-07-23",
+          "end": "2016-07-23",
+          "anilistId": 21335,
+          "malId": 31490,
+          "anilistUrl": "https://anilist.co/anime/21335",
+          "malUrl": "https://myanimelist.net/anime/31490",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 30
+          },
+          "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "op-stampede",
+          "title": "One Piece: Stampede",
+          "romaji": "ONE PIECE STAMPEDE",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 101,
+          "runtimeMin": 101,
+          "status": "FINISHED",
+          "start": "2019-08-09",
+          "end": "2019-08-09",
+          "anilistId": 105143,
+          "malId": 38234,
+          "anilistUrl": "https://anilist.co/anime/105143",
+          "malUrl": "https://myanimelist.net/anime/38234",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 40
+          },
+          "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "op-red",
+          "title": "One Piece Film: Red",
+          "romaji": "ONE PIECE FILM: RED",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 115,
+          "runtimeMin": 115,
+          "status": "FINISHED",
+          "start": "2022-08-06",
+          "end": "2022-08-06",
+          "anilistId": 141902,
+          "malId": 50410,
+          "anilistUrl": "https://anilist.co/anime/141902",
+          "malUrl": "https://myanimelist.net/anime/50410",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 50
+          },
+          "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "op-remake",
+          "title": "THE ONE PIECE",
+          "romaji": "THE ONE PIECE",
+          "format": null,
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": 43,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": "2027-02-01",
+          "end": null,
+          "anilistId": 171630,
+          "malId": 57557,
+          "anilistUrl": "https://anilist.co/anime/171630",
+          "malUrl": "https://myanimelist.net/anime/57557",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 900,
+            "extras": null
+          },
+          "note": "A new adaptation listed as not yet released. It is not a replacement for the television series on Essential.",
+          "unreviewed": true,
+          "airingNote": "7 episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate."
+        },
+        {
+          "id": "op-god-valley",
+          "title": "One Piece Film: God Valley",
+          "romaji": "ONE PIECE FILM: GOD VALLEY",
+          "format": "MOVIE",
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "anilistId": 215855,
+          "malId": 64858,
+          "anilistUrl": "https://anilist.co/anime/215855",
+          "malUrl": "https://myanimelist.net/anime/64858",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 910,
+            "extras": null
+          },
+          "note": "Listed as not yet released. Not added to the film order.",
+          "unreviewed": true,
+          "airingNote": "1 episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate."
+        },
+        {
+          "id": "op-baad",
+          "title": "One Piece Film: BAAD",
+          "romaji": "ONE PIECE FILM: BAAD",
+          "format": "MOVIE",
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": "2029-01-01",
+          "end": "2029-01-01",
+          "anilistId": 215856,
+          "malId": 64859,
+          "anilistUrl": "https://anilist.co/anime/215856",
+          "malUrl": "https://myanimelist.net/anime/64859",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 920,
+            "extras": null
+          },
+          "note": "Listed as not yet released. Not added to the film order.",
+          "unreviewed": true,
+          "airingNote": "1 episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate."
+        },
+        {
+          "id": "op-heroines",
+          "title": "One Piece Heroines",
+          "romaji": "ONE PIECE HEROINES",
+          "format": "SPECIAL",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 23,
+          "status": "FINISHED",
+          "start": "2026-07-05",
+          "end": "2026-07-05",
+          "anilistId": 197178,
+          "malId": 62233,
+          "anilistUrl": "https://anilist.co/anime/197178",
+          "malUrl": "https://myanimelist.net/anime/62233",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 930,
+            "extras": null
+          },
+          "note": "A 2026 special on AniList. Not reviewed as a required chapter or as a recap.",
+          "unreviewed": true,
+          "airingNote": null
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "slug": "dragon-ball",
+      "name": "Dragon Ball",
+      "seoTitle": "Dragon Ball Watch Order: Where to Start + Full Path",
+      "description": "Dragon Ball watch order: the original series, Z Kai instead of the long Z broadcast, Daima, then Super. Z and Kai are never added together.",
+      "dek": "Essential uses Kai. Complete uses the original Z broadcast. They are two cuts of the same manga story.",
+      "explainer": [
+        "Dragon Ball, the 1986 series, is the start. Dragon Ball Z and Dragon Ball Z Kai tell the same manga story after that. Kai is a later recut with fewer anime-original stretches. Essential uses Kai and Kai's 2014 Final Chapters, and it does not also include the 291-episode Z broadcast. Complete does the opposite: original Z, not Kai. Adding both in one view would count the same story twice.",
+        "Dragon Ball Daima is a Toriyama-conceived series set after the Majin Buu saga and before the ten-year jump that closes Dragon Ball Z, which puts it before Dragon Ball Super. That placement is how reference summaries describe the show. It is on both Essential and Complete, after the Z cut you chose and before Super.",
+        "Battle of Gods and Resurrection F were also retold inside the Super television series, so Essential does not require the films and the television arc. Broly and Super Hero were not retold as television seasons, so they stay on Essential after Super. Dragon Ball GT is an older sequel that Super does not follow. It is on the extras list as an alternate continuation, not on Essential. Dragon Ball Super: Beerus is airing and is not reviewed onto the path."
+      ],
+      "viewNotes": {
+        "essential": "Dragon Ball, Kai, Kai's Final Chapters, Daima, Super, then the Broly and Super Hero films.",
+        "complete": "Dragon Ball, the original Z broadcast, Daima, Super, then Broly and Super Hero. Kai is the other cut, on Essential.",
+        "extras": "Films, plus Dragon Ball GT as an optional alternate sequel. Beerus is not in this film order."
+      },
+      "faqs": [
+        {
+          "q": "Do I watch Z or Kai?",
+          "a": "One of them. Essential is Kai, including The Final Chapters. Complete is the original Z broadcast of 291 episodes. They are alternate cuts, not sequels of each other."
+        },
+        {
+          "q": "Where is Daima?",
+          "a": "After the Z story and before Super. Wikipedia's series summary places it after the Majin Buu saga and before Z's ten-year timeskip."
+        },
+        {
+          "q": "Do the Super films replace the series?",
+          "a": "Battle of Gods and Resurrection F overlap the start of the Super television series, so they are extras. Broly and Super Hero come after the television series on Essential."
+        },
+        {
+          "q": "Is GT required?",
+          "a": "No. It is an older continuation and it is tagged optional on the extras list. Super does not follow it."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AniList",
+          "url": "https://anilist.co",
+          "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        },
+        {
+          "name": "Dragon Ball Daima",
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Daima",
+          "usedFor": "Placement of Daima after the Majin Buu saga and before the ten-year timeskip. Episode count and dates for the row still come from AniList."
+        }
+      ],
+      "entries": [
+        {
+          "id": "db-original",
+          "title": "Dragon Ball",
+          "romaji": "Dragon Ball",
+          "format": "TV",
+          "episodes": 153,
+          "episodesListed": null,
+          "durationMin": 25,
+          "runtimeMin": 3825,
+          "status": "FINISHED",
+          "start": "1986-02-26",
+          "end": "1989-04-12",
+          "anilistId": 223,
+          "malId": 223,
+          "anilistUrl": "https://anilist.co/anime/223",
+          "malUrl": "https://myanimelist.net/anime/223",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 10,
+            "complete": 10,
+            "extras": null
+          },
+          "note": "153 episodes. Start here.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-kai",
+          "title": "Dragon Ball Z Kai",
+          "romaji": "Dragon Ball Kai",
+          "format": "TV",
+          "episodes": 97,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 2231,
+          "status": "FINISHED",
+          "start": "2009-04-05",
+          "end": "2011-03-27",
+          "anilistId": 6033,
+          "malId": 6033,
+          "anilistUrl": "https://anilist.co/anime/6033",
+          "malUrl": "https://myanimelist.net/anime/6033",
+          "views": [
+            "essential"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 20,
+            "complete": null,
+            "extras": null
+          },
+          "note": "The recut of Z through the Cell saga on this AniList entry, 97 episodes. Not the same row as the original broadcast.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-kai-final",
+          "title": "Dragon Ball Z Kai: The Final Chapters",
+          "romaji": "Dragon Ball Kai (2014)",
+          "format": "TV",
+          "episodes": 69,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 1656,
+          "status": "FINISHED",
+          "start": "2014-04-06",
+          "end": "2015-06-28",
+          "anilistId": 20635,
+          "malId": 22777,
+          "anilistUrl": "https://anilist.co/anime/20635",
+          "malUrl": "https://myanimelist.net/anime/22777",
+          "views": [
+            "essential"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 30,
+            "complete": null,
+            "extras": null
+          },
+          "note": "AniList lists the 2014 continuation as 69 episodes. Watch it after the first Kai series.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-z",
+          "title": "Dragon Ball Z",
+          "romaji": "Dragon Ball Z",
+          "format": "TV",
+          "episodes": 291,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 6984,
+          "status": "FINISHED",
+          "start": "1989-04-26",
+          "end": "1996-01-31",
+          "anilistId": 813,
+          "malId": 813,
+          "anilistUrl": "https://anilist.co/anime/813",
+          "malUrl": "https://myanimelist.net/anime/813",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 20,
+            "extras": null
+          },
+          "note": "291 episodes. This is the long broadcast. Do not add it on top of Kai. Essential uses Kai instead.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-daima",
+          "title": "Dragon Ball Daima",
+          "romaji": "Dragon Ball DAIMA",
+          "format": "TV",
+          "episodes": 20,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 480,
+          "status": "FINISHED",
+          "start": "2024-10-11",
+          "end": "2025-02-28",
+          "anilistId": 170083,
+          "malId": 56894,
+          "anilistUrl": "https://anilist.co/anime/170083",
+          "malUrl": "https://myanimelist.net/anime/56894",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 40,
+            "complete": 30,
+            "extras": null
+          },
+          "note": "20 episodes. Placed after the Z story and before Super.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-super",
+          "title": "Dragon Ball Super",
+          "romaji": "Dragon Ball Super",
+          "format": "TV",
+          "episodes": 131,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 3144,
+          "status": "FINISHED",
+          "start": "2015-07-05",
+          "end": "2018-03-25",
+          "anilistId": 21175,
+          "malId": 30694,
+          "anilistUrl": "https://anilist.co/anime/21175",
+          "malUrl": "https://myanimelist.net/anime/30694",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 50,
+            "complete": 40,
+            "extras": null
+          },
+          "note": "131 episodes. The television series retells Battle of Gods and Resurrection F, so those films are not also required.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-broly",
+          "title": "Dragon Ball Super: Broly",
+          "romaji": "Dragon Ball Super: Broly",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 100,
+          "runtimeMin": 100,
+          "status": "FINISHED",
+          "start": "2018-12-14",
+          "end": "2018-12-14",
+          "anilistId": 101302,
+          "malId": 36946,
+          "anilistUrl": "https://anilist.co/anime/101302",
+          "malUrl": "https://myanimelist.net/anime/36946",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 60,
+            "complete": 50,
+            "extras": 40
+          },
+          "note": "Film. Not retold as a television season, so it stays on Essential after Super.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-hero",
+          "title": "Dragon Ball Super: Super Hero",
+          "romaji": "Dragon Ball Super: Super Hero",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 99,
+          "runtimeMin": 99,
+          "status": "FINISHED",
+          "start": "2022-06-11",
+          "end": "2022-06-11",
+          "anilistId": 133898,
+          "malId": 48903,
+          "anilistUrl": "https://anilist.co/anime/133898",
+          "malUrl": "https://myanimelist.net/anime/48903",
+          "views": [
+            "essential",
+            "complete",
+            "extras"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 70,
+            "complete": 60,
+            "extras": 50
+          },
+          "note": "Film after Broly on this path.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-bog",
+          "title": "Dragon Ball Z: Battle of Gods",
+          "romaji": "Dragon Ball Z: Kami to Kami",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 85,
+          "runtimeMin": 85,
+          "status": "FINISHED",
+          "start": "2013-03-30",
+          "end": "2013-03-30",
+          "anilistId": 14837,
+          "malId": 14837,
+          "anilistUrl": "https://anilist.co/anime/14837",
+          "malUrl": "https://myanimelist.net/anime/14837",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 10
+          },
+          "note": "Overlaps the start of Dragon Ball Super. Optional if you watch the television series.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-resf",
+          "title": "Dragon Ball Z: Resurrection F",
+          "romaji": "Dragon Ball Z: Fukkatsu no \"F\"",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 107,
+          "runtimeMin": 107,
+          "status": "FINISHED",
+          "start": "2015-04-18",
+          "end": "2015-04-18",
+          "anilistId": 20778,
+          "malId": 25389,
+          "anilistUrl": "https://anilist.co/anime/20778",
+          "malUrl": "https://myanimelist.net/anime/25389",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 20
+          },
+          "note": "Also retold inside Dragon Ball Super.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-gt",
+          "title": "Dragon Ball GT",
+          "romaji": "Dragon Ball GT",
+          "format": "TV",
+          "episodes": 64,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 1536,
+          "status": "FINISHED",
+          "start": "1996-02-07",
+          "end": "1997-11-19",
+          "anilistId": 225,
+          "malId": 225,
+          "anilistUrl": "https://anilist.co/anime/225",
+          "malUrl": "https://myanimelist.net/anime/225",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 60
+          },
+          "note": "64 episodes. An older sequel, not the path Super follows.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-gt-special",
+          "title": "Dragon Ball GT: A Hero's Legacy",
+          "romaji": "Dragon Ball GT: Goku Gaiden! Yuuki no Akashi wa Suushinchuu",
+          "format": "SPECIAL",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 44,
+          "runtimeMin": 44,
+          "status": "FINISHED",
+          "start": "1997-03-26",
+          "end": "1997-03-26",
+          "anilistId": 987,
+          "malId": 987,
+          "anilistUrl": "https://anilist.co/anime/987",
+          "malUrl": "https://myanimelist.net/anime/987",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 70
+          },
+          "note": "Special tied to GT, not to Super.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "db-beerus",
+          "title": "Dragon Ball Super: Beerus",
+          "romaji": "Dragon Ball Super: Beerus",
+          "format": "TV",
+          "episodes": 8,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 184,
+          "status": "RELEASING",
+          "start": "2026-10-11",
+          "end": null,
+          "anilistId": 206814,
+          "malId": 63367,
+          "anilistUrl": "https://anilist.co/anime/206814",
+          "malUrl": "https://myanimelist.net/anime/63367",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 900,
+            "extras": null
+          },
+          "note": "Airing as its own series on AniList. Not inserted into Essential until the order is reviewed.",
+          "unreviewed": true,
+          "airingNote": "AniList schedule checked 1 December 2026: the next episode is 9 at 2026-12-06 14:15 UTC. This row counts 8 episodes already behind that slot at 23 minutes each."
+        },
+        {
+          "id": "db-patrol",
+          "title": "Dragon Ball Super: Galactic Patrol",
+          "romaji": "Dragon Ball Super: Ginga Patrol",
+          "format": null,
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": null,
+          "end": null,
+          "anilistId": 206812,
+          "malId": 63368,
+          "anilistUrl": "https://anilist.co/anime/206812",
+          "malUrl": "https://myanimelist.net/anime/63368",
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 910,
+            "extras": null
+          },
+          "note": "Listed as not yet released. Not on Essential.",
+          "unreviewed": true,
+          "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "slug": "bleach",
+      "name": "Bleach",
+      "seoTitle": "Bleach Watch Order: Where to Start + Full Path",
+      "description": "Bleach watch order: the original television series, then Thousand-Year Blood War in its four parts. Filler ranges are not guessed.",
+      "dek": "The long series, then the four-part final arc. Films stay optional.",
+      "explainer": [
+        "Essential and Complete currently match for the television story, because the original Bleach anime's filler is not split into cited ranges on this page. AniList lists that series as 366 episodes. Cutting it without a source would mean inventing which episodes leave the manga.",
+        "Thousand-Year Blood War is the adaptation of the manga's final arc and it comes after the original series. AniList splits it into four seasons: 13 episodes, 13, 14, and 10. Watch them in that air order. The last part finished in 2026 on the AniList dates.",
+        "The four theatrical films are on the extras list. They are not required to follow the television story into Thousand-Year Blood War."
+      ],
+      "viewNotes": {
+        "essential": "Bleach, then the four Thousand-Year Blood War parts in air order.",
+        "complete": "The same path. There is no second television continuity to swap in.",
+        "extras": "Four films. Filler arcs from the 366-episode run are not broken out."
+      },
+      "faqs": [
+        {
+          "q": "Can I skip Bleach filler?",
+          "a": "People do. This page does not mark those ranges yet, so the original series is one 366-episode row."
+        },
+        {
+          "q": "Is Thousand-Year Blood War a remake of the whole show?",
+          "a": "No. It continues from the original series and adapts the final manga arc. Watch it after Bleach, in part order."
+        },
+        {
+          "q": "How many parts are there?",
+          "a": "Four on AniList: The Blood Warfare, The Separation, The Conflict, and The Calamity. The counts are 13, 13, 14, and 10 episodes."
+        },
+        {
+          "q": "Do the movies fit between seasons?",
+          "a": "They are optional on the extras list. Essential does not stop the television series for them."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AniList",
+          "url": "https://anilist.co",
+          "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        }
+      ],
+      "entries": [
+        {
+          "id": "bleach-tv",
+          "title": "Bleach",
+          "romaji": "BLEACH",
+          "format": "TV",
+          "episodes": 366,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 8784,
+          "status": "FINISHED",
+          "start": "2004-10-05",
+          "end": "2012-03-27",
+          "anilistId": 269,
+          "malId": 269,
+          "anilistUrl": "https://anilist.co/anime/269",
+          "malUrl": "https://myanimelist.net/anime/269",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 10,
+            "complete": 10,
+            "extras": null
+          },
+          "note": "366 episodes. Filler is not tagged in this version.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-tybw-1",
+          "title": "Bleach: Thousand-Year Blood War",
+          "romaji": "BLEACH: Sennen Kessen-hen",
+          "format": "TV",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 312,
+          "status": "FINISHED",
+          "start": "2022-10-11",
+          "end": "2022-12-27",
+          "anilistId": 116674,
+          "malId": 41467,
+          "anilistUrl": "https://anilist.co/anime/116674",
+          "malUrl": "https://myanimelist.net/anime/41467",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 20,
+            "complete": 20,
+            "extras": null
+          },
+          "note": "First part, 13 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-tybw-2",
+          "title": "Thousand-Year Blood War: The Separation",
+          "romaji": "BLEACH: Sennen Kessen-hen - Ketsubetsu-tan",
+          "format": "TV",
+          "episodes": 13,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 312,
+          "status": "FINISHED",
+          "start": "2023-07-08",
+          "end": "2023-09-30",
+          "anilistId": 159322,
+          "malId": 53998,
+          "anilistUrl": "https://anilist.co/anime/159322",
+          "malUrl": "https://myanimelist.net/anime/53998",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 30,
+            "complete": 30,
+            "extras": null
+          },
+          "note": "Second part, 13 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-tybw-3",
+          "title": "Thousand-Year Blood War: The Conflict",
+          "romaji": "BLEACH: Sennen Kessen-hen - Soukoku-tan",
+          "format": "TV",
+          "episodes": 14,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 336,
+          "status": "FINISHED",
+          "start": "2024-10-05",
+          "end": "2024-12-28",
+          "anilistId": 169755,
+          "malId": 56784,
+          "anilistUrl": "https://anilist.co/anime/169755",
+          "malUrl": "https://myanimelist.net/anime/56784",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 40,
+            "complete": 40,
+            "extras": null
+          },
+          "note": "Third part, 14 episodes.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-tybw-4",
+          "title": "Thousand-Year Blood War: The Calamity",
+          "romaji": "BLEACH: Sennen Kessen-hen - Kashin-tan",
+          "format": "TV",
+          "episodes": 10,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 240,
+          "status": "FINISHED",
+          "start": "2026-07-25",
+          "end": "2026-10-27",
+          "anilistId": 185874,
+          "malId": 60636,
+          "anilistUrl": "https://anilist.co/anime/185874",
+          "malUrl": "https://myanimelist.net/anime/60636",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 50,
+            "complete": 50,
+            "extras": null
+          },
+          "note": "Fourth part, 10 episodes. AniList dates it July to October 2026.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-nobody",
+          "title": "Bleach: Memories of Nobody",
+          "romaji": "BLEACH: MEMORIES OF NOBODY",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 87,
+          "runtimeMin": 87,
+          "status": "FINISHED",
+          "start": "2006-12-16",
+          "end": "2006-12-16",
+          "anilistId": 1686,
+          "malId": 1686,
+          "anilistUrl": "https://anilist.co/anime/1686",
+          "malUrl": "https://myanimelist.net/anime/1686",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 10
+          },
+          "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-diamond",
+          "title": "Bleach: The DiamondDust Rebellion",
+          "romaji": "BLEACH: The DiamondDust Rebellion - Mou Hitotsu no Hyourinmaru",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 92,
+          "runtimeMin": 92,
+          "status": "FINISHED",
+          "start": "2007-12-22",
+          "end": "2007-12-22",
+          "anilistId": 2889,
+          "malId": 2889,
+          "anilistUrl": "https://anilist.co/anime/2889",
+          "malUrl": "https://myanimelist.net/anime/2889",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 20
+          },
+          "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-fade",
+          "title": "Bleach: Fade to Black",
+          "romaji": "BLEACH: Fade to Black - Kimi no Na wo Yobu",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 94,
+          "runtimeMin": 94,
+          "status": "FINISHED",
+          "start": "2008-12-13",
+          "end": "2008-12-13",
+          "anilistId": 4835,
+          "malId": 4835,
+          "anilistUrl": "https://anilist.co/anime/4835",
+          "malUrl": "https://myanimelist.net/anime/4835",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 30
+          },
+          "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-hell",
+          "title": "Bleach: Hell Verse",
+          "romaji": "BLEACH: Jigoku-hen",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 93,
+          "runtimeMin": 93,
+          "status": "FINISHED",
+          "start": "2010-12-04",
+          "end": "2010-12-04",
+          "anilistId": 8247,
+          "malId": 8247,
+          "anilistUrl": "https://anilist.co/anime/8247",
+          "malUrl": "https://myanimelist.net/anime/8247",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 40
+          },
+          "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "slug": "jojo",
+      "name": "JoJo's Bizarre Adventure",
+      "seoTitle": "JoJo Watch Order: Where to Start + Full Path",
+      "description": "JoJo watch order from Phantom Blood through Steel Ball Run, using the television and Netflix-era parts in release order. Older OVAs stay optional.",
+      "dek": "Part order and release order match. Steel Ball Run is the next anime, and it is still airing.",
+      "explainer": [
+        "The 2012 television season is the start. AniList lists it as one 26-episode series covering Part 1, Phantom Blood, and Part 2, Battle Tendency, in that story order. This page does not split those 26 episodes into smaller checkboxes. After that, the seasons follow the parts: Stardust Crusaders in two cours, Diamond is Unbreakable, Golden Wind, then Stone Ocean.",
+        "Stone Ocean is split on AniList into a 12-episode part and a 26-episode part. This page follows that listing and does not add a third part the API did not return. Steel Ball Run is Part 7 and a new continuity. It is still the next anime, so Essential places it after Stone Ocean. The first stage is one finished 47-minute episode. The second stage is airing: AniList lists 11 episodes and, on 1 December 2026, episode 11 as the next one.",
+        "The 1990s OVAs and the 2007 Phantom Blood film are earlier, different adaptations. They are on the extras list, not a substitute for the 2012 season."
+      ],
+      "viewNotes": {
+        "essential": "2012 season, Stardust Crusaders, Diamond is Unbreakable, Golden Wind, Stone Ocean, then Steel Ball Run.",
+        "complete": "The same path. Release order and part order do not diverge for these seasons.",
+        "extras": "Older OVAs and the 2007 Phantom Blood film. They are alternate adaptations."
+      },
+      "faqs": [
+        {
+          "q": "Where do I start JoJo?",
+          "a": "The 2012 television series. It begins with Phantom Blood."
+        },
+        {
+          "q": "Is Steel Ball Run a sequel I can skip?",
+          "a": "It is a new continuity, and it is the next adaptation. Essential keeps it after Stone Ocean and labels the airing cour with the episodes already behind AniList's next slot."
+        },
+        {
+          "q": "Why is Stone Ocean two rows?",
+          "a": "That is how AniList lists it: 12 episodes, then 26. The page does not merge them or invent a third row."
+        },
+        {
+          "q": "What about the old OVAs?",
+          "a": "They adapt earlier material in a different production. They are optional extras, not the start."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AniList",
+          "url": "https://anilist.co",
+          "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        }
+      ],
+      "entries": [
+        {
+          "id": "jojo-2012",
+          "title": "JoJo's Bizarre Adventure (2012)",
+          "romaji": "JoJo no Kimyou na Bouken (TV)",
+          "format": "TV",
+          "episodes": 26,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 624,
+          "status": "FINISHED",
+          "start": "2012-10-06",
+          "end": "2013-04-06",
+          "anilistId": 14719,
+          "malId": 14719,
+          "anilistUrl": "https://anilist.co/anime/14719",
+          "malUrl": "https://myanimelist.net/anime/14719",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 10,
+            "complete": 10,
+            "extras": null
+          },
+          "note": "26 episodes. Covers Phantom Blood and Battle Tendency in that order.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-sc",
+          "title": "Stardust Crusaders",
+          "romaji": "JoJo no Kimyou na Bouken: Stardust Crusaders",
+          "format": "TV",
+          "episodes": 24,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 576,
+          "status": "FINISHED",
+          "start": "2014-04-05",
+          "end": "2014-09-13",
+          "anilistId": 20474,
+          "malId": 20899,
+          "anilistUrl": "https://anilist.co/anime/20474",
+          "malUrl": "https://myanimelist.net/anime/20899",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 20,
+            "complete": 20,
+            "extras": null
+          },
+          "note": "24 episodes. First cour of Part 3.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-sc-2",
+          "title": "Stardust Crusaders: Battle in Egypt",
+          "romaji": "JoJo no Kimyou na Bouken: Stardust Crusaders - Egypt-hen",
+          "format": "TV",
+          "episodes": 24,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 576,
+          "status": "FINISHED",
+          "start": "2015-01-11",
+          "end": "2015-06-20",
+          "anilistId": 20799,
+          "malId": 26055,
+          "anilistUrl": "https://anilist.co/anime/20799",
+          "malUrl": "https://myanimelist.net/anime/26055",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 30,
+            "complete": 30,
+            "extras": null
+          },
+          "note": "24 episodes. Second cour of Part 3.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-diu",
+          "title": "Diamond is Unbreakable",
+          "romaji": "JoJo no Kimyou na Bouken: Diamond wa Kudakenai",
+          "format": "TV",
+          "episodes": 39,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 936,
+          "status": "FINISHED",
+          "start": "2016-04-02",
+          "end": "2016-12-24",
+          "anilistId": 21450,
+          "malId": 31933,
+          "anilistUrl": "https://anilist.co/anime/21450",
+          "malUrl": "https://myanimelist.net/anime/31933",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 40,
+            "complete": 40,
+            "extras": null
+          },
+          "note": "39 episodes. Part 4.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-gw",
+          "title": "Golden Wind",
+          "romaji": "JoJo no Kimyou na Bouken: Ougon no Kaze",
+          "format": "TV",
+          "episodes": 39,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 936,
+          "status": "FINISHED",
+          "start": "2018-10-06",
+          "end": "2019-07-28",
+          "anilistId": 102883,
+          "malId": 37991,
+          "anilistUrl": "https://anilist.co/anime/102883",
+          "malUrl": "https://myanimelist.net/anime/37991",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 50,
+            "complete": 50,
+            "extras": null
+          },
+          "note": "39 episodes. Part 5.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-so",
+          "title": "Stone Ocean",
+          "romaji": "JoJo no Kimyou na Bouken: Stone Ocean",
+          "format": "ONA",
+          "episodes": 12,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 288,
+          "status": "FINISHED",
+          "start": "2021-12-01",
+          "end": "2021-12-01",
+          "anilistId": 131942,
+          "malId": 48661,
+          "anilistUrl": "https://anilist.co/anime/131942",
+          "malUrl": "https://myanimelist.net/anime/48661",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 60,
+            "complete": 60,
+            "extras": null
+          },
+          "note": "12 episodes on this AniList entry. Part 6.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-so-2",
+          "title": "Stone Ocean Part 2",
+          "romaji": "JoJo no Kimyou na Bouken: Stone Ocean Part 2",
+          "format": "ONA",
+          "episodes": 26,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 624,
+          "status": "FINISHED",
+          "start": "2022-09-01",
+          "end": "2022-12-01",
+          "anilistId": 146722,
+          "malId": 51367,
+          "anilistUrl": "https://anilist.co/anime/146722",
+          "malUrl": "https://myanimelist.net/anime/51367",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 70,
+            "complete": 70,
+            "extras": null
+          },
+          "note": "26 episodes. AniList's second Stone Ocean entry.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-sbr-1",
+          "title": "Steel Ball Run: 1st Stage",
+          "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 1st STAGE",
+          "format": "ONA",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 47,
+          "runtimeMin": 47,
+          "status": "FINISHED",
+          "start": "2026-03-19",
+          "end": "2026-03-19",
+          "anilistId": 190327,
+          "malId": 61469,
+          "anilistUrl": "https://anilist.co/anime/190327",
+          "malUrl": "https://myanimelist.net/anime/61469",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 80,
+            "complete": 80,
+            "extras": null
+          },
+          "note": "One 47-minute episode, finished. Part 7's opening stage.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-sbr-2",
+          "title": "Steel Ball Run: 2nd and 3rd Stage",
+          "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+          "format": "ONA",
+          "episodes": 10,
+          "episodesListed": 11,
+          "durationMin": 23,
+          "runtimeMin": 230,
+          "status": "RELEASING",
+          "start": "2026-09-25",
+          "end": null,
+          "anilistId": 210482,
+          "malId": 61469,
+          "anilistUrl": "https://anilist.co/anime/210482",
+          "malUrl": "https://myanimelist.net/anime/61469",
+          "views": [
+            "essential",
+            "complete"
+          ],
+          "tags": [
+            "essential"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": 90,
+            "complete": 90,
+            "extras": null
+          },
+          "note": "The airing continuation. The row counts episodes already behind the next AniList slot, not a forecast.",
+          "unreviewed": false,
+          "airingNote": "AniList schedule checked 1 December 2026: the next episode is 11 at 2026-12-04 08:00 UTC. This row counts 10 episodes already behind that slot at 23 minutes each."
+        },
+        {
+          "id": "jojo-ova-1993",
+          "title": "JoJo's Bizarre Adventure OVA (1993)",
+          "romaji": "JoJo no Kimyou na Bouken",
+          "format": "OVA",
+          "episodes": 6,
+          "episodesListed": null,
+          "durationMin": 35,
+          "runtimeMin": 210,
+          "status": "FINISHED",
+          "start": "1993-11-19",
+          "end": "1994-11-18",
+          "anilistId": 666,
+          "malId": 666,
+          "anilistUrl": "https://anilist.co/anime/666",
+          "malUrl": "https://myanimelist.net/anime/666",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 10
+          },
+          "note": "Older OVA adaptation. Not the start.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-ova-2000",
+          "title": "JoJo's Bizarre Adventure OVA (2000)",
+          "romaji": "JoJo no Kimyou na Bouken (2000)",
+          "format": "OVA",
+          "episodes": 7,
+          "episodesListed": null,
+          "durationMin": 30,
+          "runtimeMin": 210,
+          "status": "FINISHED",
+          "start": "2000-05-25",
+          "end": "2000-11-30",
+          "anilistId": 665,
+          "malId": 665,
+          "anilistUrl": "https://anilist.co/anime/665",
+          "malUrl": "https://myanimelist.net/anime/665",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 20
+          },
+          "note": "Later OVA set. Not a substitute for Stardust Crusaders.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "jojo-pb-movie",
+          "title": "JoJo's Bizarre Adventure: Phantom Blood (2007 film)",
+          "romaji": "JoJo no Kimyou na Bouken: Phantom Blood",
+          "format": "MOVIE",
+          "episodes": 1,
+          "episodesListed": null,
+          "durationMin": 120,
+          "runtimeMin": 120,
+          "status": "FINISHED",
+          "start": "2007-02-17",
+          "end": "2007-02-17",
+          "anilistId": 3603,
+          "malId": 3603,
+          "anilistUrl": "https://anilist.co/anime/3603",
+          "malUrl": "https://myanimelist.net/anime/3603",
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "optional"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 30
+          },
+          "note": "A film adaptation of Part 1. Essential uses the 2012 series.",
+          "unreviewed": false,
+          "airingNote": null
+        }
+      ],
+      "updated": "2026-12-01"
+    }
+  ]
+}

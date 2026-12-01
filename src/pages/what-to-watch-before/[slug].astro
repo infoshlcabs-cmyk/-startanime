@@ -1,0 +1,62 @@
+---
+import Base from "../../layouts/Base.astro";
+import { siteConfig } from "../../../site.config";
+import { beforeGuides } from "../../data/guides";
+import { entryById, entryPath } from "../../lib/catalog";
+import { updatedLabel } from "../../lib/format";
+
+export function getStaticPaths() {
+  return beforeGuides.map((guide) => {
+    const target = entryById(guide.entryId);
+    if (!target) throw new Error(`Before guide ${guide.slug} points at missing ${guide.entryId}`);
+    const steps = guide.pathIds.map((id) => {
+      const found = entryById(id);
+      if (!found) throw new Error(`Before guide ${guide.slug} missing step ${id}`);
+      return found;
+    });
+    return { params: { slug: guide.slug }, props: { guide, target, steps } };
+  });
+}
+
+const { guide, target, steps } = Astro.props;
+const path = `/what-to-watch-before/${guide.slug}/`;
+const title = `${guide.title} — ${siteConfig.titleSuffix}`;
+const canonical = new URL(path, siteConfig.url).href;
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.url}/` },
+    { "@type": "ListItem", position: 2, name: target.franchise.name, item: `${siteConfig.url}/watch-order/${target.franchise.slug}/` },
+    { "@type": "ListItem", position: 3, name: guide.title, item: canonical }
+  ]
+};
+---
+
+<Base title={title} description={guide.description} path={path}>
+  <p class="crumbs">
+    <a href="/">Home</a> /
+    <a href={`/watch-order/${target.franchise.slug}/`}>{target.franchise.name}</a> /
+    {guide.title}
+  </p>
+  <p class="eyebrow">Prerequisite path</p>
+  <h1>{guide.title}</h1>
+  <p class="dek">{guide.description}</p>
+  <p class="updated">Last updated {updatedLabel(target.franchise.updated)}. The target is <a href={entryPath(target.franchise, target.entry)}>{target.entry.title}</a>.</p>
+  <div class="prose">
+    {guide.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+  </div>
+  <h2>Watch these first</h2>
+  <ol class="sources">
+    {steps.map((step, index) => (
+      <li>
+        {index + 1}. <a href={entryPath(step.franchise, step.entry)}>{step.entry.title}</a>
+        {step.entry.episodes ? ` — ${step.entry.episodes} episodes` : ""}
+        {step.entry.runtimeMin ? ` — about ${Math.round(step.entry.runtimeMin / 60)} hours` : ""}
+      </li>
+    ))}
+  </ol>
+  <p>{guide.afterword}</p>
+  <p><a href={`/watch-order/${target.franchise.slug}/`}>Back to the {target.franchise.name} watch order</a></p>
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)}></script>
+</Base>

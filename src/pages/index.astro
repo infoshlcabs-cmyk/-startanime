@@ -1,0 +1,82 @@
+---
+import Base from "../layouts/Base.astro";
+import { siteConfig } from "../../site.config";
+import catalog from "../data/franchises.json";
+import { formatRuntime, updatedLabel } from "../lib/format";
+
+const franchises = catalog.franchises;
+const continueData = franchises.map((franchise) => ({
+  slug: franchise.slug,
+  name: franchise.name,
+  essential: franchise.entries
+    .filter((entry) => entry.views.includes("essential"))
+    .sort((a, b) => (a.order.essential || 0) - (b.order.essential || 0))
+    .map((entry) => ({ id: entry.id, title: entry.title }))
+}));
+const searchData = franchises.flatMap((franchise) =>
+  franchise.entries.map((entry) => ({
+    id: entry.id,
+    title: entry.title,
+    franchise: franchise.name,
+    slug: franchise.slug
+  }))
+);
+const title = `${siteConfig.name} — Watch orders for long anime`;
+---
+
+<Base title={title} description={siteConfig.description} path="/">
+  <p class="eyebrow">Independent watch-order tracker</p>
+  <h1>Start with a path, not a pile of seasons.</h1>
+  <p class="lede">
+    StartAnime tracks eight long franchises for English-speaking viewers. Each page has an essential route, a fuller release run, and a separate list of movies and extras. Check off what you have seen. Nothing here asks you to make an account.
+  </p>
+  <p class="updated">Catalog checked {updatedLabel(catalog.generatedAt)}.</p>
+  <form class="search" role="search">
+    <label for="q">Search franchises and titles</label>
+    <input id="q" type="search" placeholder="Try Fate, Kai, or Film Red" autocomplete="off" />
+  </form>
+  <ul id="hits" class="hits"></ul>
+  <section aria-labelledby="continue-heading">
+    <h2 id="continue-heading">Continue where you left off</h2>
+    <p id="continue-empty" class="empty">Nothing checked yet. Open a franchise and tick what you have already seen. The ticks stay in this browser.</p>
+    <ul id="continue-list" class="continue-list" hidden></ul>
+  </section>
+  <section aria-labelledby="launch-heading">
+    <h2 id="launch-heading">Launch a franchise</h2>
+    <ul class="cards">
+      {
+        franchises.map((franchise) => {
+          const essential = franchise.entries.filter((entry) => entry.views.includes("essential"));
+          const minutes = essential.reduce((sum, entry) => sum + (entry.runtimeMin || 0), 0);
+          const unknown = essential.some((entry) => entry.runtimeMin == null);
+          return (
+            <li>
+              <a class="card" data-franchise-card data-name={franchise.name} href={`/watch-order/${franchise.slug}/`}>
+                <p class="kicker">{essential.length} essential {essential.length === 1 ? "entry" : "entries"}</p>
+                <h3>{franchise.name}</h3>
+                <p>{franchise.dek}</p>
+                <p class="meta">
+                  {minutes > 0 ? `Essential runtime about ${formatRuntime(minutes)}` : "Runtime incomplete"}
+                  {unknown ? " · some entries have no published runtime" : ""}
+                  {franchise.entries.some((entry) => entry.unreviewed) ? " · new titles waiting on an order review" : ""}
+                </p>
+              </a>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </section>
+  <section class="panel backup" aria-labelledby="backup-heading">
+    <h2 id="backup-heading">Backup code</h2>
+    <p>Copy this code if you want the same ticks on another browser. Importing replaces the ticks saved on this device.</p>
+    <textarea data-backup aria-label="Backup code" placeholder="Your SA1 code appears here"></textarea>
+    <div class="row-actions">
+      <button type="button" data-export>Copy backup code</button>
+      <button type="button" data-import>Import code</button>
+    </div>
+    <p class="error" data-import-error></p>
+  </section>
+  <script type="application/json" id="continue-data" set:html={JSON.stringify(continueData)}></script>
+  <script type="application/json" id="search-data" set:html={JSON.stringify(searchData)}></script>
+</Base>

@@ -1,0 +1,118 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { siteConfig } from "../../../../site.config";
+import { franchises, entryPath, placedEntries } from "../../../lib/catalog";
+import { buildEntryCopy, wordCount } from "../../../lib/entry-copy";
+import { beforeGuides } from "../../../data/guides";
+import { updatedLabel } from "../../../lib/format";
+import type { Entry, Franchise } from "../../../lib/types";
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const franchise of franchises) {
+    for (const entry of franchise.entries) {
+      const copy = buildEntryCopy(franchise, entry);
+      const words = wordCount(copy);
+      if (words < 80) {
+        if (!entry.unreviewed) throw new Error(`${entry.id} page is only ${words} words`);
+        continue;
+      }
+      paths.push({ params: { franchise: franchise.slug, entry: entry.id }, props: { franchise, entry, copy } });
+    }
+  }
+  return paths;
+}
+
+interface Props {
+  franchise: Franchise;
+  entry: Entry;
+  copy: ReturnType<typeof buildEntryCopy>;
+}
+
+const { franchise, entry, copy } = Astro.props;
+const path = entryPath(franchise, entry);
+const title = `${copy.title} — ${siteConfig.titleSuffix}`;
+const canonical = new URL(path, siteConfig.url).href;
+const guide = beforeGuides.find((item) => item.entryId === entry.id);
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.url}/` },
+    { "@type": "ListItem", position: 2, name: `${franchise.name} watch order`, item: `${siteConfig.url}/watch-order/${franchise.slug}/` },
+    { "@type": "ListItem", position: 3, name: entry.title, item: canonical }
+  ]
+};
+const faq =
+  copy.faqs.length > 0
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: copy.faqs.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: { "@type": "Answer", text: item.a }
+        }))
+      }
+    : null;
+
+function linkFor(item: Entry | undefined) {
+  if (!item) return null;
+  return { href: entryPath(franchise, item), title: item.title };
+}
+const before = linkFor(copy.essential?.prev || copy.complete?.prev);
+const after = linkFor(copy.essential?.next || copy.complete?.next);
+---
+
+<Base title={title} description={copy.description} path={path} franchise={franchise.slug}>
+  <p class="crumbs">
+    <a href="/">Home</a> /
+    <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /
+    {entry.title}
+  </p>
+  <p class="eyebrow">{entry.unreviewed ? "Newly added" : franchise.name}</p>
+  <h1>{copy.title}</h1>
+  <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
+  <div class="prose">
+    {copy.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+  </div>
+  {
+    !entry.unreviewed && (
+      <section class="panel" aria-labelledby="around-heading">
+        <h2 id="around-heading">Before and after</h2>
+        <ul class="sources">
+          <li>{before ? <span>Before: <a href={before.href}>{before.title}</a></span> : <span>Nothing reviewed comes immediately before this on the main lists.</span>}</li>
+          <li>This: {entry.title}</li>
+          <li>{after ? <span>After: <a href={after.href}>{after.title}</a></span> : <span>Nothing reviewed comes immediately after this on the main lists.</span>}</li>
+        </ul>
+        {guide && <p><a href={`/what-to-watch-before/${guide.slug}/`}>{guide.title}</a></p>}
+      </section>
+    )
+  }
+  {
+    entry.unreviewed && (
+      <p>
+        Reviewed count on the Essential path: {placedEntries(franchise, "essential").length} titles.
+        This one is not among them.
+      </p>
+    )
+  }
+  <p><a href={`/watch-order/${franchise.slug}/`}>Full {franchise.name} watch order</a></p>
+  <p class="links">
+    <a href={entry.anilistUrl}>AniList record</a>
+    {entry.malUrl && <a href={entry.malUrl}>MyAnimeList record</a>}
+  </p>
+  {copy.faqs.length > 0 && (
+    <section class="faq">
+      <h2>Questions</h2>
+      {copy.faqs.map((item) => (
+        <details>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </section>
+  )}
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)}></script>
+  {faq && <script type="application/ld+json" set:html={JSON.stringify(faq)}></script>}
+</Base>

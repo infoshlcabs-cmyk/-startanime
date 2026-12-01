@@ -1,0 +1,31 @@
+name: Update AniList catalog
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - run: node scripts/sync-anilist.mjs
+      - name: Commit catalog changes
+        run: |
+          if git diff --quiet -- src/data/franchises.json data/changelog.json data/anilist-snapshot.json; then
+            echo "No catalog diff."
+            exit 0
+          fi
+          git config user.name "startanime-catalog"
+          git config user.email "noreply@users.noreply.github.com"
+          git add src/data/franchises.json data/changelog.json data/anilist-snapshot.json
+          git commit -m "Update AniList catalog fields"
+          git push

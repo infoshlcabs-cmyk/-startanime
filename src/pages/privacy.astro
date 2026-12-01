@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+import { siteConfig } from "../../site.config";
+
+const title = `Privacy — ${siteConfig.titleSuffix}`;
+const description =
+  "StartAnime stores watch progress in your browser only. There is no account. The backup code is a copy of those ticks.";
+---
+
+<Base title={title} description={description} path="/privacy/">
+  <p class="eyebrow">Privacy</p>
+  <h1>Progress stays on your device</h1>
+  <div class="prose">
+    <p>
+      Version 1 of {siteConfig.name} has no accounts and no watch-progress server. When you check an entry, this browser writes a small record in localStorage under the key <code>startanime.progress.v1</code>. The record is the entry ids you checked and the time you last changed them. Closing the tab does not send that list anywhere.
+    </p>
+    <p>
+      The backup code is a copy of those ticks, prefixed with <code>SA1.</code>. If you copy it into an email or a note, that copy lives wherever you put it. Importing a code replaces the ticks on the device you are using.
+    </p>
+    <p>
+      The pages do not run advertising or analytics scripts. Fonts are the ones already on your device. The contact address is a normal email link to {siteConfig.contactEmail}. Your mail app sends the message. The site does not ask for a password because there is nothing to sign in to.
+    </p>
+    <p>
+      Clearing site data for this host deletes the ticks. Export a backup code first if you want to keep them.
+    </p>
+  </div>
+</Base>

@@ -1,0 +1,78 @@
+---
+import Base from "../../layouts/Base.astro";
+import { siteConfig } from "../../../site.config";
+import { orderGuides } from "../../data/guides";
+import { entryPath, franchiseBySlug, placedEntries } from "../../lib/catalog";
+import { updatedLabel } from "../../lib/format";
+import type { Entry } from "../../lib/types";
+
+export function getStaticPaths() {
+  return orderGuides.map((guide) => {
+    const franchise = franchiseBySlug(guide.franchise);
+    if (!franchise) throw new Error(`Missing franchise ${guide.franchise}`);
+    return { params: { franchise: guide.franchise }, props: { guide, franchise } };
+  });
+}
+
+const { guide, franchise } = Astro.props;
+const left = placedEntries(franchise, guide.leftView);
+const right = placedEntries(franchise, guide.rightView);
+const same =
+  left.length === right.length && left.every((entry: Entry, index: number) => entry.id === right[index]?.id);
+const path = `/chronological-order/${franchise.slug}/`;
+const title = `${guide.title} — ${siteConfig.titleSuffix}`;
+const canonical = new URL(path, siteConfig.url).href;
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.url}/` },
+    { "@type": "ListItem", position: 2, name: franchise.name, item: `${siteConfig.url}/watch-order/${franchise.slug}/` },
+    { "@type": "ListItem", position: 3, name: guide.title, item: canonical }
+  ]
+};
+---
+
+<Base title={title} description={guide.description} path={path} franchise={franchise.slug}>
+  <p class="crumbs">
+    <a href="/">Home</a> /
+    <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /
+    {guide.title}
+  </p>
+  <p class="eyebrow">Order comparison</p>
+  <h1>{guide.title}</h1>
+  <p class="dek">{guide.description}</p>
+  <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
+  <div class="prose">
+    {guide.paragraphs.map((paragraph: string) => <p>{paragraph}</p>)}
+  </div>
+  <div class="split">
+    <section>
+      <h2>{guide.leftLabel}</h2>
+      <ol class="sources">
+        {left.map((entry: Entry) => (
+          <li><a href={entryPath(franchise, entry)}>{entry.title}</a></li>
+        ))}
+      </ol>
+    </section>
+    {
+      same ? (
+        <section>
+          <h2>{guide.rightLabel}</h2>
+          <p>The reviewed entries are in the same order as the list beside this note. The essay above is the part that is different: what that order does not claim.</p>
+        </section>
+      ) : (
+        <section>
+          <h2>{guide.rightLabel}</h2>
+          <ol class="sources">
+            {right.map((entry: Entry) => (
+              <li><a href={entryPath(franchise, entry)}>{entry.title}</a></li>
+            ))}
+          </ol>
+        </section>
+      )
+    }
+  </div>
+  <p><a href={`/watch-order/${franchise.slug}/`}>Open the {franchise.name} tracker</a></p>
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)}></script>
+</Base>

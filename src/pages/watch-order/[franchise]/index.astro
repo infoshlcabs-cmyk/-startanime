@@ -1,0 +1,185 @@
+---
+import Base from "../../../layouts/Base.astro";
+import EntryList from "../../../components/EntryList.astro";
+import catalog from "../../../data/franchises.json";
+import { siteConfig } from "../../../../site.config";
+import { updatedLabel } from "../../../lib/format";
+import type { Entry } from "../../../lib/types";
+import { orderGuides } from "../../../data/guides";
+import { beforeGuides } from "../../../data/guides";
+import { entryById } from "../../../lib/catalog";
+
+export function getStaticPaths() {
+  return catalog.franchises.map((franchise) => ({
+    params: { franchise: franchise.slug },
+    props: { franchise }
+  }));
+}
+
+const { franchise } = Astro.props;
+
+function ordered(entries: Entry[], key: "essential" | "complete" | "extras") {
+  return entries
+    .filter((entry) => entry.views.includes(key) && (key === "complete" || !entry.unreviewed))
+    .sort((a, b) => (a.order[key] || 0) - (b.order[key] || 0));
+}
+
+const essential = ordered(franchise.entries, "essential");
+const complete = ordered(franchise.entries, "complete").filter((entry) => !entry.unreviewed);
+const extras = ordered(franchise.entries, "extras");
+const unreviewed = franchise.entries.filter((entry) => entry.unreviewed);
+const prerequisites = beforeGuides.filter((guide) => entryById(guide.entryId)?.franchise.slug === franchise.slug);
+const title = `${franchise.seoTitle} — ${siteConfig.titleSuffix}`;
+const path = `/watch-order/${franchise.slug}/`;
+const canonical = new URL(path, siteConfig.url).href;
+
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.url + "/" },
+    { "@type": "ListItem", position: 2, name: `${franchise.name} watch order`, item: canonical }
+  ]
+};
+const itemList = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: `${franchise.name} essential watch order`,
+  itemListOrder: "https://schema.org/ItemListOrderAscending",
+  numberOfItems: essential.length,
+  itemListElement: essential.map((entry, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: entry.title,
+    url: `${canonical}#${entry.id}`
+  }))
+};
+const faq = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: franchise.faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a }
+  }))
+};
+---
+
+<Base title={title} description={franchise.description} path={path} franchise={franchise.slug}>
+  <p class="crumbs"><a href="/">Home</a> / {franchise.name} watch order</p>
+  <p class="eyebrow">Watch order</p>
+  <h1>{franchise.seoTitle}</h1>
+  <p class="dek">{franchise.dek}</p>
+  <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
+  {orderGuides.some((guide) => guide.franchise === franchise.slug) && (
+    <p><a href={`/chronological-order/${franchise.slug}/`}>{franchise.name} chronological order for 2026</a></p>
+  )}
+  {!orderGuides.some((guide) => guide.franchise === franchise.slug) && (
+    <p>Release order and the television story order match closely enough that this franchise does not have a separate chronological page.</p>
+  )}
+  <div class="prose">
+    {franchise.explainer.map((paragraph) => <p>{paragraph}</p>)}
+  </div>
+  <div class="views" role="group" aria-label="Watch order views">
+    <button type="button" data-view="essential" aria-pressed="true">Essential</button>
+    <button type="button" data-view="complete" aria-pressed="false">Complete</button>
+    <button type="button" data-view="extras" aria-pressed="false">Movies, OVAs, and extras</button>
+  </div>
+  <div class="split">
+    <div>
+      <section data-view-panel="essential" class="is-on">
+        <h2>Essential</h2>
+        <p>{franchise.viewNotes.essential}</p>
+        <EntryList entries={essential} view="essential" franchise={franchise.slug} />
+      </section>
+      <section data-view-panel="complete">
+        <h2>Complete</h2>
+        <p>{franchise.viewNotes.complete}</p>
+        <EntryList entries={complete} view="complete" franchise={franchise.slug} />
+        {
+          unreviewed.length > 0 && (
+            <>
+              <h3>Not reviewed yet</h3>
+              <p>
+                These titles are on AniList as related or newly scheduled releases. They are not on the Essential path. The order below is not a recommendation.
+              </p>
+              <EntryList entries={unreviewed} view="complete" franchise={franchise.slug} />
+            </>
+          )
+        }
+      </section>
+      <section data-view-panel="extras">
+        <h2>Movies, OVAs, and extras</h2>
+        <p>{franchise.viewNotes.extras}</p>
+        {extras.length > 0 ? <EntryList entries={extras} view="extras" franchise={franchise.slug} /> : <p>No reviewed movies or OVAs are listed for this franchise yet.</p>}
+      </section>
+    </div>
+    <aside class="sticky-side">
+      <section class="panel" aria-labelledby="progress-heading">
+        <h2 id="progress-heading">Progress</h2>
+        <p class="progress-label"><span data-progress-label>0 checked</span></p>
+        <div class="progress" data-progress role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Checked entries in the current view">
+          <span></span>
+        </div>
+      </section>
+      <section class="panel calc" aria-labelledby="calc-heading">
+        <h2 id="calc-heading">Time left</h2>
+        <div class="calc-modes">
+          <label><input type="radio" name="plan" value="episodes" checked /> Episodes per day</label>
+          <label><input type="radio" name="plan" value="hours" /> Hours per week</label>
+        </div>
+        <label>
+          Episodes per day
+          <input data-per-day type="number" min="0.5" step="0.5" value="2" inputmode="decimal" />
+        </label>
+        <label>
+          Hours per week
+          <input data-hours-week type="number" min="1" step="0.5" value="5" inputmode="decimal" />
+        </label>
+        <p data-calc-out>Checking the list…</p>
+      </section>
+    </aside>
+  </div>
+  
+  {prerequisites.length > 0 && (
+    <section aria-labelledby="before-heading">
+      <h2 id="before-heading">Prerequisite guides</h2>
+      <ul class="sources">
+        {prerequisites.map((guide) => (
+          <li><a href={`/what-to-watch-before/${guide.slug}/`}>{guide.title}</a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Questions</h2>
+    {franchise.faqs.map((item) => (
+      <details>
+        <summary>{item.q}</summary>
+        <p>{item.a}</p>
+      </details>
+    ))}
+  </section>
+  <section aria-labelledby="sources-heading">
+    <h2 id="sources-heading">Sources for this page</h2>
+    <ul class="sources">
+      {franchise.sources.map((source) => (
+        <li><a href={source.url}>{source.name}</a> — {source.usedFor}</li>
+      ))}
+    </ul>
+  </section>
+  <section class="panel backup" aria-labelledby="backup-heading">
+    <h2 id="backup-heading">Backup code</h2>
+    <p>The code stores every franchise you have checked in this browser, not only {franchise.name}. Importing replaces the saved ticks on this device.</p>
+    <textarea data-backup aria-label="Backup code" placeholder="Your SA1 code appears here"></textarea>
+    <div class="row-actions">
+      <button type="button" data-export>Copy backup code</button>
+      <button type="button" data-import>Import code</button>
+    </div>
+    <p class="error" data-import-error></p>
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(itemList)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(faq)}></script>
+</Base>

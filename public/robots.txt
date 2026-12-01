@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://startanime.com/sitemap-index.xml

@@ -1,0 +1,54 @@
+---
+import Base from "../../layouts/Base.astro";
+import { siteConfig } from "../../../site.config";
+import { entryPath, franchises } from "../../lib/catalog";
+import { formatRuntime, updatedLabel } from "../../lib/format";
+import type { Entry, Franchise } from "../../lib/types";
+
+export function getStaticPaths() {
+  return franchises.flatMap((franchise) => {
+    const filler = franchise.entries.filter((entry) => entry.tags.includes("filler") && entry.fillerVerified);
+    if (filler.length === 0) return [];
+    return [{ params: { franchise: franchise.slug }, props: { franchise, filler } }];
+  });
+}
+
+interface Props {
+  franchise: Franchise;
+  filler: Entry[];
+}
+
+const { franchise, filler } = Astro.props;
+const saved = filler.reduce((sum, entry) => sum + (entry.runtimeMin || 0), 0);
+const path = `/filler/${franchise.slug}/`;
+const title = `${franchise.name} Essential vs Filler — ${siteConfig.titleSuffix}`;
+const description = `Filler-tagged ${franchise.name} entries with a cited source, and the hours those tags remove from the full run.`;
+---
+
+<Base title={title} description={description} path={path} franchise={franchise.slug}>
+  <p class="crumbs">
+    <a href="/">Home</a> /
+    <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /
+    Essential vs filler
+  </p>
+  <h1>{franchise.name}: essential path vs sourced filler</h1>
+  <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
+  <div class="prose">
+    <p>
+      These rows are tagged filler and marked verified in the catalog. The Essential list leaves them out. The hours below are the sum of their published runtimes, not a guess about episodes that were never tagged.
+    </p>
+    <p>
+      {saved > 0 ? `Skipping these filler-tagged entries saves about ${formatRuntime(saved)}.` : "These filler rows do not have a published runtime, so this page does not claim a number of hours saved."}
+    </p>
+  </div>
+  <ul class="sources">
+    {filler.map((entry) => (
+      <li>
+        <a href={entryPath(franchise, entry)}>{entry.title}</a>
+        {entry.runtimeMin ? ` — ${formatRuntime(entry.runtimeMin)}` : ""}
+        {entry.note ? ` — ${entry.note}` : ""}
+      </li>
+    ))}
+  </ul>
+  <p><a href={`/watch-order/${franchise.slug}/`}>Back to the {franchise.name} tracker</a></p>
+</Base>

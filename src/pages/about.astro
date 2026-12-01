@@ -1,0 +1,50 @@
+---
+import Base from "../layouts/Base.astro";
+import { siteConfig } from "../../site.config";
+import catalog from "../data/franchises.json";
+import changelog from "../../data/changelog.json";
+import { updatedLabel } from "../lib/format";
+
+const title = `About — ${siteConfig.titleSuffix}`;
+const description =
+  "How StartAnime chooses a watch order, which sources the episode counts come from, and what the automatic catalog update is allowed to change.";
+---
+
+<Base title={title} description={description} path="/about/">
+  <p class="eyebrow">About</p>
+  <h1>How the orders are chosen</h1>
+  <p class="updated">Last updated {updatedLabel(catalog.generatedAt)}.</p>
+  <div class="prose">
+    <p>
+      StartAnime is an independent fan guide. It is not an official studio site, and it does not tell you which country a series is streaming in. The job of each franchise page is narrower: a default path, a longer path, and a place for films and extras, with a checkbox for each entry.
+    </p>
+    <p>
+      Essential is the default. It is an editorial path for a first watch, written in the repo and versioned there. Where fans disagree, the page says so in its own words. Fate/Zero can sit before or after Unlimited Blade Works. Monogatari’s films arrived years after the episodes they precede. Dragon Ball Z and Dragon Ball Z Kai are two cuts of one manga story, so they are never added together in the same view.
+    </p>
+    <p>
+      Complete is the broader run in release order, including spin-offs that Essential leaves off. Movies, OVAs, and extras are optional side entries. A title can appear in more than one view. The checkbox is the same either way.
+    </p>
+    <p>
+      Episode counts, episode length, format, and air dates come from the AniList API unless a row says otherwise. One Piece has no finished total on AniList; the row uses AniList’s next scheduled episode to count how many have already been given a slot. MyAnimeList links are there so you can cross-check the same title. Filler ranges are not guessed. If a row is ever tagged filler before a cited list is checked, the tag says unverified, and the time calculator says so too.
+    </p>
+    <p>
+      A scheduled update may refresh those catalog numbers and may append a newly related title. It does not invent a place on the Essential path. New titles land in the “Not reviewed yet” group on the Complete view, with the label “Newly added — watch order not yet reviewed,” and they get their own page that says the order is unranked. They do not get an Essential position.
+    </p>
+    <p>
+      Some titles also have a focused page: where that one series, film, or cour sits, what comes before and after, and the runtime from the catalog. A smaller set of pages answers “what to watch before” a specific film or season, and a few franchises have a 2026 note comparing story order with release order when those lists actually differ. One Piece and Bleach do not, because the television order does not split that way. There is no filler comparison page. No filler range is sourced on a row, so the site does not publish one.
+    </p>
+  </div>
+  <h2>Update log</h2>
+  <ul class="sources">
+    {changelog.map((item) => (
+      <li>
+        <strong>{item.date}.</strong> {item.summary}
+      </li>
+    ))}
+  </ul>
+  <h2>Catalog source</h2>
+  <ul class="sources">
+    <li><a href="https://anilist.co">AniList</a> — episode counts, durations, formats, status, and air dates, via the public GraphQL API.</li>
+    <li><a href="https://myanimelist.net">MyAnimeList</a> — linked from each row when AniList has a MyAnimeList id, for a second look at the same title.</li>
+  </ul>
+</Base>

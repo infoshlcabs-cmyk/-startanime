@@ -1,0 +1,80 @@
+---
+import type { Entry } from "../lib/types";
+import { formatDate, formatFormat, formatRuntime, formatStatus } from "../lib/format";
+
+interface Props {
+  entries: Entry[];
+  view: string;
+  franchise: string;
+}
+
+const { entries, view, franchise } = Astro.props;
+
+function anchorId(entry: Entry, current: string): string | undefined {
+  const primary = entry.views.includes("essential") ? "essential" : entry.views.includes("complete") ? "complete" : "extras";
+  return current === primary ? entry.id : undefined;
+}
+
+function tagLabel(tag: string): string {
+  if (tag === "optional") return "Optional";
+  if (tag === "filler") return "Filler";
+  if (tag === "recap") return "Recap";
+  if (tag === "unreviewed") return "Not reviewed";
+  return tag;
+}
+---
+
+<ol class="entries">
+  {
+    entries.map((entry) => {
+      const runtime = formatRuntime(entry.runtimeMin);
+      const when = [formatDate(entry.start), formatDate(entry.end)].filter(Boolean).join(" – ");
+      const count =
+        entry.episodes == null
+          ? null
+          : entry.episodesListed && entry.episodesListed !== entry.episodes
+            ? `${entry.episodes} aired of ${entry.episodesListed} listed`
+            : entry.episodes === 1 && entry.format === "MOVIE"
+              ? null
+              : `${entry.episodes} episode${entry.episodes === 1 ? "" : "s"}`;
+      return (
+        <li
+          class="entry"
+          id={anchorId(entry, view)}
+          data-id={entry.id}
+          data-entry-views={view}
+          data-minutes={entry.runtimeMin ?? ""}
+          data-episodes={entry.episodes ?? ""}
+          data-tags={entry.tags.join(" ")}
+          data-filler-verified={entry.fillerVerified ? "yes" : "no"}
+        >
+          <label>
+            <input type="checkbox" data-check={entry.id} />
+            <span>
+              <span class="title">{entry.title}</span>
+              <span class="meta">
+                {[formatFormat(entry.format), count, runtime, formatStatus(entry.status), when].filter(Boolean).join(" · ")}
+              </span>
+            </span>
+          </label>
+          {entry.romaji && entry.romaji !== entry.title && <p class="note">Catalog title: {entry.romaji}</p>}
+          {entry.note && <p class="note">{entry.note}</p>}
+          {entry.airingNote && <p class="note">{entry.airingNote}</p>}
+          {entry.unreviewed && <p class="badge warn">Newly added — watch order not yet reviewed</p>}
+          <div class="badges">
+            {entry.tags
+              .filter((tag) => tag !== "essential" && tag !== "unreviewed")
+              .map((tag) => (
+                <span class:list={["badge", tag === "filler" && !entry.fillerVerified ? "warn" : "quiet"]}>{tagLabel(tag)}{tag === "filler" && !entry.fillerVerified ? " · unverified" : ""}</span>
+              ))}
+          </div>
+          <div class="links">
+            <a href={`/watch-order/${franchise}/${entry.id}/`}>{entry.unreviewed ? "Why it is unranked" : "Where this fits"}</a>
+            <a href={entry.anilistUrl}>AniList</a>
+            {entry.malUrl && <a href={entry.malUrl}>MyAnimeList</a>}
+          </div>
+        </li>
+      );
+    })
+  }
+</ol>

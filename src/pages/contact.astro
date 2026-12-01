@@ -1,0 +1,21 @@
+---
+import Base from "../layouts/Base.astro";
+import { siteConfig } from "../../site.config";
+
+const title = `Contact — ${siteConfig.titleSuffix}`;
+const description = `Email ${siteConfig.contactEmail} about a watch order correction or a catalog mistake.`;
+const mailto = `mailto:${siteConfig.contactEmail}?subject=${encodeURIComponent("StartAnime")}`;
+---
+
+<Base title={title} description={description} path="/contact/">
+  <p class="eyebrow">Contact</p>
+  <h1>Corrections and questions</h1>
+  <p class="lede">
+    If an episode count, air date, or order note looks wrong, email
+    <a href={mailto}>{siteConfig.contactEmail}</a>.
+    That opens your own mail app. This site does not keep a copy of the message, and it does not ask you to create an account.
+  </p>
+  <p>
+    Include the franchise page and the title you mean. A link to AniList, MyAnimeList, or an official episode page is enough for a catalog correction.
+  </p>
+</Base>
