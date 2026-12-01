@@ -1,0 +1,148 @@
+---
+import type { Franchise } from "../lib/types";
+import { formatRuntime } from "../lib/format";
+import { orderGuides } from "../data/guides";
+import { fillerBlocks } from "../data/filler";
+
+interface Props {
+  franchise: Franchise;
+}
+
+const { franchise } = Astro.props;
+
+function reviewed(view: "essential" | "complete" | "extras") {
+  return franchise.entries.filter((entry) => entry.views.includes(view) && !entry.unreviewed && !entry.tags.includes("filler"));
+}
+
+function proseRuntime(minutes: number): string {
+  if (minutes <= 0) return "an unpublished runtime";
+  const hours = minutes / 60;
+  if (hours < 10) return formatRuntime(minutes) ?? "an unpublished runtime";
+  const rounded = Math.round(hours * 2) / 2;
+  const whole = Math.floor(rounded);
+  if (rounded - whole >= 0.5) return `${whole} and a half hours`;
+  return `${whole} ${whole === 1 ? "hour" : "hours"}`;
+}
+
+function summary(entries: { runtimeMin: number | null; episodes: number | null }[]) {
+  const minutes = entries.reduce((sum, entry) => sum + (entry.runtimeMin || 0), 0);
+  const episodes = entries.reduce((sum, entry) => sum + (entry.episodes || 0), 0);
+  return { count: entries.length, episodes, runtime: proseRuntime(minutes) };
+}
+
+const essential = summary(reviewed("essential"));
+const complete = summary(reviewed("complete"));
+const hasChrono = orderGuides.some((guide) => guide.franchise === franchise.slug);
+const hasFiller = fillerBlocks.some((block) => block.franchise === franchise.slug);
+const copy: Record<string, { first: string; release: string; chrono: string; complete: string; filler: string; use: string }> = {
+  fate: {
+    first: `Essential is the first-time path: ${essential.count} entries, about ${essential.runtime}. Unlimited Blade Works, the three Heaven's Feel films, then Fate/Zero.`,
+    release: `Complete is release order, ${complete.count} reviewed entries, about ${complete.runtime}. It keeps the 2006 series and puts Fate/Zero in the year it aired, then the later adaptations and the wider Fate anime.`,
+    chrono: "In-universe, Zero is the earlier war. That is not the first-time list. Route-first order and release order are set side by side on the chronological page.",
+    complete: "Use Complete when you want the years the shows aired, including spin-offs that are not homework for stay night.",
+    filler: "There is no Fate filler list here. The 2006 series mixes routes. That is a different problem from filler.",
+    use: "For a first viewing, use Essential. Use Complete if you want release order. Starting with Zero is a common choice, and this site does not make it the default."
+  },
+  monogatari: {
+    first: `Essential is ${essential.count} entries, about ${essential.runtime}, ${essential.episodes} episodes. Bakemonogatari, then the three Kizumonogatari films, then the rest in the order the novels reveal them.`,
+    release: "Complete is the same shows and the same length. The films move to after Koyomimonogatari, which is when they were released.",
+    chrono: "A strict in-universe timeline is not on this site. It would open on events the series reveals later. Novel order and broadcast order are the only two lists.",
+    complete: "Complete is the broadcast. It is not a longer list.",
+    filler: "There is no Monogatari filler page. These seasons are not given a community skip list here.",
+    use: "Use Essential for the reveal order. Use Complete for broadcast order. The hours do not change."
+  },
+  toaru: {
+    first: `Essential is ${essential.count} shows, ${essential.episodes} episodes, about ${essential.runtime}. Index, then Index II, then Railgun as blocks.`,
+    release: "Complete is those same shows. Railgun falls between Index and Index II, the way it aired.",
+    chrono: "A calendar would move Railgun earlier and split the Sisters arc. This site does not publish that episode split. The newcomer path and broadcast order are the two lists.",
+    complete: "Complete is for the premiere years. It is not a second set of shows.",
+    filler: "There is no Toaru filler page.",
+    use: "Use Essential if you want one spine, with Index first. Use Complete if you want the years the shows premiered."
+  },
+  naruto: {
+    first: `Essential is two checkboxes: Naruto, 220 episodes, then Shippuden, 500, about ${essential.runtime} together.`,
+    release: "The two series aired in that same order. Release order does not rearrange them.",
+    chrono: "Story order is those two series in full. The films are not inserted after an episode number.",
+    complete: `Complete adds The Last and then Boruto. That is ${complete.count} reviewed entries, about ${complete.runtime}. Boruto is not required to finish Naruto.`,
+    filler: "The filler page is a skip guide inside those totals: 90 of 220, and 203 of 500, from Anime Filler List. It does not replace the checkboxes, and the hours you skip are not added on top.",
+    use: "Use Essential for the story. Open the filler page only if you want that community skip list while you watch. Use Complete if you also want the epilogue film and the sequel."
+  },
+  "one-piece": {
+    first: `The first-time path is the television series from episode 1: ${essential.episodes} episodes in the checkbox, about ${essential.runtime}. It is still airing. That number is how many were already behind the next scheduled episode on 1 December 2026.`,
+    release: "Release order for the television show is the same row. Essential and Complete both use it.",
+    chrono: "There is no separate chronological page. Story order for the series is episode 1 onward. The films are not given a pause episode.",
+    complete: "Complete does not add a second television cut. Unreviewed future projects sit underneath and are not a recommended order.",
+    filler: "The filler page marks 94 episodes through episode 1,168, from Anime Filler List updated 28 June 2026. Episodes 1,169–1,180 are not classified there. The checkbox stays the full run.",
+    use: "Watch the television series. Use the filler page if you want the community skip list. Leave the films off to the side."
+  },
+  "dragon-ball": {
+    first: `Essential is ${essential.count} entries, about ${essential.runtime}: the 1986 series, Kai, The Final Chapters, Daima, Super, then Broly and Super Hero.`,
+    release: "Release order is not the story order. Daima aired in 2024 and sits before Super, which started in 2015, because it is set after the Buu saga and before Super.",
+    chrono: "Story order is Kai against the original Z broadcast. Pick one cut. Do not watch both.",
+    complete: `Complete swaps Kai for the 291-episode Z broadcast and keeps Daima and Super in the same story position. ${complete.count} entries, about ${complete.runtime}.`,
+    filler: "There is no Dragon Ball filler list here. No cited episode-by-episode guide for Z or Kai is on the site, so the checkboxes stay the full runs.",
+    use: "Use Essential for the shorter cut. Use Complete for the original Z broadcast. Do not add the two cuts together."
+  },
+  bleach: {
+    first: `The first-time path is the 2004 series, then the four Thousand-Year Blood War parts. Essential is ${essential.count} entries, ${essential.episodes} episodes, about ${essential.runtime}.`,
+    release: "Release order matches that path. The original series finished before the 2022 season.",
+    chrono: "There is no separate chronological page. There is no second television order to choose.",
+    complete: "Complete is the same television path as Essential. It is not a longer cut.",
+    filler: "The filler page covers the 2004 series only: 163 of 366 episodes, from Anime Filler List. Thousand-Year Blood War is not in that skip count. After episode 366, start the four-part season.",
+    use: "Use the one television path. Use the filler page only to skip the cited filler inside the 366. The films are optional."
+  },
+  jojo: {
+    first: `Essential follows part order from the 2012 season through Stone Ocean, then Steel Ball Run. That is ${essential.count} entries, about ${essential.runtime}. Parts 1 through 6 match the order they were released.`,
+    release: "Complete is the same seasons in the same order. Part order and release order do not diverge for these rows.",
+    chrono: "Story order matches release order through Stone Ocean. Steel Ball Run is a new continuity, and it still sits after Stone Ocean rather than first.",
+    complete: "Complete does not add a second cut of Parts 1 through 6.",
+    filler: "There is no JoJo filler page. The older OVAs and the 2007 film are alternate adaptations on the extras list, not skipped episodes of the 2012 series.",
+    use: "Use the part order. Steel Ball Run was still airing in December 2026, so that row counts episodes already out, not a finished season."
+  }
+};
+
+const block = copy[franchise.slug];
+---
+
+{
+  block && (
+    <section class="compare" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">Which way to watch</h2>
+      <ul class="compare-list">
+        <li>
+          <strong>First time</strong>
+          {block.first}
+        </li>
+        <li>
+          <strong>Release order</strong>
+          {block.release}
+        </li>
+        <li>
+          <strong>Chronological</strong>
+          {block.chrono}
+          {hasChrono && (
+            <>
+              {" "}
+              <a href={`/chronological-order/${franchise.slug}/`}>Open the chronological page</a>.
+            </>
+          )}
+        </li>
+        <li>
+          <strong>Complete</strong>
+          {block.complete}
+        </li>
+        <li>
+          <strong>Filler</strong>
+          {block.filler}
+          {hasFiller && (
+            <>
+              {" "}
+              <a href={`/filler/${franchise.slug}/`}>{franchise.name} filler list</a>.
+            </>
+          )}
+        </li>
+      </ul>
+      <p>{block.use}</p>
+    </section>
+  )
+}

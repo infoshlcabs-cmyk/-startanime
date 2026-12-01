@@ -82,5 +82,23 @@ const breadcrumb = {
     }
   </div>
   <p><a href={`/watch-order/${franchise.slug}/`}>Open the {franchise.name} tracker</a></p>
+  <section class="faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Questions</h2>
+    {guide.faqs.map((item) => (
+      <details>
+        <summary>{item.q}</summary>
+        <p>{item.a}</p>
+      </details>
+    ))}
+  </section>
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: guide.faqs.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a }
+    }))
+  })}></script>
 </Base>

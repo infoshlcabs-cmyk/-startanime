@@ -317,6 +317,23 @@ html.js [data-view-panel].is-on { display: block; }
 }
 .share-note { margin: 0.45rem 0 0; color: var(--muted); font-size: 0.92rem; max-width: 40rem; }
 .share-note input { margin-top: 0.4rem; }
+.compare { margin: 1.6rem 0 0.4rem; }
+.compare-list { list-style: none; padding: 0; margin: 0 0 0.8rem; display: grid; gap: 0.5rem; }
+.compare-list li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.75rem 0.85rem;
+}
+.compare-list strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--lime);
+  font-family: var(--display);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
 .site-footer { border-top: 1px solid var(--line); padding: 1.1rem 0 2rem; color: var(--muted); }
 .site-footer a { color: var(--muted); }
 .backup textarea { min-height: 6.5rem; }

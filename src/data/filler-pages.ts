@@ -36,6 +36,10 @@ export const fillerFaqs = {
     {
       q: "Does this filler list include Boruto?",
       a: "No. Boruto is a separate series. This page covers the 220-episode Naruto series and the 500-episode Shippuden series only."
+    },
+    {
+      q: "Do the filler hours sit on top of the series?",
+      a: "No. The 90 and 203 episodes are inside the 220 and 500. The hour totals are what you skip, not extra runtime added to the checkbox."
     }
   ],
   "one-piece": [
@@ -64,6 +68,10 @@ export const fillerFaqs = {
     {
       q: "Which Bleach stretches are the long filler blocks?",
       a: "The longest filler runs on the Anime Filler List table are 64–108, 168–189, 228–266, and 311–341."
+    },
+    {
+      q: "Is there a filler list for Thousand-Year Blood War?",
+      a: "No. This page is the 2004 series only. After episode 366, the watch order continues with the four Thousand-Year Blood War parts, which are finished."
     }
   ]
 } as const;

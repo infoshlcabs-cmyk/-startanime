@@ -1,3 +1,8 @@
+export interface GuideFaq {
+  q: string;
+  a: string;
+}
+
 export interface BeforeGuide {
   slug: string;
   entryId: string;
@@ -6,6 +11,7 @@ export interface BeforeGuide {
   paragraphs: string[];
   pathIds: string[];
   afterword: string;
+  faqs: GuideFaq[];
 }
 
 export interface OrderGuide {
@@ -17,6 +23,7 @@ export interface OrderGuide {
   leftView: "essential" | "complete";
   rightLabel: string;
   rightView: "essential" | "complete";
+  faqs: GuideFaq[];
 }
 
 export const beforeGuides: BeforeGuide[] = [
@@ -33,7 +40,17 @@ export const beforeGuides: BeforeGuide[] = [
       "Do not watch the 2006 television series as preparation. It mixes routes. It is on the Complete list as its own entry, not as homework for Zero."
     ],
     pathIds: ["fate-ubw-1", "fate-ubw-2", "fate-hf-1", "fate-hf-2", "fate-hf-3"],
-    afterword: "Fate/Zero season 2 is the immediate next cour after season 1. Spin-offs such as Apocrypha, Grand Order, and strange Fake are not preparation for it."
+    afterword: "Fate/Zero season 2 is the immediate next cour after season 1. Spin-offs such as Apocrypha, Grand Order, and strange Fake are not preparation for it.",
+    faqs: [
+      {
+        q: "Can I start with Fate/Zero anyway?",
+        a: "Yes. It aired first and it is a complete war on its own. If you do, the list on this page is what you watch afterwards, not before. Essential still puts Zero after the stay-night routes."
+      },
+      {
+        q: "Does the 2006 series prepare you for Zero?",
+        a: "No. It mixes routes. It is on the Complete list as its own entry, not as homework for Zero."
+      }
+    ]
   },
   {
     slug: "heavens-feel",
@@ -48,7 +65,17 @@ export const beforeGuides: BeforeGuide[] = [
       "The 2010 Unlimited Blade Works movie is an earlier film of a different route. It does not replace the television series as preparation for Heaven's Feel."
     ],
     pathIds: ["fate-ubw-1", "fate-ubw-2"],
-    afterword: "After the three films, Essential continues with Fate/Zero. The films are also listed on the movies page so you can find them, not so you watch them twice."
+    afterword: "After the three films, Essential continues with Fate/Zero. The films are also listed on the movies page so you can find them, not so you watch them twice.",
+    faqs: [
+      {
+        q: "Is Fate/Zero required before Heaven's Feel?",
+        a: "Not on this path. Zero explains the previous war and it spoils discoveries the films still treat as discoveries. Essential places it after spring song."
+      },
+      {
+        q: "Does the 2010 Unlimited Blade Works movie replace the series?",
+        a: "No. The films assume the 2014 television series, both cours. The 2010 movie is an earlier film of a different route."
+      }
+    ]
   },
   {
     slug: "naruto-shippuden",
@@ -63,7 +90,17 @@ export const beforeGuides: BeforeGuide[] = [
       "Boruto and The Last come after Shippuden, not before it. The Last is an epilogue film. Boruto is the next generation and is not required to finish Shippuden."
     ],
     pathIds: ["naruto-tv"],
-    afterword: "After Shippuden, the Complete list offers The Last and then Boruto. Essential stops at Shippuden."
+    afterword: "After Shippuden, the Complete list offers The Last and then Boruto. Essential stops at Shippuden.",
+    faqs: [
+      {
+        q: "How long is the series before Shippuden?",
+        a: "AniList lists the 2002 Naruto series at 220 episodes. That is the whole checkbox, filler included."
+      },
+      {
+        q: "Do the films come before Shippuden?",
+        a: "No. They are side stories. The Last and Boruto come after Shippuden, not before it."
+      }
+    ]
   },
   {
     slug: "boruto",
@@ -78,7 +115,17 @@ export const beforeGuides: BeforeGuide[] = [
       "Boruto: Naruto the Movie covers ground the television series also covers. You do not need the film if you are going to watch the series. Watching both is optional, not a second continuity you have to reconcile on this page."
     ],
     pathIds: ["naruto-tv", "naruto-shippuden", "naruto-last"],
-    afterword: "There is no reviewed Boruto Two Blue Vortex anime to add after episode 293. The Part 2 row is unreviewed until it has a real release."
+    afterword: "There is no reviewed Boruto Two Blue Vortex anime to add after episode 293. The Part 2 row is unreviewed until it has a real release.",
+    faqs: [
+      {
+        q: "Is Boruto on the Essential path?",
+        a: "No. Essential stops at Shippuden. This page is for people who want the sequel."
+      },
+      {
+        q: "Do I need the Boruto movie and the series?",
+        a: "No. The film covers ground the television series also covers. Watching both is optional."
+      }
+    ]
   },
   {
     slug: "bleach-thousand-year-blood-war",
@@ -93,7 +140,17 @@ export const beforeGuides: BeforeGuide[] = [
       "After the first part, stay in air order: The Separation, The Conflict, then The Calamity. The Calamity is the 2026 season. Do not start there."
     ],
     pathIds: ["bleach-tv"],
-    afterword: "Essential and Complete use the same television order for Bleach. There is no separate Kai-style recut to choose."
+    afterword: "Essential and Complete use the same television order for Bleach. There is no separate Kai-style recut to choose.",
+    faqs: [
+      {
+        q: "Are the Bleach films required first?",
+        a: "No. Memories of Nobody, The DiamondDust Rebellion, Fade to Black, and Hell Verse are not preparation for the final arc."
+      },
+      {
+        q: "Is Thousand-Year Blood War a remake?",
+        a: "No. It adapts the manga's final arc after the 366-episode series. Watch the four parts in air order, and do not start with The Calamity."
+      }
+    ]
   },
   {
     slug: "jojo-part-5",
@@ -108,7 +165,17 @@ export const beforeGuides: BeforeGuide[] = [
       "Stone Ocean is Part 6 and comes after Golden Wind. Steel Ball Run is Part 7, a new continuity that started airing in 2026. Neither belongs before Part 5."
     ],
     pathIds: ["jojo-2012", "jojo-sc", "jojo-sc-2", "jojo-diu"],
-    afterword: "Golden Wind's own page has the runtime and the exact neighbors. This page is only the prerequisite path."
+    afterword: "Golden Wind's own page has the runtime and the exact neighbors. This page is only the prerequisite path.",
+    faqs: [
+      {
+        q: "What is the title of Part 5?",
+        a: "JoJo's Bizarre Adventure: Golden Wind, 39 episodes. It is not a spin-off you can start beside Part 1."
+      },
+      {
+        q: "Do the old OVAs replace Parts 1 through 4?",
+        a: "No. The 1993 OVA, the 2000 OVA, and the 2007 Phantom Blood film are older adaptations. They are not this path and they are not a shortcut to Part 5."
+      }
+    ]
   },
   {
     slug: "steel-ball-run",
@@ -123,7 +190,17 @@ export const beforeGuides: BeforeGuide[] = [
       "Do not watch the 1990s OVAs as the preparation. They are alternate adaptations of earlier parts."
     ],
     pathIds: ["jojo-2012", "jojo-sc", "jojo-sc-2", "jojo-diu", "jojo-gw", "jojo-so", "jojo-so-2"],
-    afterword: "After the first stage, watch the 2nd and 3rd stage entry. Its episode count on this site is the number already behind AniList's next slot, not a forecast of a finished season."
+    afterword: "After the first stage, watch the 2nd and 3rd stage entry. Its episode count on this site is the number already behind AniList's next slot, not a forecast of a finished season.",
+    faqs: [
+      {
+        q: "Is Steel Ball Run the same timeline as Jolyne?",
+        a: "No. It is a different continuity. Essential still watches it after Stone Ocean, because that is the adaptation order, not because it is a sequel inside the old timeline."
+      },
+      {
+        q: "Had Steel Ball Run finished by December 2026?",
+        a: "No. The first stage is one finished episode. The next stage was still airing on 1 December 2026. The row counts episodes already behind AniList's next slot, not a finished season."
+      }
+    ]
   },
   {
     slug: "dragon-ball-super",
@@ -138,7 +215,17 @@ export const beforeGuides: BeforeGuide[] = [
       "Dragon Ball GT is not preparation for Super. Super does not follow it. Broly and Super Hero come after the Super television series, not before it."
     ],
     pathIds: ["db-original", "db-kai", "db-kai-final", "db-daima"],
-    afterword: "Dragon Ball Super: Beerus is a newer series that was already airing in late 2026. It is not part of this prerequisite list and it has no Essential rank yet."
+    afterword: "Dragon Ball Super: Beerus is a newer series that was already airing in late 2026. It is not part of this prerequisite list and it has no Essential rank yet.",
+    faqs: [
+      {
+        q: "Is GT required before Super?",
+        a: "No. Super does not follow GT. Broly and Super Hero come after the Super television series, not before it."
+      },
+      {
+        q: "Do I watch Kai and the original Z broadcast?",
+        a: "No. They are two cuts of one story. Essential uses Kai. If you watched the 291-episode broadcast, that is enough."
+      }
+    ]
   },
   {
     slug: "monogatari-off-and-monster-season",
@@ -167,7 +254,17 @@ export const beforeGuides: BeforeGuide[] = [
       "mono-owari-2",
       "mono-zoku"
     ],
-    afterword: "A strict in-universe timeline would move some Off Season stories centuries earlier. This page does not do that. It would spoil the order the series reveals them."
+    afterword: "A strict in-universe timeline would move some Off Season stories centuries earlier. This page does not do that. It would spoil the order the series reveals them.",
+    faqs: [
+      {
+        q: "Does Koyomi Vamp replace the three films?",
+        a: "No. It recuts the trilogy. It is not required before Off & Monster Season, and it is not a substitute for the three Kizumonogatari films."
+      },
+      {
+        q: "Is Karen Ogre part of this prerequisite?",
+        a: "No. It is dated 31 December 2026 and it is not part of the finished path through Zoku Owarimonogatari."
+      }
+    ]
   }
 ];
 
@@ -186,7 +283,17 @@ export const orderGuides: OrderGuide[] = [
     leftLabel: "Essential, route-first",
     leftView: "essential",
     rightLabel: "Complete, release order",
-    rightView: "complete"
+    rightView: "complete",
+    faqs: [
+      {
+        q: "Should a first viewing follow Fate's in-universe order?",
+        a: "No. In-universe, Zero is the earlier war. Essential starts with Unlimited Blade Works so Zero's reveals come after the stay-night routes."
+      },
+      {
+        q: "Is release order the same as Essential?",
+        a: "No. Complete is release order. It starts with the 2006 series and puts Zero in the year it aired."
+      }
+    ]
   },
   {
     franchise: "monogatari",
@@ -202,7 +309,17 @@ export const orderGuides: OrderGuide[] = [
     leftLabel: "Essential, novel order",
     leftView: "essential",
     rightLabel: "Complete, release order",
-    rightView: "complete"
+    rightView: "complete",
+    faqs: [
+      {
+        q: "Why isn't the in-universe timeline listed?",
+        a: "It opens on events the series is written to reveal later, including parts of Off & Monster Season. This page keeps novel order and broadcast order only."
+      },
+      {
+        q: "Do the two Monogatari orders take the same time?",
+        a: "Yes. They are the same shows. Broadcast order moves the Kizumonogatari films later. It does not add episodes."
+      }
+    ]
   },
   {
     franchise: "toaru",
@@ -218,7 +335,17 @@ export const orderGuides: OrderGuide[] = [
     leftLabel: "Essential, newcomer path",
     leftView: "essential",
     rightLabel: "Complete, release order",
-    rightView: "complete"
+    rightView: "complete",
+    faqs: [
+      {
+        q: "Which Index episode should I pause for Railgun?",
+        a: "None is published here. The Sisters overlap is not split episode by episode on this site."
+      },
+      {
+        q: "Which Toaru list is for a first time?",
+        a: "Essential, with Index first. Complete is the order the shows premiered."
+      }
+    ]
   },
   {
     franchise: "dragon-ball",
@@ -234,7 +361,17 @@ export const orderGuides: OrderGuide[] = [
     leftLabel: "Essential, story order with Kai",
     leftView: "essential",
     rightLabel: "Complete, story order with original Z",
-    rightView: "complete"
+    rightView: "complete",
+    faqs: [
+      {
+        q: "Does chronological order mean watching Z and Kai?",
+        a: "No. They are two cuts of one story. Essential uses Kai. Complete uses the original broadcast. Pick one."
+      },
+      {
+        q: "Where does GT sit in this chronology?",
+        a: "It does not. Super does not follow GT, and Daima does not lead into it. GT stays an optional alternate sequel."
+      }
+    ]
   },
   {
     franchise: "jojo",
@@ -250,7 +387,17 @@ export const orderGuides: OrderGuide[] = [
     leftLabel: "Essential and release order",
     leftView: "essential",
     rightLabel: "Complete, same seasons",
-    rightView: "complete"
+    rightView: "complete",
+    faqs: [
+      {
+        q: "Is there a second JoJo chronology?",
+        a: "Not on this page. Parts 1 through 6 match release order. Steel Ball Run is a new continuity, and the watch order still places it after Stone Ocean."
+      },
+      {
+        q: "Can Steel Ball Run go before Phantom Blood?",
+        a: "You can follow the race without the earlier parts. This chronology does not put it first. Essential watches Parts 1 through 6, then Part 7."
+      }
+    ]
   },
   {
     franchise: "naruto",
@@ -266,6 +413,16 @@ export const orderGuides: OrderGuide[] = [
     leftLabel: "Essential, the two series",
     leftView: "essential",
     rightLabel: "Complete, plus the epilogue",
-    rightView: "complete"
+    rightView: "complete",
+    faqs: [
+      {
+        q: "Does chronological order cut the filler?",
+        a: "No. Naruto stays 220 episodes and Shippuden stays 500. The filler ranges are a separate page, inside those totals."
+      },
+      {
+        q: "Where do the movies go in the chronology?",
+        a: "They are not inserted after an episode number. The Last comes after Shippuden on the Complete list only, and it is optional."
+      }
+    ]
   }
 ];

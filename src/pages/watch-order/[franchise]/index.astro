@@ -2,6 +2,7 @@
 import Base from "../../../layouts/Base.astro";
 import EntryList from "../../../components/EntryList.astro";
 import WatchContext from "../../../components/WatchContext.astro";
+import WatchCompare from "../../../components/WatchCompare.astro";
 import catalog from "../../../data/franchises.json";
 import { siteConfig } from "../../../../site.config";
 import { compactHours, updatedLabel } from "../../../lib/format";
@@ -185,6 +186,7 @@ const faq = {
     </section>
   )}
 
+  <WatchCompare franchise={franchise} />
   <section class="faq" aria-labelledby="faq-heading">
     <h2 id="faq-heading">Questions</h2>
     {franchise.faqs.map((item) => (
