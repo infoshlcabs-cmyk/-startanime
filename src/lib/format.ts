@@ -1,3 +1,11 @@
+export function compactHours(min: number | null): string {
+  if (min == null || !Number.isFinite(min) || min <= 0) return "0";
+  const hours = min / 60;
+  if (hours >= 10) return `${Math.round(hours)}H`;
+  const rounded = Math.round(hours * 10) / 10;
+  return `${rounded}H`;
+}
+
 export function formatRuntime(min: number | null): string | null {
   if (min == null || !Number.isFinite(min) || min <= 0) return null;
   const h = Math.floor(min / 60);

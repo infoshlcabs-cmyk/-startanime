@@ -6,6 +6,7 @@ import { titlePages } from "../../../data/title-pages";
 import kept from "../../../../data/kept-pages.json";
 import { beforeGuides, orderGuides } from "../../../data/guides";
 import { formatDate, formatRuntime, formatStatus, updatedLabel } from "../../../lib/format";
+import { artFor } from "../../../lib/art";
 import type { Entry, Franchise } from "../../../lib/types";
 
 export function getStaticPaths() {
@@ -36,6 +37,7 @@ const title = `${copy.h1} — ${siteConfig.titleSuffix}`;
 const canonical = new URL(path, siteConfig.url).href;
 const guide = beforeGuides.find((item) => item.entryId === entry.id);
 const order = orderGuides.find((item) => item.franchise === franchise.slug);
+const art = artFor(entry.anilistId);
 const runtime = formatRuntime(entry.runtimeMin);
 const aired = [formatDate(entry.start), formatDate(entry.end)].filter(Boolean).join(" – ");
 const breadcrumb = {
@@ -61,6 +63,15 @@ const faq = copy.faqs?.length
 ---
 
 <Base title={title} description={copy.description} path={path} franchise={franchise.slug}>
+  {art?.banner && (
+    <section class="page-banner">
+      <img src={art.banner} alt={`${entry.title} banner from AniList`} />
+      <div class="shade"></div>
+    </section>
+  )}
+  {!art?.banner && art?.cover && (
+    <img class="poster" src={art.cover} alt={`${entry.title} cover via AniList`} width="96" height="136" />
+  )}
   <p class="crumbs">
     <a href="/">Home</a> /
     <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /

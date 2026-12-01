@@ -2,7 +2,8 @@
 import Base from "../layouts/Base.astro";
 import { siteConfig } from "../../site.config";
 import catalog from "../data/franchises.json";
-import { formatRuntime, updatedLabel } from "../lib/format";
+import { compactHours, formatRuntime, updatedLabel } from "../lib/format";
+import { artFor, franchiseArt } from "../lib/art";
 
 const franchises = catalog.franchises;
 const continueData = franchises.map((franchise) => ({
@@ -22,6 +23,17 @@ const searchData = franchises.flatMap((franchise) =>
     slug: franchise.slug
   }))
 );
+const statCatalog = franchises.flatMap((franchise) =>
+  franchise.entries.map((entry) => ({
+    id: entry.id,
+    minutes: entry.runtimeMin || 0,
+    essential: entry.views.includes("essential") && !entry.unreviewed
+  }))
+);
+const totalTitles = statCatalog.length;
+const essentialTitles = statCatalog.filter((item) => item.essential).length;
+const totalMinutes = statCatalog.reduce((sum, item) => sum + item.minutes, 0);
+const hero = artFor(21);
 const title = `${siteConfig.name} — Watch orders for long anime`;
 const website = {
   "@context": "https://schema.org",
@@ -40,11 +52,23 @@ const organization = {
 ---
 
 <Base title={title} description={siteConfig.description} path="/">
-  <p class="eyebrow">Independent watch-order tracker</p>
-  <h1>Watch orders for eight long anime</h1>
-  <p class="lede">
-    Fate starts with Unlimited Blade Works. Monogatari starts with Bakemonogatari. Naruto is the 2002 series, then Shippuden. One Piece is the television show from episode 1. Dragon Ball takes Kai or the original Z, not both. Bleach, JoJo, and Toaru are on the cards. Tick what you have seen. It stays in this browser.
-  </p>
+  <section class="hero">
+    {hero?.banner && <img src={hero.banner} alt="One Piece banner from AniList" />}
+    <div class="shade"></div>
+    <div class="wrap">
+      <p class="eyebrow">Independent watch-order tracker</p>
+      <h1>Watch orders for eight long anime</h1>
+      <p class="lede">Fate starts with Unlimited Blade Works. Monogatari starts with Bakemonogatari. Naruto is the 2002 series, then Shippuden. One Piece is the television show from episode 1. Dragon Ball takes Kai or the original Z, not both. Bleach, JoJo, and Toaru are on the cards. Tick what you have seen. It stays in this browser.</p>
+      <p class="credit">Hero art: AniList banner for One Piece.</p>
+    </div>
+  </section>
+  <section class="statbar" data-statbar="home" aria-label="Progress across every franchise">
+    <p><b data-stat="total">{totalTitles}</b><span>Total</span></p>
+    <p><b data-stat="watched">0</b><span>Watched</span></p>
+    <p><b data-stat="remaining">{totalTitles}</b><span>Remaining</span></p>
+    <p><b data-stat="essential">{essentialTitles}</b><span>Essential left</span></p>
+    <p><b data-stat="hours">{compactHours(totalMinutes)}</b><span>Hours left</span></p>
+  </section>
   <p class="updated">Catalog checked {updatedLabel(catalog.generatedAt)}.</p>
   <form class="search" role="search">
     <label for="q">Search franchises and titles</label>
@@ -64,18 +88,19 @@ const organization = {
         franchises.map((franchise) => {
           const essential = franchise.entries.filter((entry) => entry.views.includes("essential"));
           const minutes = essential.reduce((sum, entry) => sum + (entry.runtimeMin || 0), 0);
-          const unknown = essential.some((entry) => entry.runtimeMin == null);
+          const art = franchiseArt(franchise.entries);
+          const poster = artFor(essential[0]?.anilistId)?.cover;
           return (
             <li>
-              <a class="card" data-franchise-card data-name={franchise.name} href={`/watch-order/${franchise.slug}/`}>
-                <p class="kicker">{essential.length} essential {essential.length === 1 ? "entry" : "entries"}</p>
-                <h3>{franchise.name}</h3>
-                <p>{franchise.dek}</p>
-                <p class="meta">
-                  {minutes > 0 ? `Essential runtime about ${formatRuntime(minutes)}` : "Runtime incomplete"}
-                  {unknown ? " · some entries have no published runtime" : ""}
-                  {franchise.entries.some((entry) => entry.unreviewed) ? " · new titles waiting on an order review" : ""}
-                </p>
+              <a class="card" data-franchise-card data-name={franchise.name} href={`/watch-order/${franchise.slug}/`} style={art?.banner ? `background-image:url(${art.banner})` : undefined}>
+                <span class="shade"></span>
+                {poster && <img class="poster" src={poster} alt={`${franchise.name} cover via AniList`} width="72" height="104" />}
+                <span class="card-copy">
+                  <p class="kicker">{essential.length} essential {essential.length === 1 ? "entry" : "entries"}</p>
+                  <h3>{franchise.name}</h3>
+                  <p>{franchise.dek}</p>
+                  <p class="meta">{minutes > 0 ? `Essential runtime about ${formatRuntime(minutes)}` : "Runtime incomplete"}</p>
+                </span>
               </a>
             </li>
           );
@@ -96,5 +121,6 @@ const organization = {
   <script type="application/ld+json" set:html={JSON.stringify(website)}></script>
   <script type="application/ld+json" set:html={JSON.stringify(organization)}></script>
   <script type="application/json" id="continue-data" set:html={JSON.stringify(continueData)}></script>
+  <script type="application/json" id="stat-catalog" set:html={JSON.stringify(statCatalog)}></script>
   <script type="application/json" id="search-data" set:html={JSON.stringify(searchData)}></script>
 </Base>

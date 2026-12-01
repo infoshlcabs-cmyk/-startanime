@@ -5,6 +5,7 @@ import runsFile from "../../data/filler-runs.json";
 import { fillerFaqs, fillerPages } from "../../data/filler-pages";
 import { formatRuntime, updatedLabel } from "../../lib/format";
 import { franchiseBySlug } from "../../lib/catalog";
+import { franchiseArt } from "../../lib/art";
 
 export function getStaticPaths() {
   return (Object.keys(fillerPages) as (keyof typeof fillerPages)[]).map((slug) => {
@@ -16,6 +17,7 @@ export function getStaticPaths() {
 }
 
 const { franchise, series, guide, faqs } = Astro.props;
+const banner = franchiseArt(franchise.entries)?.banner;
 const path = `/filler/${franchise.slug}/`;
 const title = `${guide.h1} — ${siteConfig.titleSuffix}`;
 
@@ -53,6 +55,12 @@ const faqLd = {
 ---
 
 <Base title={title} description={guide.description} path={path} franchise={franchise.slug}>
+  {banner && (
+    <section class="page-banner">
+      <img src={banner} alt={`${franchise.name} banner from AniList`} />
+      <div class="shade"></div>
+    </section>
+  )}
   <p class="crumbs">
     <a href="/">Home</a> /
     <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /

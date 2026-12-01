@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import { siteConfig } from "../../../site.config";
 import { orderGuides } from "../../data/guides";
 import { entryPath, franchiseBySlug, placedEntries } from "../../lib/catalog";
+import { franchiseArt } from "../../lib/art";
 import { updatedLabel } from "../../lib/format";
 import type { Entry } from "../../lib/types";
 
@@ -15,6 +16,7 @@ export function getStaticPaths() {
 }
 
 const { guide, franchise } = Astro.props;
+const banner = franchiseArt(franchise.entries)?.banner;
 const left = placedEntries(franchise, guide.leftView);
 const right = placedEntries(franchise, guide.rightView);
 const same =
@@ -34,6 +36,12 @@ const breadcrumb = {
 ---
 
 <Base title={title} description={guide.description} path={path} franchise={franchise.slug}>
+  {banner && (
+    <section class="page-banner">
+      <img src={banner} alt={`${franchise.name} banner from AniList`} />
+      <div class="shade"></div>
+    </section>
+  )}
   <p class="crumbs">
     <a href="/">Home</a> /
     <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /

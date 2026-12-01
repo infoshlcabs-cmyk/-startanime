@@ -1,0 +1,605 @@
+{
+  "source": "AniList coverImage.large and bannerImage, saved locally on 1 December 2026.",
+  "art": {
+    "20": {
+      "color": "#e47850",
+      "cover": "/art/covers/20.jpg",
+      "banner": "/art/banners/20.jpg"
+    },
+    "21": {
+      "color": "#e49335",
+      "cover": "/art/covers/21.jpg",
+      "banner": "/art/banners/21.jpg"
+    },
+    "223": {
+      "color": "#e48635",
+      "cover": "/art/covers/223.jpg",
+      "banner": "/art/banners/223.jpg"
+    },
+    "225": {
+      "color": "#e4ae50",
+      "cover": "/art/covers/225.jpg",
+      "banner": "/art/banners/225.jpg"
+    },
+    "269": {
+      "color": "#f1a150",
+      "cover": "/art/covers/269.jpg",
+      "banner": "/art/banners/269.jpg"
+    },
+    "356": {
+      "color": "#ff5d43",
+      "cover": "/art/covers/356.jpg",
+      "banner": "/art/banners/356.jpg"
+    },
+    "665": {
+      "color": "#a1351a",
+      "cover": "/art/covers/665.jpg",
+      "banner": "/art/banners/665.jpg"
+    },
+    "666": {
+      "color": "#e4d635",
+      "cover": "/art/covers/666.jpg",
+      "banner": "/art/banners/666.jpg"
+    },
+    "813": {
+      "color": "#e49343",
+      "cover": "/art/covers/813.jpg",
+      "banner": "/art/banners/813.jpg"
+    },
+    "936": {
+      "color": "#f18643",
+      "cover": "/art/covers/936.jpg",
+      "banner": "/art/banners/936.jpg"
+    },
+    "987": {
+      "color": "#f1c943",
+      "cover": "/art/covers/987.jpg",
+      "banner": "/art/banners/987.jpg"
+    },
+    "1686": {
+      "color": "#ffa143",
+      "cover": "/art/covers/1686.jpg",
+      "banner": "/art/banners/1686.jpg"
+    },
+    "1735": {
+      "color": "#e4865d",
+      "cover": "/art/covers/1735.jpg",
+      "banner": "/art/banners/1735.jpg"
+    },
+    "2144": {
+      "color": "#e48650",
+      "cover": "/art/covers/2144.jpg",
+      "banner": "/art/banners/2144.jpg"
+    },
+    "2472": {
+      "color": "#f1e450",
+      "cover": "/art/covers/2472.jpg",
+      "banner": "/art/banners/2472.jpg"
+    },
+    "2889": {
+      "color": "#f1a150",
+      "cover": "/art/covers/2889.jpg",
+      "banner": null
+    },
+    "3603": {
+      "color": "#e4ae35",
+      "cover": "/art/covers/3603.jpg",
+      "banner": "/art/banners/3603.jpg"
+    },
+    "4155": {
+      "color": "#e4ae50",
+      "cover": "/art/covers/4155.jpg",
+      "banner": "/art/banners/4155.jpg"
+    },
+    "4437": {
+      "color": "#f1935d",
+      "cover": "/art/covers/4437.jpg",
+      "banner": "/art/banners/4437.jpg"
+    },
+    "4654": {
+      "color": "#f15028",
+      "cover": "/art/covers/4654.jpg",
+      "banner": "/art/banners/4654.jpg"
+    },
+    "4835": {
+      "color": "#e49335",
+      "cover": "/art/covers/4835.jpg",
+      "banner": "/art/banners/4835.jpg"
+    },
+    "5081": {
+      "color": "#4393e4",
+      "cover": "/art/covers/5081.jpg",
+      "banner": "/art/banners/5081.jpg"
+    },
+    "6033": {
+      "color": "#f1e45d",
+      "cover": "/art/covers/6033.jpg",
+      "banner": "/art/banners/6033.jpg"
+    },
+    "6213": {
+      "color": "#e46b50",
+      "cover": "/art/covers/6213.jpg",
+      "banner": "/art/banners/6213.jpg"
+    },
+    "6325": {
+      "color": "#f1a15d",
+      "cover": "/art/covers/6325.jpg",
+      "banner": "/art/banners/6325.jpg"
+    },
+    "6922": {
+      "color": "#e47835",
+      "cover": "/art/covers/6922.jpg",
+      "banner": "/art/banners/6922.jpg"
+    },
+    "8246": {
+      "color": "#d6936b",
+      "cover": "/art/covers/8246.jpg",
+      "banner": "/art/banners/8246.jpg"
+    },
+    "8247": {
+      "color": "#f1a150",
+      "cover": "/art/covers/8247.jpg",
+      "banner": "/art/banners/8247.jpg"
+    },
+    "8937": {
+      "color": "#e4bb5d",
+      "cover": "/art/covers/8937.jpg",
+      "banner": "/art/banners/8937.jpg"
+    },
+    "9047": {
+      "color": "#866b1a",
+      "cover": "/art/covers/9047.jpg",
+      "banner": null
+    },
+    "9260": {
+      "color": "#e4a128",
+      "cover": "/art/covers/9260.jpg",
+      "banner": "/art/banners/9260.jpg"
+    },
+    "10012": {
+      "color": "#f1c943",
+      "cover": "/art/covers/10012.jpg",
+      "banner": "/art/banners/10012.jpg"
+    },
+    "10087": {
+      "color": "#e4d65d",
+      "cover": "/art/covers/10087.jpg",
+      "banner": "/art/banners/10087.jpg"
+    },
+    "10589": {
+      "color": "#e45d6b",
+      "cover": "/art/covers/10589.jpg",
+      "banner": "/art/banners/10589.jpg"
+    },
+    "11597": {
+      "color": "#e4ae5d",
+      "cover": "/art/covers/11597.jpg",
+      "banner": "/art/banners/11597.jpg"
+    },
+    "11741": {
+      "color": "#e4781a",
+      "cover": "/art/covers/11741.jpg",
+      "banner": "/art/banners/11741.jpg"
+    },
+    "11743": {
+      "color": "#5093f1",
+      "cover": "/art/covers/11743.jpg",
+      "banner": "/art/banners/11743.jpg"
+    },
+    "12859": {
+      "color": "#f1ae5d",
+      "cover": "/art/covers/12859.jpg",
+      "banner": "/art/banners/12859.jpg"
+    },
+    "13667": {
+      "color": "#e48650",
+      "cover": "/art/covers/13667.jpg",
+      "banner": "/art/banners/13667.jpg"
+    },
+    "14719": {
+      "color": "#e49343",
+      "cover": "/art/covers/14719.jpg",
+      "banner": "/art/banners/14719.jpg"
+    },
+    "14829": {
+      "color": "#e4bb43",
+      "cover": "/art/covers/14829.jpg",
+      "banner": "/art/banners/14829.jpg"
+    },
+    "14837": {
+      "color": "#d6931a",
+      "cover": "/art/covers/14837.jpg",
+      "banner": "/art/banners/14837.jpg"
+    },
+    "15689": {
+      "color": "#935de4",
+      "cover": "/art/covers/15689.jpg",
+      "banner": "/art/banners/15689.jpg"
+    },
+    "16049": {
+      "color": "#5dc9e4",
+      "cover": "/art/covers/16049.jpg",
+      "banner": "/art/banners/16049.jpg"
+    },
+    "16870": {
+      "color": "#e45d6b",
+      "cover": "/art/covers/16870.jpg",
+      "banner": "/art/banners/16870.jpg"
+    },
+    "17074": {
+      "color": "#43a1e4",
+      "cover": "/art/covers/17074.jpg",
+      "banner": "/art/banners/17074.jpg"
+    },
+    "19603": {
+      "color": "#e4a135",
+      "cover": "/art/covers/19603.jpg",
+      "banner": "/art/banners/19603.jpg"
+    },
+    "20467": {
+      "color": "#a150f1",
+      "cover": "/art/covers/20467.jpg",
+      "banner": "/art/banners/20467.jpg"
+    },
+    "20474": {
+      "color": null,
+      "cover": "/art/covers/20474.jpg",
+      "banner": "/art/banners/20474.jpg"
+    },
+    "20593": {
+      "color": "#e4865d",
+      "cover": "/art/covers/20593.jpg",
+      "banner": "/art/banners/20593.jpg"
+    },
+    "20635": {
+      "color": "#f1bb28",
+      "cover": "/art/covers/20635.jpg",
+      "banner": "/art/banners/20635.jpg"
+    },
+    "20778": {
+      "color": "#e4a128",
+      "cover": "/art/covers/20778.jpg",
+      "banner": "/art/banners/20778.jpg"
+    },
+    "20791": {
+      "color": "#e44350",
+      "cover": "/art/covers/20791.jpg",
+      "banner": "/art/banners/20791.jpg"
+    },
+    "20792": {
+      "color": "#d66b1a",
+      "cover": "/art/covers/20792.jpg",
+      "banner": "/art/banners/20792.jpg"
+    },
+    "20799": {
+      "color": "#6b281a",
+      "cover": "/art/covers/20799.jpg",
+      "banner": "/art/banners/20799.jpg"
+    },
+    "20845": {
+      "color": "#43a1e4",
+      "cover": "/art/covers/20845.jpg",
+      "banner": "/art/banners/20845.jpg"
+    },
+    "20918": {
+      "color": "#e4ae5d",
+      "cover": "/art/covers/20918.jpg",
+      "banner": "/art/banners/20918.jpg"
+    },
+    "21175": {
+      "color": "#e48628",
+      "cover": "/art/covers/21175.jpg",
+      "banner": "/art/banners/21175.jpg"
+    },
+    "21220": {
+      "color": "#e46b50",
+      "cover": "/art/covers/21220.jpg",
+      "banner": "/art/banners/21220.jpg"
+    },
+    "21262": {
+      "color": "#1aa16b",
+      "cover": "/art/covers/21262.jpg",
+      "banner": "/art/banners/21262.jpg"
+    },
+    "21318": {
+      "color": "#e4865d",
+      "cover": "/art/covers/21318.jpg",
+      "banner": "/art/banners/21318.jpg"
+    },
+    "21335": {
+      "color": "#f1bb35",
+      "cover": "/art/covers/21335.jpg",
+      "banner": "/art/banners/21335.jpg"
+    },
+    "21379": {
+      "color": "#a1aee4",
+      "cover": "/art/covers/21379.jpg",
+      "banner": "/art/banners/21379.jpg"
+    },
+    "21399": {
+      "color": "#28aee4",
+      "cover": "/art/covers/21399.jpg",
+      "banner": "/art/banners/21399.jpg"
+    },
+    "21400": {
+      "color": "#e4d628",
+      "cover": "/art/covers/21400.jpg",
+      "banner": "/art/banners/21400.jpg"
+    },
+    "21450": {
+      "color": "#c9a150",
+      "cover": "/art/covers/21450.jpg",
+      "banner": "/art/banners/21450.jpg"
+    },
+    "21520": {
+      "color": "#d67886",
+      "cover": "/art/covers/21520.jpg",
+      "banner": "/art/banners/21520.jpg"
+    },
+    "21717": {
+      "color": "#1a78ff",
+      "cover": "/art/covers/21717.jpg",
+      "banner": "/art/banners/21717.jpg"
+    },
+    "21718": {
+      "color": "#f15093",
+      "cover": "/art/covers/21718.jpg",
+      "banner": "/art/banners/21718.jpg"
+    },
+    "21719": {
+      "color": "#e435c9",
+      "cover": "/art/covers/21719.jpg",
+      "banner": "/art/banners/21719.jpg"
+    },
+    "21745": {
+      "color": "#5dbbe4",
+      "cover": "/art/covers/21745.jpg",
+      "banner": "/art/banners/21745.jpg"
+    },
+    "97757": {
+      "color": "#5dbbe4",
+      "cover": "/art/covers/97757.jpg",
+      "banner": "/art/banners/97757.jpg"
+    },
+    "97815": {
+      "color": "#43bbf1",
+      "cover": "/art/covers/97815.jpg",
+      "banner": "/art/banners/97815.jpg"
+    },
+    "97938": {
+      "color": "#00c9ff",
+      "cover": "/art/covers/97938.jpg",
+      "banner": "/art/banners/97938.jpg"
+    },
+    "98035": {
+      "color": "#784328",
+      "cover": "/art/covers/98035.jpg",
+      "banner": "/art/banners/98035.jpg"
+    },
+    "100185": {
+      "color": "#28a1e4",
+      "cover": "/art/covers/100185.jpg",
+      "banner": "/art/banners/100185.jpg"
+    },
+    "100815": {
+      "color": "#a16b28",
+      "cover": "/art/covers/100815.jpg",
+      "banner": "/art/banners/100815.jpg"
+    },
+    "100855": {
+      "color": "#e4935d",
+      "cover": "/art/covers/100855.jpg",
+      "banner": "/art/banners/100855.jpg"
+    },
+    "101302": {
+      "color": "#e4e450",
+      "cover": "/art/covers/101302.jpg",
+      "banner": "/art/banners/101302.jpg"
+    },
+    "102883": {
+      "color": "#fff1bb",
+      "cover": "/art/covers/102883.jpg",
+      "banner": "/art/banners/102883.jpg"
+    },
+    "103275": {
+      "color": "#5d78e4",
+      "cover": "/art/covers/103275.jpg",
+      "banner": "/art/banners/103275.jpg"
+    },
+    "103276": {
+      "color": "#1a6bc9",
+      "cover": "/art/covers/103276.jpg",
+      "banner": "/art/banners/103276.jpg"
+    },
+    "103277": {
+      "color": "#1aaed6",
+      "cover": "/art/covers/103277.jpg",
+      "banner": "/art/banners/103277.jpg"
+    },
+    "104462": {
+      "color": "#f17828",
+      "cover": "/art/covers/104462.jpg",
+      "banner": "/art/banners/104462.jpg"
+    },
+    "104463": {
+      "color": "#f1a143",
+      "cover": "/art/covers/104463.jpg",
+      "banner": "/art/banners/104463.jpg"
+    },
+    "105143": {
+      "color": "#e4e450",
+      "cover": "/art/covers/105143.jpg",
+      "banner": "/art/banners/105143.jpg"
+    },
+    "106862": {
+      "color": "#e4d6ae",
+      "cover": "/art/covers/106862.jpg",
+      "banner": "/art/banners/106862.jpg"
+    },
+    "106918": {
+      "color": "#f1bb35",
+      "cover": "/art/covers/106918.jpg",
+      "banner": "/art/banners/106918.jpg"
+    },
+    "116674": {
+      "color": "#e45043",
+      "cover": "/art/covers/116674.jpg",
+      "banner": "/art/banners/116674.jpg"
+    },
+    "116756": {
+      "color": "#e49335",
+      "cover": "/art/covers/116756.jpg",
+      "banner": "/art/banners/116756.jpg"
+    },
+    "118743": {
+      "color": "#bb5d35",
+      "cover": "/art/covers/118743.jpg",
+      "banner": "/art/banners/118743.jpg"
+    },
+    "131942": {
+      "color": "#288678",
+      "cover": "/art/covers/131942.jpg",
+      "banner": "/art/banners/131942.jpg"
+    },
+    "133898": {
+      "color": "#e4ae0d",
+      "cover": "/art/covers/133898.jpg",
+      "banner": "/art/banners/133898.jpg"
+    },
+    "136344": {
+      "color": "#35aeff",
+      "cover": "/art/covers/136344.jpg",
+      "banner": "/art/banners/136344.jpg"
+    },
+    "138511": {
+      "color": "#5d6be4",
+      "cover": "/art/covers/138511.jpg",
+      "banner": null
+    },
+    "141902": {
+      "color": "#f1c950",
+      "cover": "/art/covers/141902.jpg",
+      "banner": "/art/banners/141902.jpg"
+    },
+    "146722": {
+      "color": "#1ad643",
+      "cover": "/art/covers/146722.jpg",
+      "banner": "/art/banners/146722.jpg"
+    },
+    "154966": {
+      "color": "#50c9f1",
+      "cover": "/art/covers/154966.jpg",
+      "banner": "/art/banners/154966.jpg"
+    },
+    "159322": {
+      "color": "#4386e4",
+      "cover": "/art/covers/159322.jpg",
+      "banner": "/art/banners/159322.jpg"
+    },
+    "162561": {
+      "color": "#43bbe4",
+      "cover": "/art/covers/162561.jpg",
+      "banner": null
+    },
+    "165523": {
+      "color": "#50aee4",
+      "cover": "/art/covers/165523.jpg",
+      "banner": null
+    },
+    "166617": {
+      "color": "#1a0df1",
+      "cover": "/art/covers/166617.jpg",
+      "banner": "/art/banners/166617.jpg"
+    },
+    "169755": {
+      "color": null,
+      "cover": "/art/covers/169755.jpg",
+      "banner": "/art/banners/169755.jpg"
+    },
+    "170083": {
+      "color": "#e45d43",
+      "cover": "/art/covers/170083.jpg",
+      "banner": "/art/banners/170083.jpg"
+    },
+    "171630": {
+      "color": "#28aef1",
+      "cover": "/art/covers/171630.jpg",
+      "banner": null
+    },
+    "173533": {
+      "color": "#f17843",
+      "cover": "/art/covers/173533.jpg",
+      "banner": "/art/banners/173533.jpg"
+    },
+    "180332": {
+      "color": "#c98650",
+      "cover": "/art/covers/180332.jpg",
+      "banner": "/art/banners/180332.jpg"
+    },
+    "181970": {
+      "color": null,
+      "cover": "/art/covers/181970.jpg",
+      "banner": "/art/banners/181970.jpg"
+    },
+    "185874": {
+      "color": null,
+      "cover": "/art/covers/185874.jpg",
+      "banner": "/art/banners/185874.jpg"
+    },
+    "186742": {
+      "color": "#35f1a1",
+      "cover": "/art/covers/186742.jpg",
+      "banner": "/art/banners/186742.jpg"
+    },
+    "186743": {
+      "color": "#e45d28",
+      "cover": "/art/covers/186743.jpg",
+      "banner": null
+    },
+    "190327": {
+      "color": "#5dbbf1",
+      "cover": "/art/covers/190327.jpg",
+      "banner": "/art/banners/190327.jpg"
+    },
+    "195448": {
+      "color": "#d61a35",
+      "cover": "/art/covers/195448.jpg",
+      "banner": null
+    },
+    "197178": {
+      "color": "#e45d86",
+      "cover": "/art/covers/197178.jpg",
+      "banner": "/art/banners/197178.jpg"
+    },
+    "206812": {
+      "color": "#f1a135",
+      "cover": "/art/covers/206812.jpg",
+      "banner": null
+    },
+    "206814": {
+      "color": "#e48643",
+      "cover": "/art/covers/206814.jpg",
+      "banner": "/art/banners/206814.jpg"
+    },
+    "209984": {
+      "color": null,
+      "cover": "/art/covers/209984.jpg",
+      "banner": "/art/banners/209984.jpg"
+    },
+    "210482": {
+      "color": "#f1ae50",
+      "cover": "/art/covers/210482.jpg",
+      "banner": "/art/banners/210482.jpg"
+    },
+    "215855": {
+      "color": null,
+      "cover": "/art/covers/215855.jpg",
+      "banner": null
+    },
+    "215856": {
+      "color": null,
+      "cover": "/art/covers/215856.jpg",
+      "banner": null
+    }
+  }
+}

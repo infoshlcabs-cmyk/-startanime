@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import { siteConfig } from "../../../site.config";
 import { beforeGuides } from "../../data/guides";
 import { entryById, entryPath } from "../../lib/catalog";
+import { artFor } from "../../lib/art";
 import { updatedLabel } from "../../lib/format";
 
 export function getStaticPaths() {
@@ -19,6 +20,7 @@ export function getStaticPaths() {
 }
 
 const { guide, target, steps } = Astro.props;
+const art = artFor(target.entry.anilistId);
 const path = `/what-to-watch-before/${guide.slug}/`;
 const title = `${guide.title} — ${siteConfig.titleSuffix}`;
 const canonical = new URL(path, siteConfig.url).href;
@@ -34,6 +36,12 @@ const breadcrumb = {
 ---
 
 <Base title={title} description={guide.description} path={path}>
+  {art?.banner && (
+    <section class="page-banner">
+      <img src={art.banner} alt={`${target.entry.title} banner from AniList`} />
+      <div class="shade"></div>
+    </section>
+  )}
   <p class="crumbs">
     <a href="/">Home</a> /
     <a href={`/watch-order/${target.franchise.slug}/`}>{target.franchise.name}</a> /

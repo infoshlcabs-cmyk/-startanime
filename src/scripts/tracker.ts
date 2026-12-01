@@ -77,7 +77,51 @@ function rowsFor(view: string): HTMLElement[] {
   );
 }
 
+function compactHours(minutes: number): string {
+  if (!minutes || minutes <= 0) return "0";
+  const hours = minutes / 60;
+  if (hours >= 10) return `${Math.round(hours)}H`;
+  return `${Math.round(hours * 10) / 10}H`;
+}
+
+function setStat(bar: HTMLElement, name: string, value: string) {
+  const el = bar.querySelector<HTMLElement>(`[data-stat="${name}"]`);
+  if (el) el.textContent = value;
+}
+
+function updateHomeStats(store: Store) {
+  const bar = document.querySelector<HTMLElement>('[data-statbar="home"]');
+  const dataEl = document.querySelector("#stat-catalog");
+  if (!bar || !dataEl?.textContent) return;
+  const items = JSON.parse(dataEl.textContent) as { id: string; minutes: number; essential: boolean }[];
+  const remaining = items.filter((item) => !store.checked[item.id]);
+  setStat(bar, "total", String(items.length));
+  setStat(bar, "watched", String(items.length - remaining.length));
+  setStat(bar, "remaining", String(remaining.length));
+  setStat(bar, "essential", String(remaining.filter((item) => item.essential).length));
+  setStat(bar, "hours", compactHours(remaining.reduce((sum, item) => sum + (item.minutes || 0), 0)));
+}
+
+function updateViewStats(store: Store) {
+  const bar = document.querySelector<HTMLElement>('[data-statbar="view"]');
+  if (!bar) return;
+  const view = activeView();
+  const rows = rowsFor(view);
+  const done = rows.filter((row) => store.checked[row.dataset.id || ""]).length;
+  const essentialLeft = rowsFor("essential").filter((row) => !store.checked[row.dataset.id || ""]).length;
+  const minutes = rows
+    .filter((row) => !store.checked[row.dataset.id || ""])
+    .reduce((sum, row) => sum + (num(row, "minutes") || 0), 0);
+  setStat(bar, "total", String(rows.length));
+  setStat(bar, "watched", String(done));
+  setStat(bar, "remaining", String(rows.length - done));
+  setStat(bar, "essential", String(essentialLeft));
+  setStat(bar, "hours", compactHours(minutes));
+}
+
 function updateProgress(store: Store) {
+  updateHomeStats(store);
+  updateViewStats(store);
   const view = activeView();
   const rows = rowsFor(view);
   const bar = document.querySelector<HTMLElement>("[data-progress]");

@@ -4,12 +4,13 @@ import EntryList from "../../../components/EntryList.astro";
 import WatchContext from "../../../components/WatchContext.astro";
 import catalog from "../../../data/franchises.json";
 import { siteConfig } from "../../../../site.config";
-import { updatedLabel } from "../../../lib/format";
+import { compactHours, updatedLabel } from "../../../lib/format";
 import type { Entry } from "../../../lib/types";
 import { orderGuides } from "../../../data/guides";
 import { beforeGuides } from "../../../data/guides";
 import { entryById } from "../../../lib/catalog";
 import { fillerBlocks } from "../../../data/filler";
+import { franchiseArt } from "../../../lib/art";
 
 export function getStaticPaths() {
   return catalog.franchises.map((franchise) => ({
@@ -31,6 +32,8 @@ const complete = ordered(franchise.entries, "complete").filter((entry) => !entry
 const extras = ordered(franchise.entries, "extras");
 const unreviewed = franchise.entries.filter((entry) => entry.unreviewed);
 const prerequisites = beforeGuides.filter((guide) => entryById(guide.entryId)?.franchise.slug === franchise.slug);
+const art = franchiseArt(franchise.entries);
+const viewMinutes = essential.reduce((sum, entry) => sum + (entry.runtimeMin || 0), 0);
 const title = `${franchise.seoTitle} — ${siteConfig.titleSuffix}`;
 const path = `/watch-order/${franchise.slug}/`;
 const canonical = new URL(path, siteConfig.url).href;
@@ -68,11 +71,33 @@ const faq = {
 ---
 
 <Base title={title} description={franchise.description} path={path} franchise={franchise.slug}>
-  <p class="crumbs"><a href="/">Home</a> / {franchise.name} watch order</p>
-  <p class="eyebrow">Watch order</p>
-  <h1>{franchise.seoTitle}</h1>
+  {art?.banner && (
+    <section class="page-banner">
+      <img src={art.banner} alt={`${franchise.name} banner from AniList`} />
+      <div class="shade"></div>
+      <div class="wrap">
+        <p class="crumbs"><a href="/">Home</a> / {franchise.name} watch order</p>
+        <p class="eyebrow">Watch order</p>
+        <h1>{franchise.seoTitle}</h1>
+      </div>
+    </section>
+  )}
+  {!art?.banner && (
+    <>
+      <p class="crumbs"><a href="/">Home</a> / {franchise.name} watch order</p>
+      <p class="eyebrow">Watch order</p>
+      <h1>{franchise.seoTitle}</h1>
+    </>
+  )}
   <p class="dek">{franchise.dek}</p>
   <WatchContext franchise={franchise} part="lead" />
+  <section class="statbar" data-statbar="view" aria-label="Progress in the open view">
+    <p><b data-stat="total">{essential.length}</b><span>Total</span></p>
+    <p><b data-stat="watched">0</b><span>Watched</span></p>
+    <p><b data-stat="remaining">{essential.length}</b><span>Remaining</span></p>
+    <p><b data-stat="essential">{essential.length}</b><span>Essential left</span></p>
+    <p><b data-stat="hours">{compactHours(viewMinutes)}</b><span>Hours left</span></p>
+  </section>
   <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
   {orderGuides.some((guide) => guide.franchise === franchise.slug) && (
     <p><a href={`/chronological-order/${franchise.slug}/`}>{franchise.name} chronological order for 2026</a></p>
@@ -83,9 +108,6 @@ const faq = {
   {!orderGuides.some((guide) => guide.franchise === franchise.slug) && (
     <p>Release order and the television story order match closely enough that this franchise does not have a separate chronological page.</p>
   )}
-  <div class="prose">
-    {franchise.explainer.map((paragraph) => <p>{paragraph}</p>)}
-  </div>
   <div class="views" role="group" aria-label="Watch order views">
     <button type="button" data-view="essential" aria-pressed="true">Essential</button>
     <button type="button" data-view="complete" aria-pressed="false">Complete</button>
@@ -148,6 +170,9 @@ const faq = {
   </div>
 
   <WatchContext franchise={franchise} part="films" />
+  <div class="prose">
+    {franchise.explainer.map((paragraph) => <p>{paragraph}</p>)}
+  </div>
 
   {prerequisites.length > 0 && (
     <section aria-labelledby="before-heading">

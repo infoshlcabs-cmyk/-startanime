@@ -1,6 +1,7 @@
 ---
 import type { Entry } from "../lib/types";
 import { formatDate, formatFormat, formatRuntime, formatStatus } from "../lib/format";
+import { artFor } from "../lib/art";
 import kept from "../../data/kept-pages.json";
 
 const keptIds = new Set(kept.pages);
@@ -30,6 +31,7 @@ function tagLabel(tag: string): string {
 <ol class="entries">
   {
     entries.map((entry) => {
+      const art = artFor(entry.anilistId);
       const runtime = formatRuntime(entry.runtimeMin);
       const when = [formatDate(entry.start), formatDate(entry.end)].filter(Boolean).join(" – ");
       const count =
@@ -42,7 +44,7 @@ function tagLabel(tag: string): string {
               : `${entry.episodes} episode${entry.episodes === 1 ? "" : "s"}`;
       return (
         <li
-          class="entry"
+          class:list={["entry", !art?.cover && "no-art"]}
           id={anchorId(entry, view)}
           data-id={entry.id}
           data-entry-views={view}
@@ -51,30 +53,33 @@ function tagLabel(tag: string): string {
           data-tags={entry.tags.join(" ")}
           data-filler-verified={entry.fillerVerified ? "yes" : "no"}
         >
-          <label>
-            <input type="checkbox" data-check={entry.id} />
-            <span>
-              <span class="title">{entry.title}</span>
-              <span class="meta">
-                {[formatFormat(entry.format), count, runtime, formatStatus(entry.status), when].filter(Boolean).join(" · ")}
+          {art?.cover && <img class="poster" src={art.cover} alt={`${entry.title} cover via AniList`} width="96" height="136" />}
+          <div class="entry-body">
+            <label>
+              <input type="checkbox" data-check={entry.id} />
+              <span>
+                <span class="title">{entry.title}</span>
+                <span class="meta">
+                  {[formatFormat(entry.format), count, runtime, formatStatus(entry.status), when].filter(Boolean).join(" · ")}
+                </span>
               </span>
-            </span>
-          </label>
-          {entry.romaji && entry.romaji !== entry.title && <p class="note">Catalog title: {entry.romaji}</p>}
-          {entry.note && <p class="note">{entry.note}</p>}
-          {entry.airingNote && <p class="note">{entry.airingNote}</p>}
-          {entry.unreviewed && <p class="badge warn">Newly added — watch order not yet reviewed</p>}
-          <div class="badges">
-            {entry.tags
-              .filter((tag) => tag !== "essential" && tag !== "unreviewed")
-              .map((tag) => (
-                <span class:list={["badge", tag === "filler" && !entry.fillerVerified ? "warn" : "quiet"]}>{tagLabel(tag)}{tag === "filler" && !entry.fillerVerified ? " · unverified" : ""}</span>
-              ))}
-          </div>
-          <div class="links">
-            {keptIds.has(entry.id) && <a href={`/watch-order/${franchise}/${entry.id}/`}>Where this fits</a>}
-            <a href={entry.anilistUrl}>AniList</a>
-            {entry.malUrl && <a href={entry.malUrl}>MyAnimeList</a>}
+            </label>
+            {entry.romaji && entry.romaji !== entry.title && <p class="note">Catalog title: {entry.romaji}</p>}
+            {entry.note && <p class="note">{entry.note}</p>}
+            {entry.airingNote && <p class="note">{entry.airingNote}</p>}
+            {entry.unreviewed && <p class="badge warn">Newly added — watch order not yet reviewed</p>}
+            <div class="badges">
+              {entry.tags
+                .filter((tag) => tag !== "essential" && tag !== "unreviewed")
+                .map((tag) => (
+                  <span class:list={["badge", tag === "filler" && !entry.fillerVerified ? "warn" : "quiet"]}>{tagLabel(tag)}{tag === "filler" && !entry.fillerVerified ? " · unverified" : ""}</span>
+                ))}
+            </div>
+            <div class="links">
+              {keptIds.has(entry.id) && <a href={`/watch-order/${franchise}/${entry.id}/`}>Where this fits</a>}
+              <a href={entry.anilistUrl}>AniList</a>
+              {entry.malUrl && <a href={entry.malUrl}>MyAnimeList</a>}
+            </div>
           </div>
         </li>
       );
