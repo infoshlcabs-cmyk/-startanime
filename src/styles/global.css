@@ -84,7 +84,7 @@ nav a {
 }
 nav a[aria-current="page"], nav a:hover { color: var(--ink); }
 
-main { padding: 0 0 3.5rem; }
+main { padding: 0 0 1.25rem; }
 h1, h2, h3, .stat b {
   font-family: var(--display);
   font-weight: 600;
@@ -271,6 +271,52 @@ html.js [data-view-panel].is-on { display: block; }
 .faq summary { cursor: pointer; font-family: var(--display); text-transform: uppercase; letter-spacing: 0.04em; }
 .sources { padding-left: 1.1rem; }
 .sources li { margin: 0.3rem 0; }
+.share {
+  margin: 2.4rem 0 0;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--line);
+}
+.share-label {
+  margin: 0 0 0.55rem;
+  color: var(--faint);
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.share-row { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.share-row a,
+.share-row button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #12151c;
+  color: var(--ink);
+  text-decoration: none;
+  font-family: var(--display);
+  font-size: 0.92rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+}
+.share-row a:hover,
+.share-row button:hover { color: var(--lime); border-color: var(--lime); }
+.share-row button[hidden] { display: none !important; }
+.share-status {
+  min-height: 1.35rem;
+  margin: 0.5rem 0 0;
+  color: var(--lime);
+  font-size: 0.92rem;
+}
+.share-note { margin: 0.45rem 0 0; color: var(--muted); font-size: 0.92rem; max-width: 40rem; }
+.share-note input { margin-top: 0.4rem; }
 .site-footer { border-top: 1px solid var(--line); padding: 1.1rem 0 2rem; color: var(--muted); }
 .site-footer a { color: var(--muted); }
 .backup textarea { min-height: 6.5rem; }

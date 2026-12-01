@@ -1,0 +1,97 @@
+---
+interface Props {
+  title: string;
+  canonical: string;
+}
+
+const { title, canonical } = Astro.props;
+
+function shareTextFromTitle(pageTitle: string): string {
+  const withoutSuffix = pageTitle.replace(/\s+[—–-]\s+StartAnime\s*$/i, "").trim();
+  if (withoutSuffix && withoutSuffix !== pageTitle) return withoutSuffix;
+  const withoutPrefix = pageTitle.replace(/^StartAnime\s+[—–-]\s+/i, "").trim();
+  return withoutPrefix || pageTitle;
+}
+
+const shareText = shareTextFromTitle(title);
+const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${shareText} ${canonical}`)}`;
+const facebook = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(canonical)}`;
+const x = `https://x.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(canonical)}`;
+---
+
+<section class="share" data-share data-share-url={canonical} data-share-text={shareText} aria-labelledby="share-heading">
+  <h2 id="share-heading" class="share-label">Share this page</h2>
+  <div class="share-row">
+    <a href={whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp">WhatsApp</a>
+    <button type="button" data-share-copy aria-label="Copy page link for Instagram">Instagram</button>
+    <a href={facebook} target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">Facebook</a>
+    <a href={x} target="_blank" rel="noopener noreferrer" aria-label="Share on X">X</a>
+    <button type="button" data-share-native hidden aria-label="Share using the device share sheet">Share</button>
+  </div>
+  <p class="share-status" data-share-status role="status"></p>
+  <p class="share-note" data-share-manual hidden>
+    Select this address and paste it into an Instagram Story, DM, or post.
+    <input type="text" readonly value={canonical} data-share-input aria-label="Page address to copy" />
+  </p>
+  <noscript>
+    <p class="share-note">
+      Instagram has no web share link. Copy this address and paste it into a Story, DM, or post:
+      <a href={canonical}>{canonical}</a>
+    </p>
+  </noscript>
+</section>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-share]");
+  if (root) {
+    const url = root.dataset.shareUrl || "";
+    const text = root.dataset.shareText || document.title;
+    const status = root.querySelector<HTMLElement>("[data-share-status]");
+    const manual = root.querySelector<HTMLElement>("[data-share-manual]");
+    const input = root.querySelector<HTMLInputElement>("[data-share-input]");
+
+    function say(message: string) {
+      if (status) status.textContent = message;
+    }
+
+    function showManual() {
+      if (!manual || !input) return;
+      manual.hidden = false;
+      input.focus();
+      input.select();
+    }
+
+    root.querySelector<HTMLButtonElement>("[data-share-copy]")?.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(url);
+        say("Link copied. Paste it into an Instagram Story, DM, or post.");
+      } catch {
+        showManual();
+        let copied = false;
+        try {
+          copied = document.execCommand("copy");
+        } catch {
+          copied = false;
+        }
+        say(
+          copied
+            ? "Link copied. Paste it into an Instagram Story, DM, or post."
+            : "Copy the address below, then paste it into Instagram."
+        );
+      }
+    });
+
+    const native = root.querySelector<HTMLButtonElement>("[data-share-native]");
+    if (native && typeof navigator.share === "function") {
+      native.hidden = false;
+      native.addEventListener("click", async () => {
+        try {
+          await navigator.share({ title: text, text, url });
+        } catch (error) {
+          if (error instanceof DOMException && error.name === "AbortError") return;
+          say("The share sheet did not open. Use one of the buttons above.");
+        }
+      });
+    }
+  }
+</script>
