@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-01",
+    "summary": "Kept title pages only where the placement is a real argument, and redirected the rest. Added community filler ranges for Naruto, Shippuden, One Piece (through episode 1168), and the 2004 Bleach series, citing Anime Filler List. Sitemap is /sitemap.xml."
+  },
+  {
+    "date": "2026-12-01",
     "summary": "First public catalog. Eight franchises. Episode counts and runtimes from AniList. No filler ranges. Essential order is editorial and is not set by the sync."
   }
 ]

@@ -15,7 +15,8 @@ The dev server listens on port 4187. `npm run build` writes a static site to `di
 
 - `/` franchise list, search, continue, backup code
 - `/watch-order/<franchise>/` Essential, Complete, and movies/extras, with progress and a time calculator
-- `/watch-order/<franchise>/<entry>/` where that one title fits, the runtime, and what comes before and after
+- `/watch-order/<franchise>/<entry>/` only for titles with their own placement argument. Other old title URLs redirect to that page or to the franchise.
+- `/filler/<franchise>/` for Naruto, One Piece, and Bleach, citing Anime Filler List. Mixed episodes are excluded.
 - `/what-to-watch-before/<slug>/` prerequisite paths for specific films and seasons that are actually in the catalog
 - `/chronological-order/<franchise>/` only where story order and release order differ
 - `/filler/<franchise>/` only when a row is tagged filler and marked verified. None are, yet.
@@ -30,6 +31,10 @@ Contact mail is `infoshlcabs@gmail.com`. There is no account and no password.
 Essential order lives in `scripts/emit-catalog.mjs`. Re-running that file rebuilds the editorial catalog from the December 2026 snapshot. The weekly job does not run it.
 
 GitHub Actions runs the sync every Monday at 06:17 UTC (`.github/workflows/update-catalog.yml`) and commits when something changed. That schedule starts after the repository is on GitHub and Actions is enabled. Connect that same repository to Cloudflare Pages or Netlify so the commit rebuilds the public site.
+
+IndexNow is `scripts/indexnow.mjs`. The key file is `public/8f3c2a91e7b64d05a1c8e6f04d2b7a19.txt`. The action pings `https://startanime.com` only when the repository variable `INDEXNOW_PING` is `true`, and only after a catalog diff. Leave it unset until the domain serves this site. Do not point IndexNow at a preview tunnel.
+
+`/sitemap.xml` is the urlset. `robots.txt` allows Googlebot and Bingbot and names that sitemap. `lastmod` is `2026-12-01` for this edition. Change it when the content changes, not on every rebuild.
 
 ## Domain later
 

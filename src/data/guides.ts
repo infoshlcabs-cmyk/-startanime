@@ -55,11 +55,11 @@ export const beforeGuides: BeforeGuide[] = [
     entryId: "naruto-shippuden",
     title: "What to Watch Before Naruto Shippuden",
     description:
-      "Watch the original Naruto series before Shippuden. The films are optional, and this page does not cut filler.",
+      "Watch the original Naruto series before Shippuden. The films are optional. Filler ranges are cited on the Naruto filler page and stay inside the full episode counts.",
     paragraphs: [
       "Naruto Shippuden is the second television series, not a remake. It starts after the original series' time skip. AniList lists the first series at 220 episodes and Shippuden at 500.",
       "Watch Naruto first. You do not need the theatrical films before Shippuden. They are side stories on the extras list.",
-      "This page does not hand you a filler skip list. No filler range is tagged, because a range without a cited source would be a guess. The Essential checkbox for Naruto is the whole 220-episode series.",
+      "Anime Filler List marks 90 episodes of the first series and 203 of Shippuden as filler. The ranges and the hour totals are on the Naruto filler page. The checkbox here is still the whole series, so those episodes are inside it.",
       "Boruto and The Last come after Shippuden, not before it. The Last is an epilogue film. Boruto is the next generation and is not required to finish Shippuden."
     ],
     pathIds: ["naruto-tv"],

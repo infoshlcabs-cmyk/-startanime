@@ -1,54 +1,69 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { siteConfig } from "../../../site.config";
-import { entryPath, franchises } from "../../lib/catalog";
+import { fillerBlocks, rangeCount, rangeLabel } from "../../data/filler";
 import { formatRuntime, updatedLabel } from "../../lib/format";
-import type { Entry, Franchise } from "../../lib/types";
+import { franchiseBySlug } from "../../lib/catalog";
 
 export function getStaticPaths() {
-  return franchises.flatMap((franchise) => {
-    const filler = franchise.entries.filter((entry) => entry.tags.includes("filler") && entry.fillerVerified);
-    if (filler.length === 0) return [];
-    return [{ params: { franchise: franchise.slug }, props: { franchise, filler } }];
+  const slugs = [...new Set(fillerBlocks.map((block) => block.franchise))];
+  return slugs.map((slug) => {
+    const franchise = franchiseBySlug(slug);
+    if (!franchise) throw new Error(`Missing franchise ${slug}`);
+    return { params: { franchise: slug }, props: { franchise, blocks: fillerBlocks.filter((block) => block.franchise === slug) } };
   });
 }
 
-interface Props {
-  franchise: Franchise;
-  filler: Entry[];
-}
-
-const { franchise, filler } = Astro.props;
-const saved = filler.reduce((sum, entry) => sum + (entry.runtimeMin || 0), 0);
+const { franchise, blocks } = Astro.props;
 const path = `/filler/${franchise.slug}/`;
-const title = `${franchise.name} Essential vs Filler — ${siteConfig.titleSuffix}`;
-const description = `Filler-tagged ${franchise.name} entries with a cited source, and the hours those tags remove from the full run.`;
+const intros: Record<string, { h1: string; description: string; lead: string }> = {
+  naruto: {
+    h1: "Naruto filler: which episodes the community list marks",
+    description: "Anime Filler List marks 90 Naruto episodes and 203 Shippuden episodes as filler. Mixed episodes are not included. The full series checkboxes still contain them.",
+    lead: "If you want the community skip list: 90 episodes of Naruto and 203 of Shippuden. At 23 minutes each, that is about 34 and a half hours, then about 78 hours. The Essential checkboxes are still 220 and 500, so this time sits inside those totals."
+  },
+  "one-piece": {
+    h1: "One Piece filler: 94 episodes, through 1168",
+    description: "Anime Filler List, updated 28 June 2026, marks 94 One Piece episodes as pure filler through episode 1168. Episodes 1169–1180 are not classified.",
+    lead: "Ninety-four episodes are marked pure filler, about 37 and a half hours at 24 minutes. The list was updated 28 June 2026 and stops at episode 1168. This site's television row counts 1180, from AniList's next episode on 1 December 2026, so episodes 1169–1180 are not called filler here."
+  },
+  bleach: {
+    h1: "Bleach filler: 163 episodes of the 2004 series",
+    description: "Anime Filler List, updated 26 October 2026, marks 163 of Bleach's 366 episodes as filler. Thousand-Year Blood War is not in that list.",
+    lead: "One hundred and sixty-three episodes of the 2004 series are marked filler, about 65 hours at 24 minutes. The longest blocks are 64–108, 228–266, and 311–341. Thousand-Year Blood War is a later series and is not part of this count."
+  }
+};
+const intro = intros[franchise.slug];
+const title = `${intro.h1} — ${siteConfig.titleSuffix}`;
 ---
 
-<Base title={title} description={description} path={path} franchise={franchise.slug}>
+<Base title={title} description={intro.description} path={path} franchise={franchise.slug}>
   <p class="crumbs">
     <a href="/">Home</a> /
     <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /
-    Essential vs filler
+    Filler
   </p>
-  <h1>{franchise.name}: essential path vs sourced filler</h1>
+  <h1>{intro.h1}</h1>
+  <p class="lede">{intro.lead}</p>
   <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
-  <div class="prose">
-    <p>
-      These rows are tagged filler and marked verified in the catalog. The Essential list leaves them out. The hours below are the sum of their published runtimes, not a guess about episodes that were never tagged.
-    </p>
-    <p>
-      {saved > 0 ? `Skipping these filler-tagged entries saves about ${formatRuntime(saved)}.` : "These filler rows do not have a published runtime, so this page does not claim a number of hours saved."}
-    </p>
-  </div>
-  <ul class="sources">
-    {filler.map((entry) => (
-      <li>
-        <a href={entryPath(franchise, entry)}>{entry.title}</a>
-        {entry.runtimeMin ? ` — ${formatRuntime(entry.runtimeMin)}` : ""}
-        {entry.note ? ` — ${entry.note}` : ""}
-      </li>
-    ))}
-  </ul>
-  <p><a href={`/watch-order/${franchise.slug}/`}>Back to the {franchise.name} tracker</a></p>
+  <h2>What the label means</h2>
+  <p>
+    These ranges are the episodes Anime Filler List calls filler: anime-original material, not chapters of the manga. Episodes they call mixed are left out, because those still adapt manga scenes. This is not a ruling from the publisher, the studio, or the author. The date is the date on their page.
+  </p>
+  {
+    blocks.map((block) => {
+      const count = rangeCount(block.ranges);
+      const minutes = count * block.minutesEach;
+      return (
+        <section>
+          <h2>{block.title}</h2>
+          <p>
+            {count} episodes, about {formatRuntime(minutes)}. Source: <a href={block.sourceUrl}>{block.sourceName}</a>, updated {block.sourceUpdated}. {block.sourceScope}
+          </p>
+          <p>{rangeLabel(block.ranges)}</p>
+        </section>
+      );
+    })
+  }
+  <p><a href={`/watch-order/${franchise.slug}/`}>Back to the {franchise.name} watch order</a></p>
 </Base>

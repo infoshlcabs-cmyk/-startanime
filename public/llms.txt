@@ -1,0 +1,22 @@
+# StartAnime
+
+https://startanime.com
+
+StartAnime is an independent watch-order guide for eight anime franchises. Progress is stored in the browser. There are no accounts.
+
+Episode counts, runtimes, and air dates come from AniList unless a page names another source. MyAnimeList is linked when AniList has an id. Filler ranges, where present, are the pure-filler rows from Anime Filler List and are labeled as a community classification, not a studio ruling. Mixed episodes are not counted as filler.
+
+## Default orders
+
+- Fate: Unlimited Blade Works (2014, both cours), then the three Heaven's Feel films, then Fate/Zero. The 2006 series mixes routes.
+- Monogatari: Bakemonogatari first. Kizumonogatari films come next on the essential list, or after Koyomimonogatari if you follow the broadcast. Off & Monster Season comes after Zoku Owarimonogatari.
+- Toaru: Index, then Index II, then Railgun as a block. A scene-by-scene Sisters cut is not published.
+- Naruto: the 2002 series, then Shippuden. Boruto is optional. Community filler ranges are on /filler/naruto/.
+- One Piece: the television series from episode 1. On 1 December 2026 AniList's next episode was 1181, so the row counts 1180. Films are optional.
+- Dragon Ball: the 1986 series, then Kai or original Z (one of them), then Daima, then Super, then Broly and Super Hero. GT is off that path.
+- Bleach: the 2004 series, then Thousand-Year Blood War in four parts (13, 13, 14, 10).
+- JoJo: the 2012 season through Stone Ocean in part order, then Steel Ball Run, which is a new continuity and was still airing in December 2026.
+
+## Contact
+
+infoshlcabs@gmail.com

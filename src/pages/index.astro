@@ -22,13 +22,27 @@ const searchData = franchises.flatMap((franchise) =>
   }))
 );
 const title = `${siteConfig.name} — Watch orders for long anime`;
+const website = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: siteConfig.name,
+  url: siteConfig.url + "/",
+  description: siteConfig.description
+};
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: siteConfig.name,
+  url: siteConfig.url + "/",
+  email: siteConfig.contactEmail
+};
 ---
 
 <Base title={title} description={siteConfig.description} path="/">
   <p class="eyebrow">Independent watch-order tracker</p>
-  <h1>Start with a path, not a pile of seasons.</h1>
+  <h1>Watch orders for eight long anime</h1>
   <p class="lede">
-    StartAnime tracks eight long franchises for English-speaking viewers. Each page has an essential route, a fuller release run, and a separate list of movies and extras. Check off what you have seen. Nothing here asks you to make an account.
+    Fate starts with Unlimited Blade Works. Monogatari starts with Bakemonogatari. Naruto is the 2002 series, then Shippuden. One Piece is the television show from episode 1. Dragon Ball takes Kai or the original Z, not both. Bleach, JoJo, and Toaru are on the cards. Tick what you have seen. It stays in this browser.
   </p>
   <p class="updated">Catalog checked {updatedLabel(catalog.generatedAt)}.</p>
   <form class="search" role="search">
@@ -77,6 +91,8 @@ const title = `${siteConfig.name} — Watch orders for long anime`;
     </div>
     <p class="error" data-import-error></p>
   </section>
+  <script type="application/ld+json" set:html={JSON.stringify(website)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(organization)}></script>
   <script type="application/json" id="continue-data" set:html={JSON.stringify(continueData)}></script>
   <script type="application/json" id="search-data" set:html={JSON.stringify(searchData)}></script>
 </Base>

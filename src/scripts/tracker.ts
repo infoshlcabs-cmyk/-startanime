@@ -151,7 +151,9 @@ function updateCalc(store: Store) {
       (row) => (row.dataset.tags || "").split(/\s+/).includes("filler") && row.dataset.fillerVerified !== "yes"
     );
     parts.push(
-      `Skipping filler-tagged entries saves about ${fillerHours} hours.${unverified ? " Those filler tags are not fully verified." : ""}`
+      unverified
+        ? `Filler-tagged rows add up to about ${fillerHours} hours. Those tags are not fully verified.`
+        : `The cited filler rows add up to about ${fillerHours} hours, inside the full episode count rather than on top of it.`
     );
   }
   out.textContent = parts.join(" ");

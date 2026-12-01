@@ -8,6 +8,7 @@ import type { Entry } from "../../../lib/types";
 import { orderGuides } from "../../../data/guides";
 import { beforeGuides } from "../../../data/guides";
 import { entryById } from "../../../lib/catalog";
+import { fillerBlocks } from "../../../data/filler";
 
 export function getStaticPaths() {
   return catalog.franchises.map((franchise) => ({
@@ -73,6 +74,9 @@ const faq = {
   <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
   {orderGuides.some((guide) => guide.franchise === franchise.slug) && (
     <p><a href={`/chronological-order/${franchise.slug}/`}>{franchise.name} chronological order for 2026</a></p>
+  )}
+  {fillerBlocks.some((block) => block.franchise === franchise.slug) && (
+    <p><a href={`/filler/${franchise.slug}/`}>Filler ranges, with the source and the hours</a></p>
   )}
   {!orderGuides.some((guide) => guide.franchise === franchise.slug) && (
     <p>Release order and the television story order match closely enough that this franchise does not have a separate chronological page.</p>

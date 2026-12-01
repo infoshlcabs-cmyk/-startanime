@@ -1,24 +1,25 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import { siteConfig } from "../../../../site.config";
-import { franchises, entryPath, placedEntries } from "../../../lib/catalog";
-import { buildEntryCopy, wordCount } from "../../../lib/entry-copy";
-import { beforeGuides } from "../../../data/guides";
-import { updatedLabel } from "../../../lib/format";
+import { entryPath, franchises } from "../../../lib/catalog";
+import { titlePages } from "../../../data/title-pages";
+import kept from "../../../../data/kept-pages.json";
+import { beforeGuides, orderGuides } from "../../../data/guides";
+import { formatDate, formatRuntime, formatStatus, updatedLabel } from "../../../lib/format";
 import type { Entry, Franchise } from "../../../lib/types";
 
 export function getStaticPaths() {
   const paths = [];
-  for (const franchise of franchises) {
-    for (const entry of franchise.entries) {
-      const copy = buildEntryCopy(franchise, entry);
-      const words = wordCount(copy);
-      if (words < 80) {
-        if (!entry.unreviewed) throw new Error(`${entry.id} page is only ${words} words`);
-        continue;
-      }
-      paths.push({ params: { franchise: franchise.slug, entry: entry.id }, props: { franchise, entry, copy } });
-    }
+  for (const id of kept.pages) {
+    const found = franchises
+      .map((franchise) => ({ franchise, entry: franchise.entries.find((item) => item.id === id) }))
+      .find((item) => item.entry);
+    if (!found?.entry) throw new Error(`Missing catalog entry ${id}`);
+    if (!titlePages[id]) throw new Error(`Missing title copy ${id}`);
+    paths.push({
+      params: { franchise: found.franchise.slug, entry: id },
+      props: { franchise: found.franchise, entry: found.entry, copy: titlePages[id] }
+    });
   }
   return paths;
 }
@@ -26,14 +27,17 @@ export function getStaticPaths() {
 interface Props {
   franchise: Franchise;
   entry: Entry;
-  copy: ReturnType<typeof buildEntryCopy>;
+  copy: (typeof titlePages)[string];
 }
 
 const { franchise, entry, copy } = Astro.props;
 const path = entryPath(franchise, entry);
-const title = `${copy.title} — ${siteConfig.titleSuffix}`;
+const title = `${copy.h1} — ${siteConfig.titleSuffix}`;
 const canonical = new URL(path, siteConfig.url).href;
 const guide = beforeGuides.find((item) => item.entryId === entry.id);
+const order = orderGuides.find((item) => item.franchise === franchise.slug);
+const runtime = formatRuntime(entry.runtimeMin);
+const aired = [formatDate(entry.start), formatDate(entry.end)].filter(Boolean).join(" – ");
 const breadcrumb = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -43,25 +47,17 @@ const breadcrumb = {
     { "@type": "ListItem", position: 3, name: entry.title, item: canonical }
   ]
 };
-const faq =
-  copy.faqs.length > 0
-    ? {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: copy.faqs.map((item) => ({
-          "@type": "Question",
-          name: item.q,
-          acceptedAnswer: { "@type": "Answer", text: item.a }
-        }))
-      }
-    : null;
-
-function linkFor(item: Entry | undefined) {
-  if (!item) return null;
-  return { href: entryPath(franchise, item), title: item.title };
-}
-const before = linkFor(copy.essential?.prev || copy.complete?.prev);
-const after = linkFor(copy.essential?.next || copy.complete?.next);
+const faq = copy.faqs?.length
+  ? {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: copy.faqs.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a }
+      }))
+    }
+  : null;
 ---
 
 <Base title={title} description={copy.description} path={path} franchise={franchise.slug}>
@@ -70,39 +66,31 @@ const after = linkFor(copy.essential?.next || copy.complete?.next);
     <a href={`/watch-order/${franchise.slug}/`}>{franchise.name}</a> /
     {entry.title}
   </p>
-  <p class="eyebrow">{entry.unreviewed ? "Newly added" : franchise.name}</p>
-  <h1>{copy.title}</h1>
+  <h1>{copy.h1}</h1>
+  <p class="lede">{copy.answer}</p>
   <p class="updated">Last updated {updatedLabel(franchise.updated)}.</p>
+  <h2>Why it sits here</h2>
   <div class="prose">
-    {copy.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    {copy.body.map((paragraph) => <p>{paragraph}</p>)}
   </div>
-  {
-    !entry.unreviewed && (
-      <section class="panel" aria-labelledby="around-heading">
-        <h2 id="around-heading">Before and after</h2>
-        <ul class="sources">
-          <li>{before ? <span>Before: <a href={before.href}>{before.title}</a></span> : <span>Nothing reviewed comes immediately before this on the main lists.</span>}</li>
-          <li>This: {entry.title}</li>
-          <li>{after ? <span>After: <a href={after.href}>{after.title}</a></span> : <span>Nothing reviewed comes immediately after this on the main lists.</span>}</li>
-        </ul>
-        {guide && <p><a href={`/what-to-watch-before/${guide.slug}/`}>{guide.title}</a></p>}
-      </section>
-    )
-  }
-  {
-    entry.unreviewed && (
-      <p>
-        Reviewed count on the Essential path: {placedEntries(franchise, "essential").length} titles.
-        This one is not among them.
-      </p>
-    )
-  }
-  <p><a href={`/watch-order/${franchise.slug}/`}>Full {franchise.name} watch order</a></p>
-  <p class="links">
-    <a href={entry.anilistUrl}>AniList record</a>
-    {entry.malUrl && <a href={entry.malUrl}>MyAnimeList record</a>}
+  <h2>Runtime</h2>
+  <p>
+    {entry.title}
+    {entry.episodes != null ? `, ${entry.episodes} episode${entry.episodes === 1 ? "" : "s"}` : ""}
+    {runtime ? `, about ${runtime}` : ""}
+    {entry.episodes != null && entry.episodes > 1 && entry.durationMin ? ` (${entry.durationMin} minutes each)` : ""}.
+    {formatStatus(entry.status)}{aired ? `, ${aired}` : ""}.
+    {entry.episodesListed ? ` AniList lists ${entry.episodesListed} in total; the count above is how many were already behind the next scheduled episode.` : ""}
+    {entry.airingNote ? ` ${entry.airingNote}` : ""}
   </p>
-  {copy.faqs.length > 0 && (
+  <p class="links">
+    <a href={entry.anilistUrl}>AniList</a>
+    {entry.malUrl && <a href={entry.malUrl}>MyAnimeList</a>}
+    <a href={`/watch-order/${franchise.slug}/`}>{franchise.name} watch order</a>
+    {guide && <a href={`/what-to-watch-before/${guide.slug}/`}>{guide.title}</a>}
+    {order && <a href={`/chronological-order/${franchise.slug}/`}>{order.title}</a>}
+  </p>
+  {copy.faqs && copy.faqs.length > 0 && (
     <section class="faq">
       <h2>Questions</h2>
       {copy.faqs.map((item) => (

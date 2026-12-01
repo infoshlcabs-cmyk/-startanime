@@ -2108,22 +2108,22 @@
       "slug": "naruto",
       "name": "Naruto",
       "seoTitle": "Naruto Watch Order: Where to Start + Full Path",
-      "description": "Naruto watch order: the original series, Shippuden, then Boruto only on the complete run. Filler ranges are not tagged until a cited list is checked.",
+      "description": "Naruto watch order: the 2002 series, then Shippuden. Boruto is optional. Community filler ranges are cited separately and sit inside the full episode counts.",
       "dek": "Naruto, then Shippuden. Boruto is the sequel, not a requirement to finish Naruto's story.",
       "explainer": [
-        "Essential is the two television series that adapt Naruto's own story: Naruto, then Naruto Shippuden. AniList lists them as 220 episodes and 500 episodes. This version does not cut filler. A filler cut would be a list of episode ranges, and those ranges are not tagged here until they are checked against a cited source. Skipping filler is a real time save in this franchise. Publishing an unchecked range would not be.",
+        "Essential is Naruto, then Naruto Shippuden: 220 episodes and 500. The checkboxes are the full television runs. Anime Filler List, a community classification, marks 90 Naruto episodes (updated 14 April 2024) and 203 Shippuden episodes (updated 3 September 2024) as filler. Those hours are inside the full counts. Mixed episodes, which still contain manga material, are not in the skip figure. The ranges are on the filler page.",
         "Boruto: Naruto Next Generations is the sequel about the next generation. It clearly belongs to the same franchise and it is not required to finish Shippuden. It is on Complete, tagged optional. The Last is the epilogue film and sits with Complete and with the films. A second part of Boruto is listed as not yet released and stays unreviewed.",
         "The films are side stories except where the note says otherwise. The Boruto film's story is also where the Boruto television series begins, so Essential does not ask you to watch both."
       ],
       "viewNotes": {
-        "essential": "Naruto, then Shippuden. The full episode counts are included because filler is not split out.",
+        "essential": "Naruto, then Shippuden. The checkboxes are the full series. A community filler list is linked under the tracker, and those hours sit inside the episode counts.",
         "complete": "Both series, then The Last, then Boruto. Unreviewed announcements sit at the bottom.",
         "extras": "Theatrical films and The Last. Filler arcs are not listed as their own rows in this version."
       },
       "faqs": [
         {
           "q": "Can I skip Naruto filler?",
-          "a": "Yes, many people do. This page does not yet mark filler ranges, so Essential still includes all 220 and all 500 episodes. When a range is added from a cited list, the row will say whether that list was verified."
+          "a": "The community list linked on this page marks 90 episodes of Naruto and 203 of Shippuden as filler. The Essential checkboxes are still the full series, so skipping is a choice you make while watching, not a shorter checkbox. Mixed episodes are left in."
         },
         {
           "q": "Do I need Boruto?",
@@ -2143,6 +2143,16 @@
           "name": "AniList",
           "url": "https://anilist.co",
           "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        },
+        {
+          "name": "Anime Filler List: Naruto",
+          "url": "https://www.animefillerlist.com/shows/naruto",
+          "usedFor": "Community filler classification, updated 14 April 2024. All 220 episodes. The page calls 90 of them filler."
+        },
+        {
+          "name": "Anime Filler List: Naruto Shippuden",
+          "url": "https://www.animefillerlist.com/shows/naruto-shippuden",
+          "usedFor": "Community filler classification, updated 3 September 2024. All 500 episodes. The page calls 203 of them filler."
         }
       ],
       "entries": [
@@ -2175,7 +2185,7 @@
             "complete": 10,
             "extras": null
           },
-          "note": "220 episodes. Filler is not tagged, so this checkbox is the whole series.",
+          "note": "220 episodes. Ninety of them are marked filler by the community list dated 14 April 2024. They remain inside this checkbox.",
           "unreviewed": false,
           "airingNote": null
         },
@@ -2208,7 +2218,7 @@
             "complete": 20,
             "extras": null
           },
-          "note": "500 episodes. Same rule: no unverified filler cut.",
+          "note": "500 episodes. The community filler ranges are inside this count, not a second series.",
           "unreviewed": false,
           "airingNote": null
         },
@@ -2628,6 +2638,72 @@
           "note": "A crossover listed as not yet released. Not part of the Naruto television path.",
           "unreviewed": true,
           "airingNote": "4 episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate."
+        },
+        {
+          "id": "naruto-filler-list",
+          "title": "Naruto episodes marked filler",
+          "romaji": "Naruto episodes marked filler",
+          "format": "TV",
+          "episodes": 90,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 2070,
+          "status": "FINISHED",
+          "start": null,
+          "end": null,
+          "anilistId": 20,
+          "malId": null,
+          "anilistUrl": "https://anilist.co/anime/20",
+          "malUrl": null,
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "filler",
+            "optional"
+          ],
+          "fillerVerified": true,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 500
+          },
+          "note": "Anime Filler List: Naruto, updated 14 April 2024, marks these episodes as filler (not in the manga). Mixed episodes are excluded. All 220 episodes. The page calls 90 of them filler. The full-series checkbox still includes them.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "naruto-shippuden-filler-list",
+          "title": "Shippuden episodes marked filler",
+          "romaji": "Shippuden episodes marked filler",
+          "format": "TV",
+          "episodes": 203,
+          "episodesListed": null,
+          "durationMin": 23,
+          "runtimeMin": 4669,
+          "status": "FINISHED",
+          "start": null,
+          "end": null,
+          "anilistId": 1735,
+          "malId": null,
+          "anilistUrl": "https://anilist.co/anime/1735",
+          "malUrl": null,
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "filler",
+            "optional"
+          ],
+          "fillerVerified": true,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 500
+          },
+          "note": "Anime Filler List: Naruto Shippuden, updated 3 September 2024, marks these episodes as filler (not in the manga). Mixed episodes are excluded. All 500 episodes. The page calls 203 of them filler. The full-series checkbox still includes them.",
+          "unreviewed": false,
+          "airingNote": null
         }
       ],
       "updated": "2026-12-01"
@@ -2636,15 +2712,15 @@
       "slug": "one-piece",
       "name": "One Piece",
       "seoTitle": "One Piece Watch Order: Where to Start + Full Path",
-      "description": "One Piece watch order: the television series counted from AniList's next scheduled episode, plus the major films. Filler arcs are not tagged.",
+      "description": "One Piece watch order: the television series from episode 1. AniList's 1 December 2026 schedule put the next episode at 1181. Films are optional.",
       "dek": "One long television series. The films are optional. The episode total moves, and the row says where the number came from.",
       "explainer": [
-        "One Piece is one television series. Essential and Complete are that series. There is no second show you have to splice in. Filler arcs exist in the fandom's lists and they are not tagged on this page, because a range without a cited source would be a guess.",
+        "One Piece is one television series. Essential and Complete are that series. There is no second show to splice in. Anime Filler List, updated 28 June 2026, marks 94 pure filler episodes through episode 1168. Later episodes through 1180 are not in that update, so they are not labeled here.",
         "AniList still marks the series as releasing and does not publish a finished episode count. On 1 December 2026 its schedule listed episode 1181 as the next episode, so this row counts 1180 episodes at the 24 minutes AniList lists per episode. The official ONE PIECE.com page for episode 1180 gives the broadcast date 27 September 2026. When AniList later publishes a higher next-episode number, the update job can move this count. It should not invent a watch order for a new film.",
         "The film list here is the later theatrical run people actually ask about: Strong World, Film Z, Film Gold, Stampede, and Film Red. Earlier films are not all copied onto the page. Two future films and a 2027 remake series are in the not-reviewed group."
       ],
       "viewNotes": {
-        "essential": "The television series only. One checkbox, because the show is one continuous run and filler is not split.",
+        "essential": "The television series only. Films stay on the extras list. The community filler ranges cover the show through episode 1168, not the episodes after that.",
         "complete": "The same series. Unreviewed future projects are listed underneath and are not a recommended order.",
         "extras": "Five later theatrical films. They are not required to follow the television story."
       },
@@ -2663,7 +2739,7 @@
         },
         {
           "q": "Where is the filler guide?",
-          "a": "Not on this version. Skipping filler would save time, and the calculator will say so only after filler-tagged rows exist with runtimes. None are tagged yet."
+          "a": "On the filler page. Anime Filler List, updated 28 June 2026, marks 94 pure filler episodes through episode 1168. Episodes 1169–1180 are not classified there. Mixed episodes stay in the run."
         }
       ],
       "sources": [
@@ -2676,6 +2752,11 @@
           "name": "ONE PIECE.com episode 1180",
           "url": "https://one-piece.com/anime/82905/index.html",
           "usedFor": "Official broadcast date for episode 1180, 27 September 2026. Used as a second check on the AniList next-episode number, not as a streaming guide."
+        },
+        {
+          "name": "Anime Filler List: One Piece",
+          "url": "https://www.animefillerlist.com/shows/one-piece",
+          "usedFor": "Community filler classification, updated 28 June 2026. Their quick list was current through episode 1168. Episodes 1169–1180, which AniList had already scheduled by 1 December 2026, are not classified here."
         }
       ],
       "entries": [
@@ -2998,6 +3079,39 @@
           },
           "note": "A 2026 special on AniList. Not reviewed as a required chapter or as a recap.",
           "unreviewed": true,
+          "airingNote": null
+        },
+        {
+          "id": "op-filler-list",
+          "title": "One Piece episodes marked filler",
+          "romaji": "One Piece episodes marked filler",
+          "format": "TV",
+          "episodes": 94,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 2256,
+          "status": "FINISHED",
+          "start": null,
+          "end": null,
+          "anilistId": 21,
+          "malId": null,
+          "anilistUrl": "https://anilist.co/anime/21",
+          "malUrl": null,
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "filler",
+            "optional"
+          ],
+          "fillerVerified": true,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 500
+          },
+          "note": "Anime Filler List: One Piece, updated 28 June 2026, marks these episodes as filler (not in the manga). Mixed episodes are excluded. Their quick list was current through episode 1168. Episodes 1169–1180, which AniList had already scheduled by 1 December 2026, are not classified here. The full-series checkbox still includes them.",
+          "unreviewed": false,
           "airingNote": null
         }
       ],
@@ -3515,19 +3629,19 @@
       "description": "Bleach watch order: the original television series, then Thousand-Year Blood War in its four parts. Filler ranges are not guessed.",
       "dek": "The long series, then the four-part final arc. Films stay optional.",
       "explainer": [
-        "Essential and Complete currently match for the television story, because the original Bleach anime's filler is not split into cited ranges on this page. AniList lists that series as 366 episodes. Cutting it without a source would mean inventing which episodes leave the manga.",
+        "Watch the 2004 Bleach series, 366 episodes, then Thousand-Year Blood War. Anime Filler List, updated 26 October 2026, marks 163 of those 366 as filler. The Essential checkbox is still the full series. The final arc is not part of that filler list.",
         "Thousand-Year Blood War is the adaptation of the manga's final arc and it comes after the original series. AniList splits it into four seasons: 13 episodes, 13, 14, and 10. Watch them in that air order. The last part finished in 2026 on the AniList dates.",
         "The four theatrical films are on the extras list. They are not required to follow the television story into Thousand-Year Blood War."
       ],
       "viewNotes": {
-        "essential": "Bleach, then the four Thousand-Year Blood War parts in air order.",
+        "essential": "Bleach, then the four Thousand-Year Blood War parts in air order. Filler ranges for the 2004 series are on a separate page and are not removed from the 366-episode checkbox.",
         "complete": "The same path. There is no second television continuity to swap in.",
         "extras": "Four films. Filler arcs from the 366-episode run are not broken out."
       },
       "faqs": [
         {
           "q": "Can I skip Bleach filler?",
-          "a": "People do. This page does not mark those ranges yet, so the original series is one 366-episode row."
+          "a": "The community list marks 163 episodes of the 2004 series as filler, about 65 hours at 24 minutes. The long stretches are 64–108, 168–189, 228–266, and 311–341. Mixed episodes stay. Thousand-Year Blood War is separate."
         },
         {
           "q": "Is Thousand-Year Blood War a remake of the whole show?",
@@ -3547,6 +3661,11 @@
           "name": "AniList",
           "url": "https://anilist.co",
           "usedFor": "Episode counts, durations, format, status, and air dates for the rows on this page, read 1 December 2026."
+        },
+        {
+          "name": "Anime Filler List: Bleach",
+          "url": "https://www.animefillerlist.com/shows/bleach",
+          "usedFor": "Community filler classification, updated 26 October 2026. All 366 episodes of the 2004 series. Thousand-Year Blood War is not in that list."
         }
       ],
       "entries": [
@@ -3579,7 +3698,7 @@
             "complete": 10,
             "extras": null
           },
-          "note": "366 episodes. Filler is not tagged in this version.",
+          "note": "366 episodes. A community list marks 163 of them as filler. Those episodes stay inside this checkbox.",
           "unreviewed": false,
           "airingNote": null
         },
@@ -3840,6 +3959,39 @@
             "extras": 40
           },
           "note": "Theatrical film.",
+          "unreviewed": false,
+          "airingNote": null
+        },
+        {
+          "id": "bleach-filler-list",
+          "title": "Bleach episodes marked filler",
+          "romaji": "Bleach episodes marked filler",
+          "format": "TV",
+          "episodes": 163,
+          "episodesListed": null,
+          "durationMin": 24,
+          "runtimeMin": 3912,
+          "status": "FINISHED",
+          "start": null,
+          "end": null,
+          "anilistId": 269,
+          "malId": null,
+          "anilistUrl": "https://anilist.co/anime/269",
+          "malUrl": null,
+          "views": [
+            "extras"
+          ],
+          "tags": [
+            "filler",
+            "optional"
+          ],
+          "fillerVerified": true,
+          "order": {
+            "essential": null,
+            "complete": null,
+            "extras": 500
+          },
+          "note": "Anime Filler List: Bleach, updated 26 October 2026, marks these episodes as filler (not in the manga). Mixed episodes are excluded. All 366 episodes of the 2004 series. Thousand-Year Blood War is not in that list. The full-series checkbox still includes them.",
           "unreviewed": false,
           "airingNote": null
         }

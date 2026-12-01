@@ -152,6 +152,7 @@ const changes = [];
 for (const franchise of catalog.franchises) {
   let franchiseChanged = false;
   for (const entry of franchise.entries) {
+    if (entry.tags?.includes("filler")) continue;
     const fresh = media.get(entry.anilistId);
     if (!fresh) continue;
     const patch = catalogPatch(fresh);

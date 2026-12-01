@@ -9,7 +9,7 @@ export const siteConfig = {
   url: "https://startanime.com",
   wwwHost: "www.startanime.com",
   description:
-    "StartAnime is a watch-order tracker for long anime. Follow an essential path, a complete run, or the movies and extras, and keep your progress on this device.",
+    "Watch orders for Fate, Monogatari, Naruto, One Piece, Dragon Ball, Bleach, JoJo, and Toaru. Progress stays in your browser.",
   contactEmail: "infoshlcabs@gmail.com",
   /**
    * Domain-property verification for Google Search Console.

@@ -1,6 +1,9 @@
 ---
 import type { Entry } from "../lib/types";
 import { formatDate, formatFormat, formatRuntime, formatStatus } from "../lib/format";
+import kept from "../../data/kept-pages.json";
+
+const keptIds = new Set(kept.pages);
 
 interface Props {
   entries: Entry[];
@@ -69,7 +72,7 @@ function tagLabel(tag: string): string {
               ))}
           </div>
           <div class="links">
-            <a href={`/watch-order/${franchise}/${entry.id}/`}>{entry.unreviewed ? "Why it is unranked" : "Where this fits"}</a>
+            {keptIds.has(entry.id) && <a href={`/watch-order/${franchise}/${entry.id}/`}>Where this fits</a>}
             <a href={entry.anilistUrl}>AniList</a>
             {entry.malUrl && <a href={entry.malUrl}>MyAnimeList</a>}
           </div>
