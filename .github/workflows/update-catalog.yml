@@ -20,7 +20,7 @@ jobs:
       - run: node scripts/sync-anilist.mjs
       - name: Notify IndexNow after a real catalog change
         env:
-          INDEXNOW_PING: ${{ vars.INDEXNOW_PING }}
+          INDEXNOW_PING: "true"
         run: |
           if git diff --quiet -- src/data/franchises.json; then
             echo "No catalog change."
