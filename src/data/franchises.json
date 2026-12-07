@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-07",
   "source": "AniList GraphQL, fetched 1 December 2026. Essential order is editorial and is not rewritten by the catalog sync.",
   "franchises": [
     {
@@ -584,12 +584,12 @@
           "durationMin": 89,
           "runtimeMin": 89,
           "status": "FINISHED",
-          "start": "2020",
-          "end": "2020",
+          "start": "2020-12-05",
+          "end": "2020-12-05",
           "anilistId": 103276,
-          "malId": null,
+          "malId": 38085,
           "anilistUrl": "https://anilist.co/anime/103276",
-          "malUrl": null,
+          "malUrl": "https://myanimelist.net/anime/38085",
           "views": [
             "complete",
             "extras"
@@ -617,12 +617,12 @@
           "durationMin": 96,
           "runtimeMin": 96,
           "status": "FINISHED",
-          "start": "2021",
-          "end": "2021",
+          "start": "2021-05-15",
+          "end": "2021-05-15",
           "anilistId": 103277,
-          "malId": null,
+          "malId": 38086,
           "anilistUrl": "https://anilist.co/anime/103277",
-          "malUrl": null,
+          "malUrl": "https://myanimelist.net/anime/38086",
           "views": [
             "complete",
             "extras"
@@ -1093,7 +1093,7 @@
           "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-07"
     },
     {
       "slug": "monogatari",
@@ -2054,10 +2054,10 @@
           "title": "A Certain Dark Item",
           "romaji": "Toaru Anbu no ITEM",
           "format": "TV",
-          "episodes": 8,
+          "episodes": 9,
           "episodesListed": 11,
           "durationMin": 23,
-          "runtimeMin": 184,
+          "runtimeMin": 207,
           "status": "RELEASING",
           "start": "2026-10-09",
           "end": "2026-12-18",
@@ -2079,7 +2079,7 @@
           },
           "note": "AniList's English title for Toaru Anbu no Item. It started airing 9 October 2026 and is not inserted into the Index and Railgun path.",
           "unreviewed": true,
-          "airingNote": "AniList schedule checked 1 December 2026: the next episode is 9 at 2026-12-04 13:30 UTC. This row counts 8 episodes already behind that slot at 23 minutes each."
+          "airingNote": "AniList schedule checked 2026-12-07: the next episode is 10 at 2026-12-18 13:30 UTC. This row counts 9 episodes already behind that slot at 23 minutes each."
         },
         {
           "id": "toaru-railgun-4",
@@ -2114,7 +2114,7 @@
           "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-07"
     },
     {
       "slug": "naruto",
@@ -2985,13 +2985,13 @@
           "id": "op-remake",
           "title": "THE ONE PIECE",
           "romaji": "THE ONE PIECE",
-          "format": null,
+          "format": "ONA",
           "episodes": null,
           "episodesListed": null,
           "durationMin": 43,
           "runtimeMin": null,
           "status": "NOT_YET_RELEASED",
-          "start": "2027-02-01",
+          "start": "2027-02-04",
           "end": null,
           "anilistId": 171630,
           "malId": 57557,
@@ -3143,7 +3143,7 @@
           "airingNote": null
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-07"
     },
     {
       "slug": "dragon-ball",
@@ -3600,10 +3600,10 @@
           "title": "Dragon Ball Super: Beerus",
           "romaji": "Dragon Ball Super: Beerus",
           "format": "TV",
-          "episodes": 8,
+          "episodes": 9,
           "episodesListed": null,
           "durationMin": 23,
-          "runtimeMin": 184,
+          "runtimeMin": 207,
           "status": "RELEASING",
           "start": "2026-10-11",
           "end": null,
@@ -3625,7 +3625,7 @@
           },
           "note": "Airing as its own series on AniList. Not inserted into Essential until the order is reviewed.",
           "unreviewed": true,
-          "airingNote": "AniList schedule checked 1 December 2026: the next episode is 9 at 2026-12-06 14:15 UTC. This row counts 8 episodes already behind that slot at 23 minutes each."
+          "airingNote": "AniList schedule checked 2026-12-07: the next episode is 10 at 2026-12-13 14:15 UTC. This row counts 9 episodes already behind that slot at 23 minutes each."
         },
         {
           "id": "db-patrol",
@@ -3660,7 +3660,7 @@
           "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-07"
     },
     {
       "slug": "bleach",
@@ -4361,13 +4361,13 @@
           "title": "Steel Ball Run: 2nd and 3rd Stage",
           "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
           "format": "ONA",
-          "episodes": 10,
+          "episodes": 11,
           "episodesListed": 11,
           "durationMin": 23,
-          "runtimeMin": 230,
-          "status": "RELEASING",
+          "runtimeMin": 253,
+          "status": "FINISHED",
           "start": "2026-09-25",
-          "end": null,
+          "end": "2026-12-04",
           "anilistId": 210482,
           "malId": 61469,
           "anilistUrl": "https://anilist.co/anime/210482",
@@ -4387,7 +4387,7 @@
           },
           "note": "The airing continuation. The row counts episodes already behind the next AniList slot, not a forecast.",
           "unreviewed": false,
-          "airingNote": "AniList schedule checked 1 December 2026: the next episode is 11 at 2026-12-04 08:00 UTC. This row counts 10 episodes already behind that slot at 23 minutes each."
+          "airingNote": null
         },
         {
           "id": "jojo-ova-1993",
@@ -4484,9 +4484,41 @@
           "note": "A film adaptation of Part 1. Essential uses the 2012 series.",
           "unreviewed": false,
           "airingNote": null
+        },
+        {
+          "id": "auto-220622",
+          "title": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+          "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 4th-6th STAGE",
+          "format": "ONA",
+          "episodes": null,
+          "episodesListed": null,
+          "durationMin": null,
+          "runtimeMin": null,
+          "status": "NOT_YET_RELEASED",
+          "start": "2027-06-25",
+          "end": null,
+          "anilistId": 220622,
+          "malId": null,
+          "anilistUrl": "https://anilist.co/anime/220622",
+          "malUrl": null,
+          "views": [
+            "complete"
+          ],
+          "tags": [
+            "unreviewed"
+          ],
+          "fillerVerified": false,
+          "order": {
+            "essential": null,
+            "complete": 1001,
+            "extras": null
+          },
+          "note": "AniList lists this as a sequel of Steel Ball Run: 2nd and 3rd Stage. The catalog sync added it on 2026-12-07. It has no Essential rank.",
+          "unreviewed": true,
+          "airingNote": "12 episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate."
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-07"
     }
   ]
 }
