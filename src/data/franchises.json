@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-15",
   "source": "AniList GraphQL, fetched 1 December 2026. Essential order is editorial and is not rewritten by the catalog sync.",
   "franchises": [
     {
@@ -3600,10 +3600,10 @@
           "title": "Dragon Ball Super: Beerus",
           "romaji": "Dragon Ball Super: Beerus",
           "format": "TV",
-          "episodes": 9,
+          "episodes": 10,
           "episodesListed": null,
           "durationMin": 23,
-          "runtimeMin": 207,
+          "runtimeMin": 230,
           "status": "RELEASING",
           "start": "2026-10-11",
           "end": null,
@@ -3625,7 +3625,7 @@
           },
           "note": "Airing as its own series on AniList. Not inserted into Essential until the order is reviewed.",
           "unreviewed": true,
-          "airingNote": "AniList schedule checked 2026-12-07: the next episode is 10 at 2026-12-13 14:15 UTC. This row counts 9 episodes already behind that slot at 23 minutes each."
+          "airingNote": "AniList schedule checked 2026-12-15: the next episode is 11 at 2026-12-20 14:15 UTC. This row counts 10 episodes already behind that slot at 23 minutes each."
         },
         {
           "id": "db-patrol",
@@ -3660,7 +3660,7 @@
           "airingNote": "No episode count is published yet. Nothing has aired, so this row is left out of the time estimate."
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-15"
     },
     {
       "slug": "bleach",
@@ -4362,7 +4362,7 @@
           "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
           "format": "ONA",
           "episodes": 11,
-          "episodesListed": 11,
+          "episodesListed": null,
           "durationMin": 23,
           "runtimeMin": 253,
           "status": "FINISHED",
@@ -4518,7 +4518,7 @@
           "airingNote": "12 episodes are listed as announced. Nothing has aired, so this row is left out of the time estimate."
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-15"
     }
   ]
 }

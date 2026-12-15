@@ -1558,5 +1558,18 @@
     "start": "2026-09-25",
     "end": "2026-12-04",
     "url": "https://anilist.co/anime/210482"
+  },
+  {
+    "id": 220622,
+    "malId": null,
+    "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 4th-6th STAGE",
+    "english": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+    "format": "ONA",
+    "episodes": 12,
+    "duration": null,
+    "status": "NOT_YET_RELEASED",
+    "start": "2027-06-25",
+    "end": null,
+    "url": "https://anilist.co/anime/220622"
   }
 ]
