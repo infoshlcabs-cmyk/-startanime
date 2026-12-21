@@ -1218,7 +1218,7 @@
     "duration": 23,
     "status": "RELEASING",
     "start": "2026-10-09",
-    "end": null,
+    "end": "2026-12-25",
     "url": "https://anilist.co/anime/186742"
   },
   {
@@ -1282,8 +1282,8 @@
     "episodes": 1,
     "duration": null,
     "status": "NOT_YET_RELEASED",
-    "start": "2027",
-    "end": "2027",
+    "start": "2027-08-06",
+    "end": "2027-08-06",
     "url": "https://anilist.co/anime/215855"
   },
   {
