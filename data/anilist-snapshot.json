@@ -1216,7 +1216,7 @@
     "format": "TV",
     "episodes": 11,
     "duration": 23,
-    "status": "RELEASING",
+    "status": "FINISHED",
     "start": "2026-10-09",
     "end": "2026-12-25",
     "url": "https://anilist.co/anime/186742"
@@ -1224,7 +1224,7 @@
   {
     "id": 186743,
     "malId": 61012,
-    "romaji": "Toaru Kagaku no Railgun 4th Season",
+    "romaji": "Toaru Kagaku no Railgun F",
     "english": null,
     "format": "TV",
     "episodes": null,
